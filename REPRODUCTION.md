@@ -24,7 +24,7 @@ Why the download step exists: OptimusKG and PrimeKG integrate sources with nonco
 3. Run the ensemble with `code/ensemble/robust_method.py` (five seeds).
 4. Run training-disease selection, controls, and profile analyses from `code/donor/`, `code/controls/`, `code/profile/`.
 
-Checkpoints from the original runs (62 files, about 5.3 GB) and exact exports (about 2.9 GB) are release-archive material, identified by `manifests/checkpoint_sha256.txt`. Until that archive is published, Tier 3 retraining produces new checkpoints rather than byte-identical ones; seed-level variation is reported in the paper.
+Checkpoints from the original runs (62 files, about 5.3 GB) and exact exports (about 2.9 GB) are release-archive material, identified by `manifests/checkpoint_sha256.txt`. The checkpoint archive is published as GitHub Release v1.0; see Checkpoints below.
 
 ## Environment
 
@@ -32,11 +32,17 @@ Python 3.12. Quick verification needs only the standard library plus numpy. Full
 
 ## Checkpoints (no GPU, no retraining)
 
-All 62 BioPathNet checkpoints are packaged as GitHub Release assets: `checkpoints-wave1.tar.part00`, `checkpoints-wave1.tar.part01` (40 primary/probe checkpoints, 3.4 GB), `checkpoints-wave2-secondary.tar` (16 secondary, 1.4 GB), `checkpoints-shuffle.tar` (6 shuffle controls, 513 MB). Total 5.2 GB. Every checkpoint SHA256 verified against `manifests/checkpoint_sha256.txt` (62 of 62 OK). Release asset hashes are in `manifests/checkpoint_release_sha256.txt`.
+All 62 BioPathNet checkpoints are packaged as GitHub Release v1.0 assets. Wave 1 (40 primary/probe checkpoints, 3.4 GB) is split into eight parts, `checkpoints-wave1.tar.part000` through `checkpoints-wave1.tar.part007`. Wave 2 secondary (16 checkpoints, 1.4 GB) is split into four parts, `checkpoints-wave2-secondary.tar.part000` through `checkpoints-wave2-secondary.tar.part003`. Shuffle controls (6 checkpoints, 513 MB) are `checkpoints-shuffle.tar`. Each split part is at most 450 MiB. Total 5.2 GB. Release asset hashes are in `SHA256SUMS-release.txt` and `manifests/checkpoint_release_sha256.txt`. Every extracted checkpoint is verified against `manifests/checkpoint_sha256.txt` (62 of 62).
+
+Use `scripts/download_checkpoints.sh`, or manually:
 
 ```bash
-cat checkpoints-wave1.tar.part00 checkpoints-wave1.tar.part01 > checkpoints-wave1.tar
-tar -xf checkpoints-wave1.tar && tar -xf checkpoints-wave2-secondary.tar && tar -xf checkpoints-shuffle.tar
+sha256sum -c SHA256SUMS-release.txt
+cat checkpoints-wave1.tar.part000 checkpoints-wave1.tar.part001 checkpoints-wave1.tar.part002 checkpoints-wave1.tar.part003 checkpoints-wave1.tar.part004 checkpoints-wave1.tar.part005 checkpoints-wave1.tar.part006 checkpoints-wave1.tar.part007 > checkpoints-wave1.tar
+cat checkpoints-wave2-secondary.tar.part000 checkpoints-wave2-secondary.tar.part001 checkpoints-wave2-secondary.tar.part002 checkpoints-wave2-secondary.tar.part003 > checkpoints-wave2-secondary.tar
+tar -xf checkpoints-wave1.tar
+tar -xf checkpoints-wave2-secondary.tar
+tar -xf checkpoints-shuffle.tar
 sha256sum -c manifests/checkpoint_sha256.txt
 ```
 

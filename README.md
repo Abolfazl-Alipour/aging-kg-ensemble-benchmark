@@ -34,7 +34,7 @@ Start with `RESULTS.md`. It maps every paper claim and table to the exact code, 
 
 1. OptimusKG-derived background-graph exports, supervision files, and test-label edge lists are **not** redistributed. OptimusKG integrates 65 sources that keep their own licenses, including noncommercial and share-alike terms. Download OptimusKG version 2.0 from doi:10.7910/DVN/IYNGEV and rebuild the exports with the published unit definitions; verify against `manifests/export_inventory.txt` and the hashes in `manifests/`.
 2. PrimeKG/TxGNN split edge lists are **not** redistributed for the same reason. `scripts/download_sources.py` fetches them from their original sources.
-3. BioPathNet checkpoints (62 files, about 5.3 GB) and exact exports (about 2.9 GB) exceed practical git limits. Their SHA256 hashes are in `manifests/checkpoint_sha256.txt`. They are intended for a GitHub Release or Zenodo archive; see `REPRODUCTION.md`.
+3. BioPathNet checkpoints (62 files, about 5.3 GB) and exact exports (about 2.9 GB) exceed practical git limits. Their SHA256 hashes are in `manifests/checkpoint_sha256.txt`. Checkpoints are published as split assets in GitHub Release v1.0; run `scripts/download_checkpoints.sh` or see `REPRODUCTION.md` for part names and concatenation order.
 4. Large matched-random replicate files (about 470 MB) are summarized in `results/ceiling/` and `results/controls/`; full replicates are release-archive material.
 
 ## Licenses
