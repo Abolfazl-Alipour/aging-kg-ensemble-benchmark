@@ -1,0 +1,397 @@
+{
+  "bin_edges": {
+    "count_coarse": [
+      0.0,
+      1.0,
+      2.0,
+      3.0,
+      4.0,
+      5.0,
+      6.0,
+      11.0,
+      21.0,
+      41.0,
+      81.0,
+      161.0,
+      321.0,
+      641.0,
+      1281.0,
+      2561.0,
+      5121.0,
+      10241.0
+    ],
+    "count_fine": [
+      0.0,
+      1.0,
+      2.0,
+      3.0,
+      4.0,
+      5.0,
+      6.0,
+      7.0,
+      8.0,
+      9.0,
+      10.0,
+      11.0,
+      16.0,
+      21.0,
+      31.0,
+      46.0,
+      66.0,
+      91.0,
+      126.0,
+      176.0,
+      251.0,
+      351.0,
+      501.0,
+      751.0,
+      1001.0,
+      1501.0,
+      2251.0,
+      3501.0,
+      6001.0,
+      10001.0
+    ],
+    "count_vcoarse": [
+      0.0,
+      1.0,
+      3.0,
+      11.0,
+      41.0,
+      161.0,
+      641.0,
+      2561.0,
+      10241.0
+    ]
+  },
+  "bound_scope": "Bounds scoring rules whose score depends only on the stated binned profile, under locked filtered grading. Does not bound finer features, exact neighbor identity, embeddings, text, or outside knowledge.",
+  "features": {
+    "adamic_adar_target": {
+      "definition": "Sum over common neighbors with the target of 1 divided by log of that neighbor degree, train1 plus train2",
+      "primary_bin": "log0.25"
+    },
+    "associated_incidence_bg": {
+      "definition": "Incident train1 ASSOCIATED_WITH edge endpoints",
+      "primary_bin": "count_fine"
+    },
+    "bg_degree_distinct": {
+      "definition": "Distinct neighbors in train1 background graph, undirected, self-loop counts as one neighbor",
+      "primary_bin": "count_fine"
+    },
+    "bg_edge_incidence": {
+      "definition": "Incident train1 edge endpoints, undirected, self-loop counts twice",
+      "primary_bin": "count_fine"
+    },
+    "clustering_coeff_gene": {
+      "definition": "Gene graph clustering coefficient, 2 times triangles divided by gene degree times gene degree minus 1",
+      "primary_bin": "ratio0.05"
+    },
+    "co_member_union_size": {
+      "definition": "Distinct other candidate genes sharing at least one eligible training disease gene set with the gene",
+      "primary_bin": "count_fine"
+    },
+    "common_neighbors_target": {
+      "definition": "Distinct nodes adjacent to both the gene and the target disease in train1 plus train2",
+      "primary_bin": "small_exact"
+    },
+    "degree_percentile": {
+      "definition": "Average-rank percentile of saved degree within the candidate universe",
+      "primary_bin": "pct2"
+    },
+    "degree_saved": {
+      "definition": "Saved degree from baseline npz, degree_export, equal to train1 plus train2 edge incidence",
+      "primary_bin": "count_fine"
+    },
+    "disease_neighbor_count_bg": {
+      "definition": "Distinct disease neighbors (entity type 3) in train1",
+      "primary_bin": "small_exact"
+    },
+    "distance_combined": {
+      "definition": "Shortest path hops from target disease to gene in undirected train1 plus train2 graph; 99 unreachable",
+      "primary_bin": "exact_cap7"
+    },
+    "distance_train1": {
+      "definition": "Shortest path hops from target disease to gene in undirected train1 graph only; 99 unreachable",
+      "primary_bin": "exact_cap7"
+    },
+    "drug_neighbor_count_bg": {
+      "definition": "Distinct drug or compound neighbors (entity type 4) in train1",
+      "primary_bin": "small_exact"
+    },
+    "drug_relation_incidence": {
+      "definition": "Incident train1 edge endpoints with any other relation, mostly drug action relations",
+      "primary_bin": "small_exact"
+    },
+    "eligible_inv_size_vote": {
+      "definition": "Sum over eligible diseases containing the gene of 1 divided by disease gene set size",
+      "primary_bin": "log0.25"
+    },
+    "gene_neighbor_count_bg": {
+      "definition": "Distinct gene (ensembl, entity type 6) neighbors in train1, self excluded",
+      "primary_bin": "count_fine"
+    },
+    "go_total_count": {
+      "definition": "Distinct Gene Ontology (go) neighbors in train1, entity types 1, 2 and 7",
+      "primary_bin": "count_fine"
+    },
+    "go_type1_count": {
+      "definition": "Distinct go neighbors with entity type 1 in train1",
+      "primary_bin": "count_fine"
+    },
+    "go_type2_count": {
+      "definition": "Distinct go neighbors with entity type 2 in train1",
+      "primary_bin": "count_fine"
+    },
+    "go_type7_count": {
+      "definition": "Distinct go neighbors with entity type 7 in train1",
+      "primary_bin": "count_fine"
+    },
+    "hp_neighbor_count": {
+      "definition": "Distinct phenotype (hp, entity type 9) neighbors in train1",
+      "primary_bin": "count_fine"
+    },
+    "interacts_incidence": {
+      "definition": "Incident train1 INTERACTS_WITH edge endpoints",
+      "primary_bin": "count_fine"
+    },
+    "max_co_membership": {
+      "definition": "Maximum number of eligible disease gene sets shared with any single other candidate gene",
+      "primary_bin": "small_exact"
+    },
+    "max_eligible_set_size": {
+      "definition": "Maximum gene set size of eligible diseases containing the gene, 0 if none",
+      "primary_bin": "count_fine"
+    },
+    "max_neighbor_degree": {
+      "definition": "Maximum distinct-neighbor degree in train1 plus train2 over the gene neighbors",
+      "primary_bin": "count_fine"
+    },
+    "max_phenotype_overlap_containing": {
+      "definition": "Maximum phenotype overlap with target among eligible diseases containing the gene",
+      "primary_bin": "small_exact"
+    },
+    "mean_eligible_set_size": {
+      "definition": "Mean gene set size of eligible diseases containing the gene, 0 if none",
+      "primary_bin": "log0.1"
+    },
+    "mean_neighbor_degree": {
+      "definition": "Mean distinct-neighbor degree in train1 plus train2 over the gene neighbors in that graph",
+      "primary_bin": "log0.1"
+    },
+    "mondo_neighbor_count_bg": {
+      "definition": "Distinct mondo neighbors in train1",
+      "primary_bin": "small_exact"
+    },
+    "neighbor_in_eligible_set_max": {
+      "definition": "Maximum over eligible diseases of the number of gene neighbors of the candidate inside that disease gene set",
+      "primary_bin": "small_exact"
+    },
+    "neighbor_in_eligible_set_mean": {
+      "definition": "Mean over eligible diseases of the number of gene neighbors of the candidate inside that disease gene set",
+      "primary_bin": "log0.25"
+    },
+    "neighbor_in_eligible_set_n_ge1": {
+      "definition": "Number of eligible disease gene sets containing at least one gene neighbor of the candidate",
+      "primary_bin": "count_fine"
+    },
+    "neighbor_in_eligible_set_n_ge3": {
+      "definition": "Number of eligible disease gene sets containing at least three gene neighbors of the candidate",
+      "primary_bin": "count_fine"
+    },
+    "neighbor_type_entropy": {
+      "definition": "Shannon entropy in nats of the train1 neighbor entity type distribution",
+      "primary_bin": "decile01"
+    },
+    "other_neighbor_count_bg": {
+      "definition": "Distinct train1 neighbors of all remaining entity types",
+      "primary_bin": "small_exact"
+    },
+    "parent_incidence": {
+      "definition": "Incident train1 PARENT edge endpoints",
+      "primary_bin": "small_exact"
+    },
+    "phenotype_jaccard_vote": {
+      "definition": "Sum over eligible diseases containing the gene of phenotype Jaccard with target divided by disease gene set size",
+      "primary_bin": "log0.25"
+    },
+    "phenotype_neighbor_diseases_containing": {
+      "definition": "Eligible training diseases that share at least one phenotype with the target in train1 and contain the gene in train2",
+      "primary_bin": "small_exact"
+    },
+    "phenotype_present_incidence": {
+      "definition": "Incident train1 PHENOTYPE_PRESENT edge endpoints",
+      "primary_bin": "small_exact"
+    },
+    "phenotype_weighted_vote": {
+      "definition": "Sum over eligible diseases containing the gene of phenotype overlap with target divided by disease gene set size",
+      "primary_bin": "log0.25"
+    },
+    "ppr_percentile": {
+      "definition": "Average-rank percentile of saved personalized PageRank within the candidate universe",
+      "primary_bin": "pct2"
+    },
+    "ppr_saved": {
+      "definition": "Saved personalized PageRank score from baseline npz, ppr_export",
+      "primary_bin": "log0.25"
+    },
+    "reactome_count": {
+      "definition": "Distinct pathway (reactome, entity type 8) neighbors in train1",
+      "primary_bin": "count_fine"
+    },
+    "shared_annotation_max": {
+      "definition": "Maximum over eligible diseases of shared Gene Ontology plus pathway terms between the candidate and the union annotation of that disease gene set",
+      "primary_bin": "count_fine"
+    },
+    "shared_annotation_mean": {
+      "definition": "Mean over eligible diseases of that shared annotation count",
+      "primary_bin": "log0.25"
+    },
+    "shared_phenotype_fraction_target": {
+      "definition": "Shared phenotype count divided by number of target phenotypes in train1",
+      "primary_bin": "ratio0.05"
+    },
+    "shared_phenotype_target_count": {
+      "definition": "Distinct phenotypes adjacent to both the gene and the target disease in train1",
+      "primary_bin": "small_exact"
+    },
+    "sum_supervision_degree_gene_neighbors": {
+      "definition": "Sum of eligible supervision degree over gene neighbors in train1",
+      "primary_bin": "count_fine"
+    },
+    "supervised_gene_neighbor_count": {
+      "definition": "Distinct gene neighbors in train1 that appear in at least one eligible training disease gene set",
+      "primary_bin": "count_fine"
+    },
+    "supervised_neighbor_fraction": {
+      "definition": "Supervised gene neighbor count divided by gene neighbor count in train1",
+      "primary_bin": "ratio0.05"
+    },
+    "supervision_degree_eligible": {
+      "definition": "Distinct eligible training diseases in train2 linked to the gene",
+      "primary_bin": "small_exact"
+    },
+    "supervision_edge_count": {
+      "definition": "Incident train2 edge endpoints for the gene",
+      "primary_bin": "small_exact"
+    },
+    "supervision_fraction_of_degree": {
+      "definition": "Supervision edge count divided by saved degree",
+      "primary_bin": "ratio0.05"
+    },
+    "triangle_count_gene": {
+      "definition": "Triangles in the undirected gene to gene train1 graph containing the candidate, self-loops removed",
+      "primary_bin": "count_fine"
+    },
+    "two_hop_reachable": {
+      "definition": "1 if distance to target in train1 plus train2 is at most 2 hops, else 0",
+      "primary_bin": "binary"
+    }
+  },
+  "profiles": {
+    "coarse_ladder_1": {
+      "degree_saved": "count_vcoarse",
+      "distance_combined": "exact_cap7",
+      "go_total_count": "count_vcoarse",
+      "hp_neighbor_count": "count_vcoarse",
+      "ppr_saved": "log1.0",
+      "reactome_count": "count_vcoarse",
+      "shared_phenotype_target_count": "binary",
+      "supervision_degree_eligible": "count_vcoarse"
+    },
+    "coarse_ladder_2": {
+      "degree_saved": "count_vcoarse",
+      "distance_combined": "exact_cap7",
+      "shared_phenotype_target_count": "binary",
+      "supervision_degree_eligible": "binary"
+    },
+    "core": {
+      "degree_saved": "count_coarse",
+      "distance_combined": "exact_cap7",
+      "go_total_count": "count_coarse",
+      "hp_neighbor_count": "count_coarse",
+      "ppr_saved": "log1.0",
+      "reactome_count": "count_coarse",
+      "shared_phenotype_target_count": "exact_cap5",
+      "supervision_degree_eligible": "count_coarse"
+    },
+    "moderate": {
+      "bg_degree_distinct": "count_coarse",
+      "co_member_union_size": "count_coarse",
+      "common_neighbors_target": "small_exact",
+      "disease_neighbor_count_bg": "count_coarse",
+      "distance_combined": "exact_cap7",
+      "drug_neighbor_count_bg": "count_coarse",
+      "eligible_inv_size_vote": "log0.5",
+      "gene_neighbor_count_bg": "count_coarse",
+      "go_total_count": "count_coarse",
+      "hp_neighbor_count": "count_coarse",
+      "mean_neighbor_degree": "log0.25",
+      "neighbor_in_eligible_set_max": "count_coarse",
+      "phenotype_neighbor_diseases_containing": "count_coarse",
+      "phenotype_weighted_vote": "log0.5",
+      "ppr_saved": "log0.5",
+      "reactome_count": "count_coarse",
+      "shared_annotation_max": "count_coarse",
+      "shared_phenotype_target_count": "small_exact",
+      "supervised_neighbor_fraction": "ratio0.1",
+      "supervision_degree_eligible": "count_coarse"
+    },
+    "primary_fine": {
+      "adamic_adar_target": "log0.25",
+      "associated_incidence_bg": "count_fine",
+      "bg_degree_distinct": "count_fine",
+      "bg_edge_incidence": "count_fine",
+      "clustering_coeff_gene": "ratio0.05",
+      "co_member_union_size": "count_fine",
+      "common_neighbors_target": "small_exact",
+      "degree_percentile": "pct2",
+      "degree_saved": "count_fine",
+      "disease_neighbor_count_bg": "small_exact",
+      "distance_combined": "exact_cap7",
+      "distance_train1": "exact_cap7",
+      "drug_neighbor_count_bg": "small_exact",
+      "drug_relation_incidence": "small_exact",
+      "eligible_inv_size_vote": "log0.25",
+      "gene_neighbor_count_bg": "count_fine",
+      "go_total_count": "count_fine",
+      "go_type1_count": "count_fine",
+      "go_type2_count": "count_fine",
+      "go_type7_count": "count_fine",
+      "hp_neighbor_count": "count_fine",
+      "interacts_incidence": "count_fine",
+      "max_co_membership": "small_exact",
+      "max_eligible_set_size": "count_fine",
+      "max_neighbor_degree": "count_fine",
+      "max_phenotype_overlap_containing": "small_exact",
+      "mean_eligible_set_size": "log0.1",
+      "mean_neighbor_degree": "log0.1",
+      "mondo_neighbor_count_bg": "small_exact",
+      "neighbor_in_eligible_set_max": "small_exact",
+      "neighbor_in_eligible_set_mean": "log0.25",
+      "neighbor_in_eligible_set_n_ge1": "count_fine",
+      "neighbor_in_eligible_set_n_ge3": "count_fine",
+      "neighbor_type_entropy": "decile01",
+      "other_neighbor_count_bg": "small_exact",
+      "parent_incidence": "small_exact",
+      "phenotype_jaccard_vote": "log0.25",
+      "phenotype_neighbor_diseases_containing": "small_exact",
+      "phenotype_present_incidence": "small_exact",
+      "phenotype_weighted_vote": "log0.25",
+      "ppr_percentile": "pct2",
+      "ppr_saved": "log0.25",
+      "reactome_count": "count_fine",
+      "shared_annotation_max": "count_fine",
+      "shared_annotation_mean": "log0.25",
+      "shared_phenotype_fraction_target": "ratio0.05",
+      "shared_phenotype_target_count": "small_exact",
+      "sum_supervision_degree_gene_neighbors": "count_fine",
+      "supervised_gene_neighbor_count": "count_fine",
+      "supervised_neighbor_fraction": "ratio0.05",
+      "supervision_degree_eligible": "small_exact",
+      "supervision_edge_count": "small_exact",
+      "supervision_fraction_of_degree": "ratio0.05",
+      "triangle_count_gene": "count_fine",
+      "two_hop_reachable": "binary"
+    }
+  }
+}

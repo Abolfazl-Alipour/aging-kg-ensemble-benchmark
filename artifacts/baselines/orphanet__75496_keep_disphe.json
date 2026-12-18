@@ -1,0 +1,14 @@
+{
+  "export_dir": "orphanet__75496_keep_disphe",
+  "unit": "orphanet:75496",
+  "train_edges": 1513490,
+  "graph_nodes": 42937,
+  "export_genes": 17066,
+  "pinned_genes": 17448,
+  "ppr_iterations": 17,
+  "ppr_final_l1": 6.224780289810668e-07,
+  "wall_sec": 8.01856832113117,
+  "peak_rss_mb": 684.125,
+  "npz": "/path/to/regrade/outputs/baselines/orphanet__75496_keep_disphe.npz",
+  "npz_sha256": "b9e4a1deaea50f9fe3a4e133430768fafae9e1533b3f046c738e199a2d01f014"
+}

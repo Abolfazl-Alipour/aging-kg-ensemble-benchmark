@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+title: "A Phenotype-Guided Ensemble Beats a Six-Layer Graph Neural Network on Held-Out Aging Disease Genes"
+authors:
+  - family-names: Alipour
+    given-names: Abolfazl
+    orcid: "https://orcid.org/0000-0002-9757-8823"
+    affiliation: Kavox Labs
+license: MIT
+repository-code: "https://github.com/Abolfazl-Alipour/aging-kg-ensemble-benchmark"

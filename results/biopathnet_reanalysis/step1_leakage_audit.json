@@ -1,0 +1,1248 @@
+{
+  "PC_KEGG_0602": {
+    "task_name": "PC_KEGG_0602",
+    "task_dir": "/path/to/home/projects/benchmark-project/data/external/biopathnet_audit/PC_KEGG_0602",
+    "test_rel_filter": "ALL",
+    "n_train1": 1884146,
+    "n_train2": 22702,
+    "n_test_evaluated": 6438,
+    "check1_exact_overlap": {
+      "verbatim_in_train1": 0,
+      "verbatim_in_train1_frac": 0.0,
+      "verbatim_in_train2": 0,
+      "verbatim_in_train2_frac": 0.0,
+      "verbatim_in_any_train": 0,
+      "verbatim_in_any_train_frac": 0.0,
+      "undirected_pair_in_train1": 0,
+      "undirected_pair_in_train1_frac": 0.0,
+      "undirected_pair_in_train2": 0,
+      "undirected_pair_in_train2_frac": 0.0,
+      "undirected_pair_in_any_train": 0,
+      "undirected_pair_in_any_train_frac": 0.0
+    },
+    "check2_inverse_duplicates": {
+      "declared_inverse_vocabulary_in_repo": false,
+      "transpose_same_rel_in_train1": 0,
+      "transpose_same_rel_in_train2": 0,
+      "transpose_same_rel_in_any_train": 0,
+      "transpose_same_rel_frac": 0.0,
+      "reverse_any_rel_in_train1": 0,
+      "reverse_any_rel_in_train2": 0,
+      "reverse_any_rel_in_any_train": 0,
+      "reverse_any_rel_frac": 0.0
+    },
+    "check3_two_hop_overlap": {
+      "seed": 42,
+      "test_pairs": {
+        "mean": 17.22708915812364,
+        "median": 13.0,
+        "std": 17.183050429549276,
+        "q25": 5.0,
+        "q75": 24.0,
+        "iqr": 19.0,
+        "max": 292.0,
+        "frac_gt_0": 0.9429947188567879
+      },
+      "random_tail_type_matched": {
+        "mean": 4.662006834420628,
+        "median": 1.0,
+        "std": 8.903058443809245,
+        "q25": 0.0,
+        "q75": 5.0,
+        "iqr": 5.0,
+        "max": 83.0,
+        "frac_gt_0": 0.5427151289220254
+      },
+      "random_head_type_matched": {
+        "mean": 1.7059645852749301,
+        "median": 0.0,
+        "std": 4.596019033217851,
+        "q25": 0.0,
+        "q75": 1.0,
+        "iqr": 1.0,
+        "max": 81.0,
+        "frac_gt_0": 0.3850574712643678
+      }
+    },
+    "check4_zeroshot_brg_leakage": null
+  },
+  "lnctardppi": {
+    "task_name": "lnctardppi",
+    "task_dir": "/path/to/home/projects/benchmark-project/third_party/biopathnet/data/lnctardppi",
+    "test_rel_filter": "ALL",
+    "n_train1": 1035133,
+    "n_train2": 4867,
+    "n_test_evaluated": 609,
+    "check1_exact_overlap": {
+      "verbatim_in_train1": 0,
+      "verbatim_in_train1_frac": 0.0,
+      "verbatim_in_train2": 0,
+      "verbatim_in_train2_frac": 0.0,
+      "verbatim_in_any_train": 0,
+      "verbatim_in_any_train_frac": 0.0,
+      "undirected_pair_in_train1": 2,
+      "undirected_pair_in_train1_frac": 0.003284072249589491,
+      "undirected_pair_in_train2": 23,
+      "undirected_pair_in_train2_frac": 0.03776683087027915,
+      "undirected_pair_in_any_train": 25,
+      "undirected_pair_in_any_train_frac": 0.041050903119868636
+    },
+    "check2_inverse_duplicates": {
+      "declared_inverse_vocabulary_in_repo": false,
+      "transpose_same_rel_in_train1": 0,
+      "transpose_same_rel_in_train2": 6,
+      "transpose_same_rel_in_any_train": 6,
+      "transpose_same_rel_frac": 0.009852216748768473,
+      "reverse_any_rel_in_train1": 1,
+      "reverse_any_rel_in_train2": 23,
+      "reverse_any_rel_in_any_train": 24,
+      "reverse_any_rel_frac": 0.03940886699507389
+    },
+    "check3_two_hop_overlap": {
+      "seed": 42,
+      "test_pairs": {
+        "mean": 7.288998357963875,
+        "median": 3.0,
+        "std": 12.72657617086536,
+        "q25": 0.0,
+        "q75": 8.0,
+        "iqr": 8.0,
+        "max": 111.0,
+        "frac_gt_0": 0.7208538587848933
+      },
+      "random_tail_type_matched": {
+        "mean": 2.7192118226600983,
+        "median": 0.0,
+        "std": 10.719209558823291,
+        "q25": 0.0,
+        "q75": 2.0,
+        "iqr": 2.0,
+        "max": 233.0,
+        "frac_gt_0": 0.48440065681444994
+      },
+      "random_head_type_matched": {
+        "mean": 3.502463054187192,
+        "median": 0.0,
+        "std": 19.633097883961486,
+        "q25": 0.0,
+        "q75": 1.0,
+        "iqr": 1.0,
+        "max": 323.0,
+        "frac_gt_0": 0.3973727422003284
+      }
+    },
+    "check4_zeroshot_brg_leakage": null
+  },
+  "synleth_transductive_thr00": {
+    "task_name": "synleth_transductive_thr00",
+    "task_dir": "/path/to/home/projects/benchmark-project/data/external/biopathnet_audit/synleth/transductive_thr00",
+    "test_rel_filter": "ALL",
+    "n_train1": 396619,
+    "n_train2": 9878,
+    "n_test_evaluated": 7049,
+    "check1_exact_overlap": {
+      "verbatim_in_train1": 0,
+      "verbatim_in_train1_frac": 0.0,
+      "verbatim_in_train2": 0,
+      "verbatim_in_train2_frac": 0.0,
+      "verbatim_in_any_train": 0,
+      "verbatim_in_any_train_frac": 0.0,
+      "undirected_pair_in_train1": 0,
+      "undirected_pair_in_train1_frac": 0.0,
+      "undirected_pair_in_train2": 0,
+      "undirected_pair_in_train2_frac": 0.0,
+      "undirected_pair_in_any_train": 0,
+      "undirected_pair_in_any_train_frac": 0.0
+    },
+    "check2_inverse_duplicates": {
+      "declared_inverse_vocabulary_in_repo": false,
+      "transpose_same_rel_in_train1": 0,
+      "transpose_same_rel_in_train2": 0,
+      "transpose_same_rel_in_any_train": 0,
+      "transpose_same_rel_frac": 0.0,
+      "reverse_any_rel_in_train1": 0,
+      "reverse_any_rel_in_train2": 0,
+      "reverse_any_rel_in_any_train": 0,
+      "reverse_any_rel_frac": 0.0
+    },
+    "check3_two_hop_overlap": {
+      "seed": 42,
+      "test_pairs": {
+        "mean": 6.643211803092637,
+        "median": 4.0,
+        "std": 8.499294219234137,
+        "q25": 2.0,
+        "q75": 8.0,
+        "iqr": 6.0,
+        "max": 105.0,
+        "frac_gt_0": 0.9425450418499078
+      },
+      "random_tail_type_matched": {
+        "mean": 2.9404170804369416,
+        "median": 2.0,
+        "std": 12.84776129266083,
+        "q25": 1.0,
+        "q75": 4.0,
+        "iqr": 3.0,
+        "max": 1050.0,
+        "frac_gt_0": 0.8689175769612711
+      },
+      "random_head_type_matched": {
+        "mean": 2.642786210810044,
+        "median": 2.0,
+        "std": 2.8932522765606663,
+        "q25": 1.0,
+        "q75": 4.0,
+        "iqr": 3.0,
+        "max": 69.0,
+        "frac_gt_0": 0.8523194779401334
+      }
+    },
+    "check4_zeroshot_brg_leakage": null
+  },
+  "synleth_transductive_thr03": {
+    "task_name": "synleth_transductive_thr03",
+    "task_dir": "/path/to/home/projects/benchmark-project/data/external/biopathnet_audit/synleth/transductive_thr03",
+    "test_rel_filter": "ALL",
+    "n_train1": 394922,
+    "n_train2": 8770,
+    "n_test_evaluated": 6254,
+    "check1_exact_overlap": {
+      "verbatim_in_train1": 0,
+      "verbatim_in_train1_frac": 0.0,
+      "verbatim_in_train2": 0,
+      "verbatim_in_train2_frac": 0.0,
+      "verbatim_in_any_train": 0,
+      "verbatim_in_any_train_frac": 0.0,
+      "undirected_pair_in_train1": 0,
+      "undirected_pair_in_train1_frac": 0.0,
+      "undirected_pair_in_train2": 0,
+      "undirected_pair_in_train2_frac": 0.0,
+      "undirected_pair_in_any_train": 0,
+      "undirected_pair_in_any_train_frac": 0.0
+    },
+    "check2_inverse_duplicates": {
+      "declared_inverse_vocabulary_in_repo": false,
+      "transpose_same_rel_in_train1": 0,
+      "transpose_same_rel_in_train2": 0,
+      "transpose_same_rel_in_any_train": 0,
+      "transpose_same_rel_frac": 0.0,
+      "reverse_any_rel_in_train1": 0,
+      "reverse_any_rel_in_train2": 0,
+      "reverse_any_rel_in_any_train": 0,
+      "reverse_any_rel_frac": 0.0
+    },
+    "check3_two_hop_overlap": {
+      "seed": 42,
+      "test_pairs": {
+        "mean": 6.534218100415734,
+        "median": 4.0,
+        "std": 8.122603233873548,
+        "q25": 2.0,
+        "q75": 8.0,
+        "iqr": 6.0,
+        "max": 105.0,
+        "frac_gt_0": 0.9421170450911417
+      },
+      "random_tail_type_matched": {
+        "mean": 2.8386632555164693,
+        "median": 2.0,
+        "std": 4.021293881464357,
+        "q25": 1.0,
+        "q75": 4.0,
+        "iqr": 3.0,
+        "max": 108.0,
+        "frac_gt_0": 0.8685641189638631
+      },
+      "random_head_type_matched": {
+        "mean": 2.6367125039974417,
+        "median": 2.0,
+        "std": 3.2564567926680588,
+        "q25": 1.0,
+        "q75": 3.0,
+        "iqr": 2.0,
+        "max": 98.0,
+        "frac_gt_0": 0.8471378317876559
+      }
+    },
+    "check4_zeroshot_brg_leakage": null
+  },
+  "synleth_inductive_thr00": {
+    "error": "no test triples"
+  },
+  "synleth_inductive_thr03": {
+    "error": "no test triples"
+  },
+  "primekg_adrenal_gland_indication": {
+    "task_name": "primekg_adrenal_gland_indication",
+    "task_dir": "/path/to/home/projects/benchmark-project/data/external/biopathnet_audit/primekg/adrenal_gland_42",
+    "test_rel_filter": [
+      "indication"
+    ],
+    "n_train1": 5731164,
+    "n_train2": 32876,
+    "n_test_evaluated": 33,
+    "check1_exact_overlap": {
+      "verbatim_in_train1": 0,
+      "verbatim_in_train1_frac": 0.0,
+      "verbatim_in_train2": 0,
+      "verbatim_in_train2_frac": 0.0,
+      "verbatim_in_any_train": 0,
+      "verbatim_in_any_train_frac": 0.0,
+      "undirected_pair_in_train1": 0,
+      "undirected_pair_in_train1_frac": 0.0,
+      "undirected_pair_in_train2": 0,
+      "undirected_pair_in_train2_frac": 0.0,
+      "undirected_pair_in_any_train": 0,
+      "undirected_pair_in_any_train_frac": 0.0
+    },
+    "check2_inverse_duplicates": {
+      "declared_inverse_vocabulary_in_repo": false,
+      "transpose_same_rel_in_train1": 0,
+      "transpose_same_rel_in_train2": 0,
+      "transpose_same_rel_in_any_train": 0,
+      "transpose_same_rel_frac": 0.0,
+      "reverse_any_rel_in_train1": 0,
+      "reverse_any_rel_in_train2": 0,
+      "reverse_any_rel_in_any_train": 0,
+      "reverse_any_rel_frac": 0.0
+    },
+    "check3_two_hop_overlap": {
+      "seed": 42,
+      "test_pairs": {
+        "mean": 2.0606060606060606,
+        "median": 1.0,
+        "std": 2.201093308767864,
+        "q25": 1.0,
+        "q75": 3.0,
+        "iqr": 2.0,
+        "max": 8.0,
+        "frac_gt_0": 0.7575757575757576
+      },
+      "random_tail_type_matched": {
+        "mean": 0.9696969696969697,
+        "median": 0.0,
+        "std": 2.8336169036511416,
+        "q25": 0.0,
+        "q75": 0.0,
+        "iqr": 0.0,
+        "max": 14.0,
+        "frac_gt_0": 0.21212121212121213
+      },
+      "random_head_type_matched": {
+        "mean": 0.09090909090909091,
+        "median": 0.0,
+        "std": 0.51425947722658,
+        "q25": 0.0,
+        "q75": 0.0,
+        "iqr": 0.0,
+        "max": 3.0,
+        "frac_gt_0": 0.030303030303030304
+      }
+    },
+    "check4_zeroshot_brg_leakage": {
+      "unique_test_heads_drugs": 14,
+      "test_heads_in_train1": 14,
+      "test_heads_in_train2_all": 13,
+      "test_heads_in_train2_indication": 13,
+      "unique_test_tails_diseases": 6,
+      "test_tails_in_train1": 6,
+      "test_tails_in_train2_all": 0,
+      "test_tails_in_train2_indication": 0,
+      "test_pairs_len1_in_train1": 0,
+      "test_pairs_len2_in_train1": 10,
+      "test_pairs_len_le2_in_train1": 10,
+      "frac_test_pairs_len_le2_in_train1": 0.30303030303030304
+    }
+  },
+  "primekg_adrenal_gland_all_rels": {
+    "task_name": "primekg_adrenal_gland_all_rels",
+    "task_dir": "/path/to/home/projects/benchmark-project/data/external/biopathnet_audit/primekg/adrenal_gland_42",
+    "test_rel_filter": "ALL",
+    "n_train1": 5731164,
+    "n_train2": 32876,
+    "n_test_evaluated": 339,
+    "check1_exact_overlap": {
+      "verbatim_in_train1": 0,
+      "verbatim_in_train1_frac": 0.0,
+      "verbatim_in_train2": 0,
+      "verbatim_in_train2_frac": 0.0,
+      "verbatim_in_any_train": 0,
+      "verbatim_in_any_train_frac": 0.0,
+      "undirected_pair_in_train1": 0,
+      "undirected_pair_in_train1_frac": 0.0,
+      "undirected_pair_in_train2": 0,
+      "undirected_pair_in_train2_frac": 0.0,
+      "undirected_pair_in_any_train": 0,
+      "undirected_pair_in_any_train_frac": 0.0
+    },
+    "check2_inverse_duplicates": {
+      "declared_inverse_vocabulary_in_repo": false,
+      "transpose_same_rel_in_train1": 0,
+      "transpose_same_rel_in_train2": 0,
+      "transpose_same_rel_in_any_train": 0,
+      "transpose_same_rel_frac": 0.0,
+      "reverse_any_rel_in_train1": 0,
+      "reverse_any_rel_in_train2": 0,
+      "reverse_any_rel_in_any_train": 0,
+      "reverse_any_rel_frac": 0.0
+    },
+    "check3_two_hop_overlap": {
+      "seed": 42,
+      "test_pairs": {
+        "mean": 1.463126843657817,
+        "median": 1.0,
+        "std": 1.8130053648396176,
+        "q25": 0.0,
+        "q75": 2.0,
+        "iqr": 2.0,
+        "max": 10.0,
+        "frac_gt_0": 0.696165191740413
+      },
+      "random_tail_type_matched": {
+        "mean": 0.8672566371681416,
+        "median": 0.0,
+        "std": 3.955887494139685,
+        "q25": 0.0,
+        "q75": 0.0,
+        "iqr": 0.0,
+        "max": 54.0,
+        "frac_gt_0": 0.15339233038348082
+      },
+      "random_head_type_matched": {
+        "mean": 0.20058997050147492,
+        "median": 0.0,
+        "std": 0.9475319314299389,
+        "q25": 0.0,
+        "q75": 0.0,
+        "iqr": 0.0,
+        "max": 9.0,
+        "frac_gt_0": 0.058997050147492625
+      }
+    },
+    "check4_zeroshot_brg_leakage": {
+      "unique_test_heads_drugs": 128,
+      "test_heads_in_train1": 123,
+      "test_heads_in_train2_all": 127,
+      "test_heads_in_train2_indication": 107,
+      "unique_test_tails_diseases": 6,
+      "test_tails_in_train1": 6,
+      "test_tails_in_train2_all": 0,
+      "test_tails_in_train2_indication": 0,
+      "test_pairs_len1_in_train1": 0,
+      "test_pairs_len2_in_train1": 93,
+      "test_pairs_len_le2_in_train1": 93,
+      "frac_test_pairs_len_le2_in_train1": 0.2743362831858407
+    }
+  },
+  "primekg_anemia_indication": {
+    "task_name": "primekg_anemia_indication",
+    "task_dir": "/path/to/home/projects/benchmark-project/data/external/biopathnet_audit/primekg/anemia_42",
+    "test_rel_filter": [
+      "indication"
+    ],
+    "n_train1": 5710786,
+    "n_train2": 33397,
+    "n_test_evaluated": 55,
+    "check1_exact_overlap": {
+      "verbatim_in_train1": 0,
+      "verbatim_in_train1_frac": 0.0,
+      "verbatim_in_train2": 0,
+      "verbatim_in_train2_frac": 0.0,
+      "verbatim_in_any_train": 0,
+      "verbatim_in_any_train_frac": 0.0,
+      "undirected_pair_in_train1": 0,
+      "undirected_pair_in_train1_frac": 0.0,
+      "undirected_pair_in_train2": 0,
+      "undirected_pair_in_train2_frac": 0.0,
+      "undirected_pair_in_any_train": 0,
+      "undirected_pair_in_any_train_frac": 0.0
+    },
+    "check2_inverse_duplicates": {
+      "declared_inverse_vocabulary_in_repo": false,
+      "transpose_same_rel_in_train1": 0,
+      "transpose_same_rel_in_train2": 0,
+      "transpose_same_rel_in_any_train": 0,
+      "transpose_same_rel_frac": 0.0,
+      "reverse_any_rel_in_train1": 0,
+      "reverse_any_rel_in_train2": 0,
+      "reverse_any_rel_in_any_train": 0,
+      "reverse_any_rel_frac": 0.0
+    },
+    "check3_two_hop_overlap": {
+      "seed": 42,
+      "test_pairs": {
+        "mean": 1.7818181818181817,
+        "median": 0.0,
+        "std": 7.759313252392917,
+        "q25": 0.0,
+        "q75": 1.0,
+        "iqr": 1.0,
+        "max": 58.0,
+        "frac_gt_0": 0.4727272727272727
+      },
+      "random_tail_type_matched": {
+        "mean": 0.43636363636363634,
+        "median": 0.0,
+        "std": 1.5346143888006687,
+        "q25": 0.0,
+        "q75": 0.0,
+        "iqr": 0.0,
+        "max": 9.0,
+        "frac_gt_0": 0.12727272727272726
+      },
+      "random_head_type_matched": {
+        "mean": 0.01818181818181818,
+        "median": 0.0,
+        "std": 0.133608531424537,
+        "q25": 0.0,
+        "q75": 0.0,
+        "iqr": 0.0,
+        "max": 1.0,
+        "frac_gt_0": 0.01818181818181818
+      }
+    },
+    "check4_zeroshot_brg_leakage": {
+      "unique_test_heads_drugs": 27,
+      "test_heads_in_train1": 26,
+      "test_heads_in_train2_all": 25,
+      "test_heads_in_train2_indication": 24,
+      "unique_test_tails_diseases": 11,
+      "test_tails_in_train1": 11,
+      "test_tails_in_train2_all": 3,
+      "test_tails_in_train2_indication": 3,
+      "test_pairs_len1_in_train1": 0,
+      "test_pairs_len2_in_train1": 9,
+      "test_pairs_len_le2_in_train1": 9,
+      "frac_test_pairs_len_le2_in_train1": 0.16363636363636364
+    }
+  },
+  "primekg_anemia_all_rels": {
+    "task_name": "primekg_anemia_all_rels",
+    "task_dir": "/path/to/home/projects/benchmark-project/data/external/biopathnet_audit/primekg/anemia_42",
+    "test_rel_filter": "ALL",
+    "n_train1": 5710786,
+    "n_train2": 33397,
+    "n_test_evaluated": 610,
+    "check1_exact_overlap": {
+      "verbatim_in_train1": 0,
+      "verbatim_in_train1_frac": 0.0,
+      "verbatim_in_train2": 0,
+      "verbatim_in_train2_frac": 0.0,
+      "verbatim_in_any_train": 0,
+      "verbatim_in_any_train_frac": 0.0,
+      "undirected_pair_in_train1": 0,
+      "undirected_pair_in_train1_frac": 0.0,
+      "undirected_pair_in_train2": 0,
+      "undirected_pair_in_train2_frac": 0.0,
+      "undirected_pair_in_any_train": 0,
+      "undirected_pair_in_any_train_frac": 0.0
+    },
+    "check2_inverse_duplicates": {
+      "declared_inverse_vocabulary_in_repo": false,
+      "transpose_same_rel_in_train1": 0,
+      "transpose_same_rel_in_train2": 0,
+      "transpose_same_rel_in_any_train": 0,
+      "transpose_same_rel_frac": 0.0,
+      "reverse_any_rel_in_train1": 0,
+      "reverse_any_rel_in_train2": 0,
+      "reverse_any_rel_in_any_train": 0,
+      "reverse_any_rel_frac": 0.0
+    },
+    "check3_two_hop_overlap": {
+      "seed": 42,
+      "test_pairs": {
+        "mean": 3.1557377049180326,
+        "median": 0.0,
+        "std": 18.32100849638589,
+        "q25": 0.0,
+        "q75": 0.0,
+        "iqr": 0.0,
+        "max": 155.0,
+        "frac_gt_0": 0.1557377049180328
+      },
+      "random_tail_type_matched": {
+        "mean": 1.0311475409836066,
+        "median": 0.0,
+        "std": 6.810359538512297,
+        "q25": 0.0,
+        "q75": 0.0,
+        "iqr": 0.0,
+        "max": 123.0,
+        "frac_gt_0": 0.16885245901639345
+      },
+      "random_head_type_matched": {
+        "mean": 0.5557377049180328,
+        "median": 0.0,
+        "std": 5.282604443046354,
+        "q25": 0.0,
+        "q75": 0.0,
+        "iqr": 0.0,
+        "max": 86.0,
+        "frac_gt_0": 0.04918032786885246
+      }
+    },
+    "check4_zeroshot_brg_leakage": {
+      "unique_test_heads_drugs": 302,
+      "test_heads_in_train1": 296,
+      "test_heads_in_train2_all": 300,
+      "test_heads_in_train2_indication": 247,
+      "unique_test_tails_diseases": 17,
+      "test_tails_in_train1": 17,
+      "test_tails_in_train2_all": 4,
+      "test_tails_in_train2_indication": 4,
+      "test_pairs_len1_in_train1": 0,
+      "test_pairs_len2_in_train1": 44,
+      "test_pairs_len_le2_in_train1": 44,
+      "frac_test_pairs_len_le2_in_train1": 0.07213114754098361
+    }
+  },
+  "primekg_cardiovascular_indication": {
+    "task_name": "primekg_cardiovascular_indication",
+    "task_dir": "/path/to/home/projects/benchmark-project/data/external/biopathnet_audit/primekg/cardiovascular_42",
+    "test_rel_filter": [
+      "indication"
+    ],
+    "n_train1": 5695760,
+    "n_train2": 32029,
+    "n_test_evaluated": 302,
+    "check1_exact_overlap": {
+      "verbatim_in_train1": 0,
+      "verbatim_in_train1_frac": 0.0,
+      "verbatim_in_train2": 0,
+      "verbatim_in_train2_frac": 0.0,
+      "verbatim_in_any_train": 0,
+      "verbatim_in_any_train_frac": 0.0,
+      "undirected_pair_in_train1": 0,
+      "undirected_pair_in_train1_frac": 0.0,
+      "undirected_pair_in_train2": 0,
+      "undirected_pair_in_train2_frac": 0.0,
+      "undirected_pair_in_any_train": 0,
+      "undirected_pair_in_any_train_frac": 0.0
+    },
+    "check2_inverse_duplicates": {
+      "declared_inverse_vocabulary_in_repo": false,
+      "transpose_same_rel_in_train1": 0,
+      "transpose_same_rel_in_train2": 0,
+      "transpose_same_rel_in_any_train": 0,
+      "transpose_same_rel_frac": 0.0,
+      "reverse_any_rel_in_train1": 0,
+      "reverse_any_rel_in_train2": 0,
+      "reverse_any_rel_in_any_train": 0,
+      "reverse_any_rel_frac": 0.0
+    },
+    "check3_two_hop_overlap": {
+      "seed": 42,
+      "test_pairs": {
+        "mean": 4.894039735099338,
+        "median": 0.0,
+        "std": 28.48251521696274,
+        "q25": 0.0,
+        "q75": 1.0,
+        "iqr": 1.0,
+        "max": 254.0,
+        "frac_gt_0": 0.49337748344370863
+      },
+      "random_tail_type_matched": {
+        "mean": 0.7052980132450332,
+        "median": 0.0,
+        "std": 2.9107994413922262,
+        "q25": 0.0,
+        "q75": 0.0,
+        "iqr": 0.0,
+        "max": 35.0,
+        "frac_gt_0": 0.1456953642384106
+      },
+      "random_head_type_matched": {
+        "mean": 0.6986754966887417,
+        "median": 0.0,
+        "std": 10.915020859572202,
+        "q25": 0.0,
+        "q75": 0.0,
+        "iqr": 0.0,
+        "max": 190.0,
+        "frac_gt_0": 0.06291390728476821
+      }
+    },
+    "check4_zeroshot_brg_leakage": {
+      "unique_test_heads_drugs": 205,
+      "test_heads_in_train1": 198,
+      "test_heads_in_train2_all": 187,
+      "test_heads_in_train2_indication": 160,
+      "unique_test_tails_diseases": 43,
+      "test_tails_in_train1": 43,
+      "test_tails_in_train2_all": 2,
+      "test_tails_in_train2_indication": 2,
+      "test_pairs_len1_in_train1": 0,
+      "test_pairs_len2_in_train1": 51,
+      "test_pairs_len_le2_in_train1": 51,
+      "frac_test_pairs_len_le2_in_train1": 0.16887417218543047
+    }
+  },
+  "primekg_cardiovascular_all_rels": {
+    "task_name": "primekg_cardiovascular_all_rels",
+    "task_dir": "/path/to/home/projects/benchmark-project/data/external/biopathnet_audit/primekg/cardiovascular_42",
+    "test_rel_filter": "ALL",
+    "n_train1": 5695760,
+    "n_train2": 32029,
+    "n_test_evaluated": 3568,
+    "check1_exact_overlap": {
+      "verbatim_in_train1": 0,
+      "verbatim_in_train1_frac": 0.0,
+      "verbatim_in_train2": 0,
+      "verbatim_in_train2_frac": 0.0,
+      "verbatim_in_any_train": 0,
+      "verbatim_in_any_train_frac": 0.0,
+      "undirected_pair_in_train1": 0,
+      "undirected_pair_in_train1_frac": 0.0,
+      "undirected_pair_in_train2": 0,
+      "undirected_pair_in_train2_frac": 0.0,
+      "undirected_pair_in_any_train": 0,
+      "undirected_pair_in_any_train_frac": 0.0
+    },
+    "check2_inverse_duplicates": {
+      "declared_inverse_vocabulary_in_repo": false,
+      "transpose_same_rel_in_train1": 0,
+      "transpose_same_rel_in_train2": 0,
+      "transpose_same_rel_in_any_train": 0,
+      "transpose_same_rel_frac": 0.0,
+      "reverse_any_rel_in_train1": 0,
+      "reverse_any_rel_in_train2": 0,
+      "reverse_any_rel_in_any_train": 0,
+      "reverse_any_rel_frac": 0.0
+    },
+    "check3_two_hop_overlap": {
+      "seed": 42,
+      "test_pairs": {
+        "mean": 2.5355941704035874,
+        "median": 0.0,
+        "std": 17.192522030595804,
+        "q25": 0.0,
+        "q75": 1.0,
+        "iqr": 1.0,
+        "max": 254.0,
+        "frac_gt_0": 0.3890134529147982
+      },
+      "random_tail_type_matched": {
+        "mean": 1.0510089686098654,
+        "median": 0.0,
+        "std": 5.960508966809573,
+        "q25": 0.0,
+        "q75": 0.0,
+        "iqr": 0.0,
+        "max": 139.0,
+        "frac_gt_0": 0.18469730941704035
+      },
+      "random_head_type_matched": {
+        "mean": 0.8982623318385651,
+        "median": 0.0,
+        "std": 10.910999371937049,
+        "q25": 0.0,
+        "q75": 0.0,
+        "iqr": 0.0,
+        "max": 238.0,
+        "frac_gt_0": 0.05913677130044843
+      }
+    },
+    "check4_zeroshot_brg_leakage": {
+      "unique_test_heads_drugs": 804,
+      "test_heads_in_train1": 780,
+      "test_heads_in_train2_all": 786,
+      "test_heads_in_train2_indication": 612,
+      "unique_test_tails_diseases": 102,
+      "test_tails_in_train1": 101,
+      "test_tails_in_train2_all": 11,
+      "test_tails_in_train2_indication": 8,
+      "test_pairs_len1_in_train1": 0,
+      "test_pairs_len2_in_train1": 473,
+      "test_pairs_len_le2_in_train1": 473,
+      "frac_test_pairs_len_le2_in_train1": 0.13256726457399104
+    }
+  },
+  "primekg_cell_proliferation_indication": {
+    "task_name": "primekg_cell_proliferation_indication",
+    "task_dir": "/path/to/home/projects/benchmark-project/data/external/biopathnet_audit/primekg/cell_proliferation_42",
+    "test_rel_filter": [
+      "indication"
+    ],
+    "n_train1": 5689944,
+    "n_train2": 33317,
+    "n_test_evaluated": 850,
+    "check1_exact_overlap": {
+      "verbatim_in_train1": 0,
+      "verbatim_in_train1_frac": 0.0,
+      "verbatim_in_train2": 0,
+      "verbatim_in_train2_frac": 0.0,
+      "verbatim_in_any_train": 0,
+      "verbatim_in_any_train_frac": 0.0,
+      "undirected_pair_in_train1": 0,
+      "undirected_pair_in_train1_frac": 0.0,
+      "undirected_pair_in_train2": 0,
+      "undirected_pair_in_train2_frac": 0.0,
+      "undirected_pair_in_any_train": 0,
+      "undirected_pair_in_any_train_frac": 0.0
+    },
+    "check2_inverse_duplicates": {
+      "declared_inverse_vocabulary_in_repo": false,
+      "transpose_same_rel_in_train1": 0,
+      "transpose_same_rel_in_train2": 0,
+      "transpose_same_rel_in_any_train": 0,
+      "transpose_same_rel_frac": 0.0,
+      "reverse_any_rel_in_train1": 0,
+      "reverse_any_rel_in_train2": 0,
+      "reverse_any_rel_in_any_train": 0,
+      "reverse_any_rel_frac": 0.0
+    },
+    "check3_two_hop_overlap": {
+      "seed": 42,
+      "test_pairs": {
+        "mean": 1.3988235294117648,
+        "median": 0.0,
+        "std": 2.674893911811526,
+        "q25": 0.0,
+        "q75": 2.0,
+        "iqr": 2.0,
+        "max": 28.0,
+        "frac_gt_0": 0.4929411764705882
+      },
+      "random_tail_type_matched": {
+        "mean": 1.0411764705882354,
+        "median": 0.0,
+        "std": 7.98023726785182,
+        "q25": 0.0,
+        "q75": 0.0,
+        "iqr": 0.0,
+        "max": 214.0,
+        "frac_gt_0": 0.18352941176470589
+      },
+      "random_head_type_matched": {
+        "mean": 0.12705882352941175,
+        "median": 0.0,
+        "std": 0.7262131003555552,
+        "q25": 0.0,
+        "q75": 0.0,
+        "iqr": 0.0,
+        "max": 13.0,
+        "frac_gt_0": 0.06235294117647059
+      }
+    },
+    "check4_zeroshot_brg_leakage": {
+      "unique_test_heads_drugs": 224,
+      "test_heads_in_train1": 219,
+      "test_heads_in_train2_all": 183,
+      "test_heads_in_train2_indication": 167,
+      "unique_test_tails_diseases": 156,
+      "test_tails_in_train1": 156,
+      "test_tails_in_train2_all": 4,
+      "test_tails_in_train2_indication": 4,
+      "test_pairs_len1_in_train1": 0,
+      "test_pairs_len2_in_train1": 288,
+      "test_pairs_len_le2_in_train1": 288,
+      "frac_test_pairs_len_le2_in_train1": 0.3388235294117647
+    }
+  },
+  "primekg_cell_proliferation_all_rels": {
+    "task_name": "primekg_cell_proliferation_all_rels",
+    "task_dir": "/path/to/home/projects/benchmark-project/data/external/biopathnet_audit/primekg/cell_proliferation_42",
+    "test_rel_filter": "ALL",
+    "n_train1": 5689944,
+    "n_train2": 33317,
+    "n_test_evaluated": 2156,
+    "check1_exact_overlap": {
+      "verbatim_in_train1": 0,
+      "verbatim_in_train1_frac": 0.0,
+      "verbatim_in_train2": 0,
+      "verbatim_in_train2_frac": 0.0,
+      "verbatim_in_any_train": 0,
+      "verbatim_in_any_train_frac": 0.0,
+      "undirected_pair_in_train1": 0,
+      "undirected_pair_in_train1_frac": 0.0,
+      "undirected_pair_in_train2": 0,
+      "undirected_pair_in_train2_frac": 0.0,
+      "undirected_pair_in_any_train": 0,
+      "undirected_pair_in_any_train_frac": 0.0
+    },
+    "check2_inverse_duplicates": {
+      "declared_inverse_vocabulary_in_repo": false,
+      "transpose_same_rel_in_train1": 0,
+      "transpose_same_rel_in_train2": 0,
+      "transpose_same_rel_in_any_train": 0,
+      "transpose_same_rel_frac": 0.0,
+      "reverse_any_rel_in_train1": 0,
+      "reverse_any_rel_in_train2": 0,
+      "reverse_any_rel_in_any_train": 0,
+      "reverse_any_rel_frac": 0.0
+    },
+    "check3_two_hop_overlap": {
+      "seed": 42,
+      "test_pairs": {
+        "mean": 1.1943413729128014,
+        "median": 1.0,
+        "std": 2.1559740280495236,
+        "q25": 0.0,
+        "q75": 2.0,
+        "iqr": 2.0,
+        "max": 28.0,
+        "frac_gt_0": 0.5023191094619666
+      },
+      "random_tail_type_matched": {
+        "mean": 1.1020408163265305,
+        "median": 0.0,
+        "std": 7.005283952576012,
+        "q25": 0.0,
+        "q75": 0.0,
+        "iqr": 0.0,
+        "max": 214.0,
+        "frac_gt_0": 0.18645640074211503
+      },
+      "random_head_type_matched": {
+        "mean": 0.12476808905380334,
+        "median": 0.0,
+        "std": 0.653745234161966,
+        "q25": 0.0,
+        "q75": 0.0,
+        "iqr": 0.0,
+        "max": 13.0,
+        "frac_gt_0": 0.06586270871985157
+      }
+    },
+    "check4_zeroshot_brg_leakage": {
+      "unique_test_heads_drugs": 414,
+      "test_heads_in_train1": 403,
+      "test_heads_in_train2_all": 373,
+      "test_heads_in_train2_indication": 307,
+      "unique_test_tails_diseases": 182,
+      "test_tails_in_train1": 181,
+      "test_tails_in_train2_all": 8,
+      "test_tails_in_train2_indication": 8,
+      "test_pairs_len1_in_train1": 0,
+      "test_pairs_len2_in_train1": 803,
+      "test_pairs_len_le2_in_train1": 803,
+      "frac_test_pairs_len_le2_in_train1": 0.37244897959183676
+    }
+  },
+  "primekg_mental_health_indication": {
+    "task_name": "primekg_mental_health_indication",
+    "task_dir": "/path/to/home/projects/benchmark-project/data/external/biopathnet_audit/primekg/mental_health_42",
+    "test_rel_filter": [
+      "indication"
+    ],
+    "n_train1": 5692178,
+    "n_train2": 33988,
+    "n_test_evaluated": 210,
+    "check1_exact_overlap": {
+      "verbatim_in_train1": 0,
+      "verbatim_in_train1_frac": 0.0,
+      "verbatim_in_train2": 0,
+      "verbatim_in_train2_frac": 0.0,
+      "verbatim_in_any_train": 0,
+      "verbatim_in_any_train_frac": 0.0,
+      "undirected_pair_in_train1": 0,
+      "undirected_pair_in_train1_frac": 0.0,
+      "undirected_pair_in_train2": 0,
+      "undirected_pair_in_train2_frac": 0.0,
+      "undirected_pair_in_any_train": 0,
+      "undirected_pair_in_any_train_frac": 0.0
+    },
+    "check2_inverse_duplicates": {
+      "declared_inverse_vocabulary_in_repo": false,
+      "transpose_same_rel_in_train1": 0,
+      "transpose_same_rel_in_train2": 0,
+      "transpose_same_rel_in_any_train": 0,
+      "transpose_same_rel_frac": 0.0,
+      "reverse_any_rel_in_train1": 0,
+      "reverse_any_rel_in_train2": 0,
+      "reverse_any_rel_in_any_train": 0,
+      "reverse_any_rel_frac": 0.0
+    },
+    "check3_two_hop_overlap": {
+      "seed": 42,
+      "test_pairs": {
+        "mean": 4.947619047619048,
+        "median": 1.0,
+        "std": 15.507666891776593,
+        "q25": 0.0,
+        "q75": 4.0,
+        "iqr": 4.0,
+        "max": 164.0,
+        "frac_gt_0": 0.7238095238095238
+      },
+      "random_tail_type_matched": {
+        "mean": 0.7142857142857143,
+        "median": 0.0,
+        "std": 2.606637263435258,
+        "q25": 0.0,
+        "q75": 0.0,
+        "iqr": 0.0,
+        "max": 29.0,
+        "frac_gt_0": 0.18571428571428572
+      },
+      "random_head_type_matched": {
+        "mean": 0.3,
+        "median": 0.0,
+        "std": 1.5977662979475884,
+        "q25": 0.0,
+        "q75": 0.0,
+        "iqr": 0.0,
+        "max": 22.0,
+        "frac_gt_0": 0.14285714285714285
+      }
+    },
+    "check4_zeroshot_brg_leakage": {
+      "unique_test_heads_drugs": 115,
+      "test_heads_in_train1": 111,
+      "test_heads_in_train2_all": 98,
+      "test_heads_in_train2_indication": 90,
+      "unique_test_tails_diseases": 33,
+      "test_tails_in_train1": 33,
+      "test_tails_in_train2_all": 3,
+      "test_tails_in_train2_indication": 3,
+      "test_pairs_len1_in_train1": 0,
+      "test_pairs_len2_in_train1": 118,
+      "test_pairs_len_le2_in_train1": 118,
+      "frac_test_pairs_len_le2_in_train1": 0.5619047619047619
+    }
+  },
+  "primekg_mental_health_all_rels": {
+    "task_name": "primekg_mental_health_all_rels",
+    "task_dir": "/path/to/home/projects/benchmark-project/data/external/biopathnet_audit/primekg/mental_health_42",
+    "test_rel_filter": "ALL",
+    "n_train1": 5692178,
+    "n_train2": 33988,
+    "n_test_evaluated": 1312,
+    "check1_exact_overlap": {
+      "verbatim_in_train1": 0,
+      "verbatim_in_train1_frac": 0.0,
+      "verbatim_in_train2": 0,
+      "verbatim_in_train2_frac": 0.0,
+      "verbatim_in_any_train": 0,
+      "verbatim_in_any_train_frac": 0.0,
+      "undirected_pair_in_train1": 0,
+      "undirected_pair_in_train1_frac": 0.0,
+      "undirected_pair_in_train2": 0,
+      "undirected_pair_in_train2_frac": 0.0,
+      "undirected_pair_in_any_train": 0,
+      "undirected_pair_in_any_train_frac": 0.0
+    },
+    "check2_inverse_duplicates": {
+      "declared_inverse_vocabulary_in_repo": false,
+      "transpose_same_rel_in_train1": 0,
+      "transpose_same_rel_in_train2": 0,
+      "transpose_same_rel_in_any_train": 0,
+      "transpose_same_rel_frac": 0.0,
+      "reverse_any_rel_in_train1": 0,
+      "reverse_any_rel_in_train2": 0,
+      "reverse_any_rel_in_any_train": 0,
+      "reverse_any_rel_frac": 0.0
+    },
+    "check3_two_hop_overlap": {
+      "seed": 42,
+      "test_pairs": {
+        "mean": 4.709603658536586,
+        "median": 1.0,
+        "std": 19.418025770992102,
+        "q25": 0.0,
+        "q75": 3.0,
+        "iqr": 3.0,
+        "max": 196.0,
+        "frac_gt_0": 0.6524390243902439
+      },
+      "random_tail_type_matched": {
+        "mean": 1.2820121951219512,
+        "median": 0.0,
+        "std": 7.003464707006833,
+        "q25": 0.0,
+        "q75": 0.0,
+        "iqr": 0.0,
+        "max": 162.0,
+        "frac_gt_0": 0.19283536585365854
+      },
+      "random_head_type_matched": {
+        "mean": 1.2240853658536586,
+        "median": 0.0,
+        "std": 9.93316533405582,
+        "q25": 0.0,
+        "q75": 0.0,
+        "iqr": 0.0,
+        "max": 153.0,
+        "frac_gt_0": 0.14253048780487804
+      }
+    },
+    "check4_zeroshot_brg_leakage": {
+      "unique_test_heads_drugs": 385,
+      "test_heads_in_train1": 379,
+      "test_heads_in_train2_all": 367,
+      "test_heads_in_train2_indication": 302,
+      "unique_test_tails_diseases": 58,
+      "test_tails_in_train1": 58,
+      "test_tails_in_train2_all": 8,
+      "test_tails_in_train2_indication": 8,
+      "test_pairs_len1_in_train1": 0,
+      "test_pairs_len2_in_train1": 619,
+      "test_pairs_len_le2_in_train1": 619,
+      "frac_test_pairs_len_le2_in_train1": 0.4717987804878049
+    }
+  },
+  "primekg_random_indication": {
+    "task_name": "primekg_random_indication",
+    "task_dir": "/path/to/home/projects/benchmark-project/data/external/biopathnet_audit/primekg/random_42",
+    "test_rel_filter": [
+      "indication"
+    ],
+    "n_train1": 5515583,
+    "n_train2": 35437,
+    "n_test_evaluated": 469,
+    "check1_exact_overlap": {
+      "verbatim_in_train1": 0,
+      "verbatim_in_train1_frac": 0.0,
+      "verbatim_in_train2": 0,
+      "verbatim_in_train2_frac": 0.0,
+      "verbatim_in_any_train": 0,
+      "verbatim_in_any_train_frac": 0.0,
+      "undirected_pair_in_train1": 0,
+      "undirected_pair_in_train1_frac": 0.0,
+      "undirected_pair_in_train2": 12,
+      "undirected_pair_in_train2_frac": 0.0255863539445629,
+      "undirected_pair_in_any_train": 12,
+      "undirected_pair_in_any_train_frac": 0.0255863539445629
+    },
+    "check2_inverse_duplicates": {
+      "declared_inverse_vocabulary_in_repo": false,
+      "transpose_same_rel_in_train1": 0,
+      "transpose_same_rel_in_train2": 0,
+      "transpose_same_rel_in_any_train": 0,
+      "transpose_same_rel_frac": 0.0,
+      "reverse_any_rel_in_train1": 0,
+      "reverse_any_rel_in_train2": 0,
+      "reverse_any_rel_in_any_train": 0,
+      "reverse_any_rel_frac": 0.0
+    },
+    "check3_two_hop_overlap": {
+      "seed": 42,
+      "test_pairs": {
+        "mean": 22.422174840085287,
+        "median": 10.0,
+        "std": 41.232204519200046,
+        "q25": 3.0,
+        "q75": 23.0,
+        "iqr": 20.0,
+        "max": 266.0,
+        "frac_gt_0": 0.906183368869936
+      },
+      "random_tail_type_matched": {
+        "mean": 0.8272921108742004,
+        "median": 0.0,
+        "std": 3.235270265494158,
+        "q25": 0.0,
+        "q75": 0.0,
+        "iqr": 0.0,
+        "max": 31.0,
+        "frac_gt_0": 0.16844349680170576
+      },
+      "random_head_type_matched": {
+        "mean": 4.735607675906183,
+        "median": 0.0,
+        "std": 16.422410149583254,
+        "q25": 0.0,
+        "q75": 2.0,
+        "iqr": 2.0,
+        "max": 200.0,
+        "frac_gt_0": 0.37100213219616207
+      }
+    },
+    "check4_zeroshot_brg_leakage": {
+      "unique_test_heads_drugs": 333,
+      "test_heads_in_train1": 321,
+      "test_heads_in_train2_all": 314,
+      "test_heads_in_train2_indication": 302,
+      "unique_test_tails_diseases": 323,
+      "test_tails_in_train1": 322,
+      "test_tails_in_train2_all": 313,
+      "test_tails_in_train2_indication": 303,
+      "test_pairs_len1_in_train1": 0,
+      "test_pairs_len2_in_train1": 144,
+      "test_pairs_len_le2_in_train1": 144,
+      "frac_test_pairs_len_le2_in_train1": 0.3070362473347548
+    }
+  },
+  "primekg_random_all_rels": {
+    "task_name": "primekg_random_all_rels",
+    "task_dir": "/path/to/home/projects/benchmark-project/data/external/biopathnet_audit/primekg/random_42",
+    "test_rel_filter": "ALL",
+    "n_train1": 5515583,
+    "n_train2": 35437,
+    "n_test_evaluated": 2131,
+    "check1_exact_overlap": {
+      "verbatim_in_train1": 0,
+      "verbatim_in_train1_frac": 0.0,
+      "verbatim_in_train2": 0,
+      "verbatim_in_train2_frac": 0.0,
+      "verbatim_in_any_train": 0,
+      "verbatim_in_any_train_frac": 0.0,
+      "undirected_pair_in_train1": 0,
+      "undirected_pair_in_train1_frac": 0.0,
+      "undirected_pair_in_train2": 29,
+      "undirected_pair_in_train2_frac": 0.01360863444392304,
+      "undirected_pair_in_any_train": 29,
+      "undirected_pair_in_any_train_frac": 0.01360863444392304
+    },
+    "check2_inverse_duplicates": {
+      "declared_inverse_vocabulary_in_repo": false,
+      "transpose_same_rel_in_train1": 0,
+      "transpose_same_rel_in_train2": 0,
+      "transpose_same_rel_in_any_train": 0,
+      "transpose_same_rel_frac": 0.0,
+      "reverse_any_rel_in_train1": 0,
+      "reverse_any_rel_in_train2": 0,
+      "reverse_any_rel_in_any_train": 0,
+      "reverse_any_rel_frac": 0.0
+    },
+    "check3_two_hop_overlap": {
+      "seed": 42,
+      "test_pairs": {
+        "mean": 43.85171281088691,
+        "median": 22.0,
+        "std": 60.008325487019675,
+        "q25": 7.0,
+        "q75": 53.0,
+        "iqr": 46.0,
+        "max": 419.0,
+        "frac_gt_0": 0.9361801970905678
+      },
+      "random_tail_type_matched": {
+        "mean": 1.054434537775692,
+        "median": 0.0,
+        "std": 5.1635697128129605,
+        "q25": 0.0,
+        "q75": 0.0,
+        "iqr": 0.0,
+        "max": 118.0,
+        "frac_gt_0": 0.18113561708118253
+      },
+      "random_head_type_matched": {
+        "mean": 13.884091975598311,
+        "median": 0.0,
+        "std": 37.390191931931795,
+        "q25": 0.0,
+        "q75": 9.0,
+        "iqr": 9.0,
+        "max": 354.0,
+        "frac_gt_0": 0.4260910370717973
+      }
+    },
+    "check4_zeroshot_brg_leakage": {
+      "unique_test_heads_drugs": 945,
+      "test_heads_in_train1": 917,
+      "test_heads_in_train2_all": 926,
+      "test_heads_in_train2_indication": 765,
+      "unique_test_tails_diseases": 785,
+      "test_tails_in_train1": 780,
+      "test_tails_in_train2_all": 759,
+      "test_tails_in_train2_indication": 539,
+      "test_pairs_len1_in_train1": 0,
+      "test_pairs_len2_in_train1": 569,
+      "test_pairs_len_le2_in_train1": 569,
+      "frac_test_pairs_len_le2_in_train1": 0.26701079305490383
+    }
+  }
+}

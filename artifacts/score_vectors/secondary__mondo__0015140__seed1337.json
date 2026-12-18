@@ -1,0 +1,19 @@
+{
+  "unit": "mondo:0015140",
+  "export_dir": "/path/to/regrade/extract/persist/data_processed/m2/lodo_exports/mondo__0015140_keep_disphe",
+  "checkpoint": "/path/to/regrade/extract/persist/checkpoints_wave2_secondary/mondo__0015140_keep_disphe_pass1.pth",
+  "disease_idx": 28993,
+  "relation": "ASSOCIATED_WITH",
+  "relation_idx": 1,
+  "num_entity": 42822,
+  "num_relation": 25,
+  "n_export_genes": 16951,
+  "load_sec": 47.205693344119936,
+  "infer_sec": 46.23299989593215,
+  "wall_sec": 93.49207507702522,
+  "peak_rss_mb": 1090.56640625,
+  "torch_threads": 2,
+  "logits_min": -6.092581748962402,
+  "logits_max": -1.69990873336792,
+  "logits_finite": true
+}

@@ -1,0 +1,14 @@
+{
+  "export_dir": "efo__0005422_keep_disphe",
+  "unit": "efo:0005422",
+  "train_edges": 1489966,
+  "graph_nodes": 42825,
+  "export_genes": 16954,
+  "pinned_genes": 17448,
+  "ppr_iterations": 19,
+  "ppr_final_l1": 6.392938285125949e-07,
+  "wall_sec": 25.484639773145318,
+  "peak_rss_mb": 684.4609375,
+  "npz": "/path/to/regrade/outputs/baselines/efo__0005422_keep_disphe.npz",
+  "npz_sha256": "2b2d851aec2e4a736557d6cb7a437063218fd84dbf68ad2600f13ea5685cb000"
+}

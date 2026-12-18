@@ -1,0 +1,14 @@
+{
+  "export_dir": "mondo__0007669_keep_shuffle_within_disease",
+  "unit": "mondo:0007669",
+  "train_edges": 1513569,
+  "graph_nodes": 42938,
+  "export_genes": 17067,
+  "pinned_genes": 17448,
+  "ppr_iterations": 17,
+  "ppr_final_l1": 4.1180836679835215e-07,
+  "wall_sec": 8.328340037958696,
+  "peak_rss_mb": 1023.09375,
+  "npz": "/path/to/regrade/outputs/baselines/mondo__0007669_keep_shuffle_within_disease.npz",
+  "npz_sha256": "313d5aaaa90837f3299551e703ae4671bcc2a3ff396c4f43b8a349883af45bfa"
+}

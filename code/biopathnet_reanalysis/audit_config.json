@@ -1,0 +1,25 @@
+{
+  "primekg_seeds": [42, 2011, 14, 88, 314],
+  "primekg_splits": [
+    "random",
+    "adrenal_gland",
+    "anemia",
+    "cardiovascular",
+    "cell_proliferation",
+    "mental_health"
+  ],
+  "topk_seeds": [42, 2011],
+  "topk_values": [5, 10, 20, 50, "all"],
+  "shuffle_replicates": [0, 1, 2, 3, 4],
+  "shuffle_seed_base": 20261102,
+  "swap_multiplier": 10,
+  "bootstrap_resamples": 1000,
+  "bootstrap_seed": 42,
+  "ppr": {
+    "alpha": 0.15,
+    "max_iter": 100,
+    "tolerance": 1e-06,
+    "batch_size": 256
+  },
+  "ad_disease_ids": [28780, 83960, 29296, 28473, 37573]
+}

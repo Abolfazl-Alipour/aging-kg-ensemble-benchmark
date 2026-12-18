@@ -1,0 +1,644 @@
+arm,donor,donor_size,donor_test_overlap,first_selected_step,in_disclosed_band,name,phenotype_cosine_weight,unit,weight
+oracle_refined_mrr,mondo:0012453,5,4,1,False,hereditary spastic paraplegia 31,0.07868894753646337,mondo:0010196,0.1375
+oracle_refined_mrr,mondo:0009499,327,75,2,True,Krabbe disease,0.050031279327425994,mondo:0010196,0.12375000000000001
+oracle_refined_mrr,mondo:0014265,19,10,3,False,Alzheimer disease 18,0.0,mondo:0010196,0.1875
+oracle_refined_mrr,mondo:0012192,335,87,4,True,permanent neonatal diabetes mellitus-pancreatic and cerebellar agenesis syndrome,0.1273859510596964,mondo:0010196,1.0
+oracle_refined_mrr,mondo:0009567,408,93,5,True,Marinesco-Sjogren syndrome,0.058823529411764705,mondo:0010196,0.1375
+oracle_refined_mrr,mondo:0015369,304,43,6,True,Joubert syndrome and related disorders,0.0,mondo:0010196,0.09375
+oracle_refined_mrr,mondo:0020044,583,119,7,True,autosomal recessive metabolic cerebellar ataxia,0.0,mondo:0010196,0.125
+oracle_refined_mrr,mondo:0013150,753,142,8,True,"parkinsonism-dystonia, infantile",0.0,mondo:0010196,0.12890625
+oracle_refined_mrr,mondo:0015140,167,33,9,True,early-onset autosomal dominant Alzheimer disease,0.0,mondo:0010196,0.1125
+oracle_refined_mrr,mondo:0008134,20,8,10,False,"autosomal dominant optic atrophy, classic form",0.0,mondo:0010196,0.1375
+oracle_refined_mrr,mondo:0010079,96,8,11,False,Canavan disease,0.03363363969981562,mondo:0010196,0.25
+oracle_refined_mrr,mondo:0013110,29,5,12,False,neurodegenerative syndrome due to cerebral folate transport deficiency,0.07669649888473704,mondo:0010196,0.16875
+oracle_refined_mrr,mondo:0008935,37,12,13,False,cerebellar ataxia-hypogonadism syndrome,0.08574929257125441,mondo:0010196,0.125
+oracle_refined_mrr,mondo:0014367,17,4,14,False,Aicardi-Goutieres syndrome 7,0.0,mondo:0010196,0.2025
+oracle_refined_mrr,mondo:0011038,29,14,15,False,cerebellar ataxia-areflexia-pes cavus-optic atrophy-sensorineural hearing loss syndrome,0.027820744203732862,mondo:0010196,0.1875
+oracle_refined_mrr,mondo:0018247,52,10,16,False,CADDS,0.0,mondo:0010196,0.10125
+oracle_refined_mrr,mondo:0008407,1,1,17,False,"neurogenic scapuloperoneal syndrome, Kaeser type",0.047565149415449405,mondo:0010196,0.125
+oracle_refined_mrr,mondo:0030947,1,1,18,False,"neurodegeneration, childhood-onset, with hypotonia, respiratory insufficiency, and brain imaging abnormalities",0.0,mondo:0010196,0.125
+oracle_refined_mrr,mondo:0010190,6,1,19,False,pontocerebellar hypoplasia type 2A,0.03363363969981562,mondo:0010196,0.10125
+oracle_refined_mrr,mondo:0017275,21,4,20,False,spastic paraplegia-facial-cutaneous lesions syndrome,0.0,mondo:0010196,0.1546875
+oracle_refined_mrr,orphanet:75496,45,8,21,False,"Ehlers-Danlos syndrome, progeroid type",0.036563621206356534,mondo:0010196,0.28125
+oracle_refined_mrr,mondo:0859300,21,8,22,False,"neuronopathy, distal hereditary motor, autosomal dominant 10",0.0,mondo:0010196,0.171875
+oracle_refined_mrr,mondo:0014176,13,1,23,False,"hypotonia, infantile, with psychomotor retardation and characteristic facies",0.027461751819054487,mondo:0010196,0.0759375
+oracle_refined_mrr,mondo:0018209,22,1,24,False,Alexander disease type I,0.0,mondo:0010196,0.125
+oracle_refined_mrr,mondo:0014601,6,1,25,False,autosomal recessive spinocerebellar ataxia 20,0.023557142371577276,mondo:0010196,0.00390625
+oracle_refined_mrr,mondo:0033549,32,5,26,False,optic atrophy 12,0.0,mondo:0010196,0.1125
+oracle_refined_mrr,mondo:0000209,19,2,27,False,prenatal-onset spinal muscular atrophy with congenital bone fractures,0.0,mondo:0010196,0.056953125
+oracle_refined_mrr,mondo:0011897,5,2,28,False,leukoencephalopathy-ataxia-hypodontia-hypomyelination syndrome,0.08346223261119859,mondo:0010196,0.125
+oracle_refined_mrr,mondo:0017917,44,8,29,False,maternally-inherited spastic paraplegia,0.0,mondo:0010196,0.16875
+oracle_refined_mrr,mondo:0009585,13,1,30,False,encephalopathy due to beta-mercaptolactate-cysteine disulfiduria,0.06063390625908324,mondo:0010196,0.09375
+oracle_refined_mrr,mondo:0030514,7,1,31,False,"leukodystrophy, hypomyelinating, 23, with ataxia, deafness, liver dysfunction, and dilated cardiomyopathy",0.04428074427700476,mondo:0010196,0.1125
+oracle_refined_mrr,mondo:0000341,19,5,32,False,paralytic poliomyelitis,0.0,mondo:0010196,0.1875
+oracle_refined_mrr,mondo:0016364,46,14,33,False,Joubert syndrome with ocular defect,0.01817881366751496,mondo:0010196,0.084375
+oracle_refined_mrr,mondo:0013886,5,1,34,False,cerebellar dysfunction with variable cognitive and behavioral abnormalities,0.021437323142813602,mondo:0010196,0.12375000000000001
+oracle_refined_mrr,mondo:0017639,7,1,35,False,carbon monoxide-induced parkinsonism,0.0,mondo:0010196,0.084375
+oracle_refined_hits10_sensitivity,mondo:0014265,19,10,1,False,Alzheimer disease 18,0.0,mondo:0010196,0.1546875
+oracle_refined_hits10_sensitivity,mondo:0012453,5,4,2,False,hereditary spastic paraplegia 31,0.07868894753646337,mondo:0010196,0.06328125
+oracle_refined_hits10_sensitivity,mondo:0017224,1,1,3,False,Pelizaeus-Merzbacher disease in female carriers,0.0,mondo:0010196,0.125
+oracle_refined_hits10_sensitivity,mondo:0008407,1,1,4,False,"neurogenic scapuloperoneal syndrome, Kaeser type",0.047565149415449405,mondo:0010196,0.125
+oracle_refined_hits10_sensitivity,mondo:0030947,1,1,5,False,"neurodegeneration, childhood-onset, with hypotonia, respiratory insufficiency, and brain imaging abnormalities",0.0,mondo:0010196,0.125
+oracle_refined_hits10_sensitivity,mondo:0009499,327,75,6,True,Krabbe disease,0.050031279327425994,mondo:0010196,0.55
+oracle_refined_hits10_sensitivity,mondo:0018866,232,54,7,True,Aicardi-Goutieres syndrome,0.0,mondo:0010196,0.1875
+oracle_refined_hits10_sensitivity,mondo:0100165,381,38,8,False,permanent neonatal diabetes mellitus 1,0.24253562503633297,mondo:0010196,0.0087890625
+oracle_refined_hits10_sensitivity,mondo:0008840,41,15,9,False,ataxia telangiectasia,0.0734993936325038,mondo:0010196,0.18906250000000002
+oracle_refined_hits10_sensitivity,mondo:0016391,1161,162,10,True,neonatal diabetes mellitus,0.0,mondo:0010196,0.3403125
+oracle_refined_hits10_sensitivity,mondo:0015369,304,43,11,True,Joubert syndrome and related disorders,0.0,mondo:0010196,0.140625
+oracle_refined_hits10_sensitivity,mondo:0013523,35,15,12,False,Nestor-Guillermo progeria syndrome,0.1469987872650076,mondo:0010196,0.15625
+oracle_refined_hits10_sensitivity,mondo:0033549,32,5,13,False,optic atrophy 12,0.0,mondo:0010196,0.17578125
+oracle_refined_hits10_sensitivity,mondo:0030088,40,6,14,False,"diabetes mellitus, permanent neonatal 3",0.09166984970282113,mondo:0010196,0.00859375
+oracle_refined_hits10_sensitivity,mondo:0009839,1,1,15,False,progressive supranuclear palsy-parkinsonism syndrome,0.10341753799900383,mondo:0010196,0.125
+oracle_refined_hits10_sensitivity,mondo:0011583,40,4,16,False,"cerebral amyloid angiopathy, APP-related",0.0,mondo:0010196,0.0234375
+oracle_refined_hits10_sensitivity,mondo:0008443,66,4,17,False,spastic paraplegia-precocious puberty syndrome,0.0,mondo:0010196,0.001953125
+oracle_refined_hits10_sensitivity,mondo:0017275,21,4,18,False,spastic paraplegia-facial-cutaneous lesions syndrome,0.0,mondo:0010196,0.15125000000000002
+deployable_phenotype_cosine,mondo:0014157,60,11,,False,mandibular hypoplasia-deafness-progeroid syndrome,0.26403934479377983,mondo:0010196,0.26403934479377983
+deployable_phenotype_cosine,mondo:0019207,10,2,,False,DEND syndrome,0.24253562503633297,mondo:0010196,0.24253562503633297
+deployable_phenotype_cosine,mondo:0100164,532,47,,False,permanent neonatal diabetes mellitus,0.24253562503633297,mondo:0010196,0.24253562503633297
+deployable_phenotype_cosine,mondo:0100165,381,38,,False,permanent neonatal diabetes mellitus 1,0.24253562503633297,mondo:0010196,0.24253562503633297
+deployable_phenotype_cosine,mondo:0014527,29,7,,False,progeroid features-hepatocellular carcinoma predisposition syndrome,0.2057983021710106,mondo:0010196,0.2057983021710106
+deployable_phenotype_cosine,mondo:0030089,467,40,,False,"diabetes mellitus, permanent neonatal 4",0.18190171877724973,mondo:0010196,0.18190171877724973
+deployable_phenotype_cosine,mondo:0014934,118,7,,False,"spinocerebellar ataxia, autosomal recessive 24",0.15512630699850574,mondo:0010196,0.15512630699850574
+deployable_phenotype_cosine,mondo:0030880,16,4,,False,mandibuloacral dysplasia progeroid syndrome,0.15498260496951669,mondo:0010196,0.15498260496951669
+deployable_phenotype_cosine,mondo:0008311,12,5,,False,progeria-short stature-pigmented nevi syndrome,0.15401027590842437,mondo:0010196,0.15401027590842437
+deployable_phenotype_cosine,mondo:0013523,35,15,,False,Nestor-Guillermo progeria syndrome,0.1469987872650076,mondo:0010196,0.1469987872650076
+oracle_refined_mrr,mondo:0014303,1,1,1,False,hereditary spastic paraplegia 64,0.06900655593423542,mondo:0008310,0.125
+oracle_refined_mrr,mondo:0008407,1,1,2,False,"neurogenic scapuloperoneal syndrome, Kaeser type",0.0716114874039433,mondo:0008310,0.125
+oracle_refined_mrr,mondo:0013523,35,13,3,False,Nestor-Guillermo progeria syndrome,0.22131333406899525,mondo:0008310,0.125
+oracle_refined_mrr,mondo:0019079,509,43,4,False,proximal spinal muscular atrophy,0.0,mondo:0008310,0.18906250000000002
+oracle_refined_mrr,mondo:0010788,340,44,5,True,Leber hereditary optic neuropathy,0.0,mondo:0008310,0.171875
+oracle_refined_mrr,mondo:0019261,49,12,6,False,infantile neuronal ceroid lipofuscinosis,0.0,mondo:0008310,0.1125
+oracle_refined_mrr,mondo:0004976,1484,101,7,True,amyotrophic lateral sclerosis,0.09128709291752768,mondo:0008310,0.12375000000000001
+oracle_refined_mrr,efo:0007796,68,7,8,False,parental longevity,0.0,mondo:0008310,0.10125
+oracle_refined_mrr,mondo:0100165,381,19,9,False,permanent neonatal diabetes mellitus 1,0.09128709291752768,mondo:0008310,0.171875
+oracle_refined_mrr,mondo:0008692,203,17,10,False,abetalipoproteinemia,0.08606629658238704,mondo:0008310,0.10125
+oracle_refined_hits10_sensitivity,mondo:0010578,12,4,1,False,deafness dystonia syndrome,0.0,mondo:0008310,0.15125000000000002
+oracle_refined_hits10_sensitivity,mondo:0014303,1,1,2,False,hereditary spastic paraplegia 64,0.06900655593423542,mondo:0008310,0.125
+oracle_refined_hits10_sensitivity,mondo:0008407,1,1,3,False,"neurogenic scapuloperoneal syndrome, Kaeser type",0.0716114874039433,mondo:0008310,0.125
+oracle_refined_hits10_sensitivity,mondo:0013932,2,1,4,False,peroxisome biogenesis disorder 5A (Zellweger),0.05536365323582665,mondo:0008310,0.12375000000000001
+oracle_refined_hits10_sensitivity,mondo:0009133,294,48,5,True,"cerebellar ataxia, intellectual disability, and dysequilibrium",0.0,mondo:0008310,0.20625000000000002
+oracle_refined_hits10_sensitivity,mondo:0010031,111,20,6,True,Sjogren-Larsson syndrome,0.05063696835418333,mondo:0008310,0.5
+oracle_refined_hits10_sensitivity,mondo:0022308,154,31,7,True,corticobasal degeneration disorder,0.0,mondo:0008310,0.1125
+oracle_refined_hits10_sensitivity,mondo:0014121,34,4,8,False,autosomal dominant childhood-onset proximal spinal muscular atrophy with contractures,0.039374961547907886,mondo:0008310,0.225
+oracle_refined_hits10_sensitivity,mondo:0012480,214,14,9,False,"diabetes mellitus, transient neonatal, 2",0.14907119849998599,mondo:0008310,0.5
+oracle_refined_hits10_sensitivity,mondo:0018005,11,3,10,False,spastic paraplegia-Paget disease of bone syndrome,0.0,mondo:0008310,0.125
+oracle_refined_hits10_sensitivity,mondo:0014632,7,1,11,False,hypomyelinating leukodystrophy 10,0.08268982305947231,mondo:0008310,0.09375
+oracle_refined_hits10_sensitivity,mondo:0012436,29,4,12,False,neonatal diabetes mellitus with congenital hypothyroidism,0.041344911529736156,mondo:0008310,0.140625
+oracle_refined_hits10_sensitivity,mondo:0013584,15,1,13,False,hereditary sensory neuropathy-deafness-dementia syndrome,0.05923488777590923,mondo:0008310,0.0759375
+oracle_refined_hits10_sensitivity,mondo:0017196,7,1,14,False,osteogenesis imperfecta-retinopathy-seizures-intellectual disability syndrome,0.0,mondo:0008310,0.125
+oracle_refined_hits10_sensitivity,mondo:0007088,30,5,15,False,Alzheimer disease type 1,0.08606629658238704,mondo:0008310,0.15625
+oracle_refined_hits10_sensitivity,mondo:0019261,49,12,16,False,infantile neuronal ceroid lipofuscinosis,0.0,mondo:0008310,0.30250000000000005
+oracle_refined_hits10_sensitivity,mondo:0008438,21,1,17,False,hereditary spastic paraplegia 4,0.049690399499995326,mondo:0008310,0.1875
+oracle_refined_hits10_sensitivity,mondo:0012522,302,16,18,False,"diabetes mellitus, transient neonatal, 3",0.0778498944161523,mondo:0008310,0.125
+oracle_refined_hits10_sensitivity,mondo:0015363,118,6,19,False,"neuronopathy, distal hereditary motor, autosomal recessive",0.0,mondo:0008310,0.1375
+oracle_refined_hits10_sensitivity,mondo:0014601,6,2,20,False,autosomal recessive spinocerebellar ataxia 20,0.03546634510659543,mondo:0008310,0.12375000000000001
+oracle_refined_hits10_sensitivity,mondo:0014367,17,1,21,False,Aicardi-Goutieres syndrome 7,0.03154401489382559,mondo:0008310,0.125
+oracle_refined_hits10_sensitivity,mondo:0008840,41,8,22,False,ataxia telangiectasia,0.03688555567816588,mondo:0008310,0.234375
+oracle_refined_hits10_sensitivity,mondo:0013486,877,24,23,False,spinocerebellar ataxia type 32,0.09759000729485333,mondo:0008310,0.1875
+oracle_refined_hits10_sensitivity,efo:0009885,11,1,24,False,frailty measurement,0.0,mondo:0008310,0.1375
+oracle_refined_hits10_sensitivity,mondo:0008694,6,1,25,False,pseudoprogeria syndrome,0.08164965809277261,mondo:0008310,0.12375000000000001
+oracle_refined_hits10_sensitivity,mondo:0011992,14,1,26,False,hereditary spastic paraplegia 25,0.11547005383792514,mondo:0008310,0.15625
+oracle_refined_hits10_sensitivity,mondo:0010046,15,1,27,False,hereditary spastic paraplegia 23,0.11846977555181847,mondo:0008310,0.1375
+deployable_phenotype_cosine,mondo:0013523,35,13,,False,Nestor-Guillermo progeria syndrome,0.22131333406899525,mondo:0008310,0.22131333406899525
+deployable_phenotype_cosine,mondo:0008972,36,3,,False,rhizomelic chondrodysplasia punctata type 1,0.19178532059415365,mondo:0008310,0.19178532059415365
+deployable_phenotype_cosine,mondo:0011668,5,0,,False,maturity-onset diabetes of the young type 6,0.18257418583505536,mondo:0008310,0.18257418583505536
+deployable_phenotype_cosine,mondo:0030089,467,18,,False,"diabetes mellitus, permanent neonatal 4",0.18257418583505536,mondo:0008310,0.18257418583505536
+deployable_phenotype_cosine,mondo:0007453,16,4,,False,maturity-onset diabetes of the young type 2,0.14907119849998599,mondo:0008310,0.14907119849998599
+deployable_phenotype_cosine,mondo:0008452,26,4,,False,"spinal muscular atrophy, facioscapulohumeral type",0.14907119849998599,mondo:0008310,0.14907119849998599
+deployable_phenotype_cosine,mondo:0011667,9,0,,False,maturity-onset diabetes of the young type 4,0.14907119849998599,mondo:0008310,0.14907119849998599
+deployable_phenotype_cosine,mondo:0012480,214,14,,False,"diabetes mellitus, transient neonatal, 2",0.14907119849998599,mondo:0008310,0.14907119849998599
+deployable_phenotype_cosine,mondo:0030088,40,1,,False,"diabetes mellitus, permanent neonatal 3",0.13801311186847084,mondo:0008310,0.13801311186847084
+deployable_phenotype_cosine,mondo:0008838,47,1,,False,ataxia - deafness - intellectual disability syndrome,0.12909944487358055,mondo:0008310,0.12909944487358055
+oracle_refined_mrr,mondo:0009839,1,1,1,False,progressive supranuclear palsy-parkinsonism syndrome,0.128564869306645,mondo:0011913,0.125
+oracle_refined_mrr,mondo:0011025,1,1,2,False,Cayman type cerebellar ataxia,0.09304842103984709,mondo:0011913,0.125
+oracle_refined_mrr,mondo:0013905,1,1,3,False,autosomal recessive spinocerebellar ataxia 13,0.07537783614444091,mondo:0011913,0.125
+oracle_refined_mrr,mondo:0017830,1,1,4,False,severe Canavan disease,0.0,mondo:0011913,0.125
+oracle_refined_mrr,mondo:0017948,1,1,5,False,ABetaA21G amyloidosis,0.0,mondo:0011913,0.125
+oracle_refined_mrr,mondo:0024457,114,20,7,True,neurodegeneration with brain iron accumulation 2A,0.16653821449601067,mondo:0011913,0.5
+oracle_refined_mrr,mondo:0011487,42,12,8,False,Huntington disease-like 3,0.15075567228888181,mondo:0011913,0.09375
+oracle_refined_mrr,mondo:0011299,66,15,9,False,Huntington disease-like 1,0.20100756305184242,mondo:0011913,0.125
+oracle_refined_mrr,mondo:0019405,19,3,10,False,facial onset sensory and motor neuronopathy,0.0,mondo:0011913,0.1125
+oracle_refined_mrr,mondo:0011144,95,2,11,False,"ceroid lipofuscinosis, neuronal, 6A",0.07106690545187015,mondo:0011913,0.015625
+oracle_refined_mrr,mondo:0009830,20,6,12,False,parkinsonian-pyramidal syndrome,0.17782168978975482,mondo:0011913,0.0703125
+oracle_refined_mrr,mondo:0011583,40,7,13,False,"cerebral amyloid angiopathy, APP-related",0.12309149097933272,mondo:0011913,0.25
+oracle_refined_mrr,mondo:0008311,12,1,14,False,progeria-short stature-pigmented nevi syndrome,0.03829197905337418,mondo:0011913,0.1125
+oracle_refined_mrr,mondo:0007574,90,14,15,False,spinocerebellar ataxia type 34,0.13055824196677338,mondo:0011913,0.1125
+oracle_refined_mrr,mondo:0018005,11,2,16,False,spastic paraplegia-Paget disease of bone syndrome,0.0,mondo:0011913,0.125
+oracle_refined_mrr,mondo:0008310,468,7,17,False,Hutchinson-Gilford progeria syndrome,0.055048188256318034,mondo:0011913,0.015625
+oracle_refined_mrr,mondo:0008083,84,20,18,True,"ceroid lipofuscinosis, neuronal, 4 (Kufs type)",0.28603877677367767,mondo:0011913,0.125
+oracle_refined_mrr,mondo:0010578,12,1,19,False,deafness dystonia syndrome,0.1333662673423161,mondo:0011913,0.140625
+oracle_refined_mrr,mondo:0010046,15,1,20,False,hereditary spastic paraplegia 23,0.04891159880445185,mondo:0011913,0.25
+oracle_refined_mrr,mondo:0008780,117,12,21,False,"amyotrophic lateral sclerosis type 2, juvenile",0.17739371879672478,mondo:0011913,0.1125
+oracle_refined_mrr,mondo:0018926,173,14,22,False,human prion disease,0.0,mondo:0011913,0.140625
+oracle_refined_mrr,mondo:0032906,10,2,23,False,"spastic paraplegia 82, autosomal recessive",0.055048188256318034,mondo:0011913,0.13612500000000002
+oracle_refined_mrr,efo:0005422,368,14,24,False,skin aging,0.0,mondo:0011913,0.234375
+oracle_refined_mrr,mondo:0010894,42,2,25,False,maturity-onset diabetes of the young type 3,0.09534625892455924,mondo:0011913,0.25
+oracle_refined_mrr,mondo:0018945,392,8,26,False,McLeod neuroacanthocytosis syndrome,0.1531679162134967,mondo:0011913,0.1375
+oracle_refined_mrr,mondo:0100267,17,1,27,False,peroxisome biogenesis disorder due to PEX13 defect,0.0,mondo:0011913,0.171875
+oracle_refined_mrr,mondo:0012514,29,1,28,False,hypomyelinating leukodystrophy 5,0.12087344460380704,mondo:0011913,0.25
+oracle_refined_mrr,mondo:0020507,22,1,31,False,leukoencephalopathy with vanishing white matter 1,0.19795189561622395,mondo:0011913,0.09375
+oracle_refined_mrr,mondo:0018203,41,2,32,False,LMNA-related cardiocutaneous progeria syndrome,0.0,mondo:0011913,0.050625
+oracle_refined_hits10_sensitivity,mondo:0014506,12,6,1,False,hypomyelinating leukodystrophy 9,0.20515248496555455,mondo:0011913,0.0625
+oracle_refined_hits10_sensitivity,mondo:0014889,14,6,3,False,"striatonigral degeneration, childhood-onset",0.0978231976089037,mondo:0011913,0.25
+oracle_refined_hits10_sensitivity,mondo:0015033,12,5,4,False,"ABeta amyloidosis, dutch type",0.0,mondo:0011913,0.25
+oracle_refined_hits10_sensitivity,mondo:0024457,114,20,5,True,neurodegeneration with brain iron accumulation 2A,0.16653821449601067,mondo:0011913,0.5
+oracle_refined_hits10_sensitivity,mondo:0018591,138,17,6,False,ITM2B amyloidosis,0.0,mondo:0011913,0.5
+oracle_refined_hits10_sensitivity,mondo:0011487,42,12,7,False,Huntington disease-like 3,0.15075567228888181,mondo:0011913,0.225
+oracle_refined_hits10_sensitivity,mondo:0013891,33,4,8,False,amyotrophic lateral sclerosis type 18,0.22613350843332272,mondo:0011913,0.25
+oracle_refined_hits10_sensitivity,mondo:0044646,4,1,9,False,early-onset progressive diffuse brain atrophy-microcephaly-muscle weakness-optic atrophy syndrome,0.027994625547792716,mondo:0011913,0.0625
+oracle_refined_hits10_sensitivity,mondo:0007105,52,7,10,False,frontotemporal dementia and/or amyotrophic lateral sclerosis 1,0.26111648393354675,mondo:0011913,0.25
+oracle_refined_hits10_sensitivity,mondo:0013905,1,1,11,False,autosomal recessive spinocerebellar ataxia 13,0.07537783614444091,mondo:0011913,0.125
+oracle_refined_hits10_sensitivity,mondo:0017948,1,1,12,False,ABetaA21G amyloidosis,0.0,mondo:0011913,0.125
+oracle_refined_hits10_sensitivity,mondo:0009830,20,6,13,False,parkinsonian-pyramidal syndrome,0.17782168978975482,mondo:0011913,0.125
+oracle_refined_hits10_sensitivity,mondo:0008769,9,2,14,False,neuronal ceroid lipofuscinosis 2,0.11009637651263607,mondo:0011913,0.125
+oracle_refined_hits10_sensitivity,mondo:0011025,1,1,15,False,Cayman type cerebellar ataxia,0.09304842103984709,mondo:0011913,0.125
+oracle_refined_hits10_sensitivity,mondo:0014975,132,18,16,True,autosomal recessive spastic paraplegia type 78,0.19462473604038075,mondo:0011913,0.25
+oracle_refined_hits10_sensitivity,mondo:0019405,19,3,17,False,facial onset sensory and motor neuronopathy,0.0,mondo:0011913,0.25
+oracle_refined_hits10_sensitivity,mondo:0010196,857,17,18,False,Werner syndrome,0.0,mondo:0011913,0.375
+oracle_refined_hits10_sensitivity,mondo:0018911,389,4,19,False,maturity-onset diabetes of the young,0.0,mondo:0011913,0.225
+oracle_refined_hits10_sensitivity,mondo:0010578,12,1,20,False,deafness dystonia syndrome,0.1333662673423161,mondo:0011913,0.15625
+oracle_refined_hits10_sensitivity,mondo:0010559,34,1,21,False,MASA syndrome,0.0,mondo:0011913,0.125
+oracle_refined_hits10_sensitivity,mondo:0008311,12,1,23,False,progeria-short stature-pigmented nevi syndrome,0.03829197905337418,mondo:0011913,0.18225000000000002
+oracle_refined_hits10_sensitivity,mondo:0014367,17,1,24,False,Aicardi-Goutieres syndrome 7,0.10418645221412465,mondo:0011913,0.25
+oracle_refined_hits10_sensitivity,mondo:0010031,111,4,25,False,Sjogren-Larsson syndrome,0.04181210050035454,mondo:0011913,0.375
+oracle_refined_hits10_sensitivity,mondo:0002017,122,5,26,False,olivopontocerebellar atrophy,0.0,mondo:0011913,0.15125000000000002
+oracle_refined_hits10_sensitivity,mondo:0032906,10,2,27,False,"spastic paraplegia 82, autosomal recessive",0.055048188256318034,mondo:0011913,0.171875
+oracle_refined_hits10_sensitivity,mondo:0010046,15,1,28,False,hereditary spastic paraplegia 23,0.04891159880445185,mondo:0011913,0.084375
+oracle_refined_hits10_sensitivity,mondo:0100267,17,1,29,False,peroxisome biogenesis disorder due to PEX13 defect,0.0,mondo:0011913,0.061875000000000006
+deployable_phenotype_cosine,mondo:0030634,9,5,,False,"leukoencephalopathy, hereditary diffuse, with spheroids 2",0.3418817293789138,mondo:0011913,0.3418817293789138
+deployable_phenotype_cosine,mondo:0800027,45,8,,False,"leukoencephalopathy, diffuse hereditary, with spheroids 1",0.32433748657040123,mondo:0011913,0.32433748657040123
+deployable_phenotype_cosine,mondo:0010808,44,5,,False,fatal familial insomnia,0.30151134457776363,mondo:0011913,0.30151134457776363
+deployable_phenotype_cosine,mondo:0008083,84,20,,True,"ceroid lipofuscinosis, neuronal, 4 (Kufs type)",0.28603877677367767,mondo:0011913,0.28603877677367767
+deployable_phenotype_cosine,mondo:0014641,31,3,,False,frontotemporal dementia and/or amyotrophic lateral sclerosis 4,0.28603877677367767,mondo:0011913,0.28603877677367767
+deployable_phenotype_cosine,mondo:0032737,24,7,,False,"spastic paraplegia 80, autosomal dominant",0.28603877677367767,mondo:0011913,0.28603877677367767
+deployable_phenotype_cosine,mondo:0012181,6,0,,False,hereditary spastic paraplegia 27,0.2842676218074806,mondo:0011913,0.2842676218074806
+deployable_phenotype_cosine,mondo:0011671,145,15,,False,Huntington disease-like 2,0.27914526311954124,mondo:0011913,0.27914526311954124
+deployable_phenotype_cosine,mondo:0011803,49,5,,False,hereditary spastic paraplegia 7,0.27695585470349865,mondo:0011913,0.27695585470349865
+deployable_phenotype_cosine,mondo:0008199,66,8,,False,late-onset Parkinson disease,0.27247463045653303,mondo:0011913,0.27247463045653303
+oracle_refined_mrr,mondo:0008407,1,1,1,False,"neurogenic scapuloperoneal syndrome, Kaeser type",0.02830692585361489,mondo:0012853,0.125
+oracle_refined_mrr,mondo:0017948,1,1,2,False,ABetaA21G amyloidosis,0.0,mondo:0012853,0.125
+oracle_refined_mrr,mondo:0013932,2,1,3,False,peroxisome biogenesis disorder 5A (Zellweger),0.16413304107465318,mondo:0012853,0.03515625
+oracle_refined_mrr,mondo:0009133,294,32,4,True,"cerebellar ataxia, intellectual disability, and dysequilibrium",0.0,mondo:0012853,2.0
+oracle_refined_mrr,mondo:0100322,69,7,5,False,non-Zellweger spectrum disorder,0.0,mondo:0012853,1.0
+oracle_refined_mrr,mondo:0011583,40,4,6,False,"cerebral amyloid angiopathy, APP-related",0.029462782549439483,mondo:0012853,0.1375
+oracle_refined_mrr,mondo:0016364,46,13,7,False,Joubert syndrome with ocular defect,0.17309692896316617,mondo:0012853,0.125
+oracle_refined_mrr,mondo:0017160,412,24,8,False,behavioral variant of frontotemporal dementia,0.0,mondo:0012853,0.12375000000000001
+oracle_refined_mrr,mondo:0019261,49,6,9,False,infantile neuronal ceroid lipofuscinosis,0.0,mondo:0012853,0.09112500000000001
+oracle_refined_mrr,mondo:0018926,173,21,10,False,human prion disease,0.0,mondo:0012853,0.15625
+oracle_refined_mrr,mondo:0018346,41,5,11,False,ferro-cerebro-cutaneous syndrome,0.05954913341754137,mondo:0012853,0.046875
+oracle_refined_mrr,mondo:0957266,8,1,12,False,RECON progeroid syndrome,0.04966996338993914,mondo:0012853,0.05625
+oracle_refined_mrr,mondo:0011897,5,1,13,False,leukoencephalopathy-ataxia-hypodontia-hypomyelination syndrome,0.06622661785325219,mondo:0012853,0.015625
+oracle_refined_mrr,mondo:0019405,19,1,14,False,facial onset sensory and motor neuronopathy,0.0,mondo:0012853,0.03125
+oracle_refined_mrr,mondo:0100165,381,6,15,False,permanent neonatal diabetes mellitus 1,0.07216878364870323,mondo:0012853,0.0322265625
+oracle_refined_mrr,mondo:0017196,7,1,16,False,osteogenesis imperfecta-retinopathy-seizures-intellectual disability syndrome,0.0,mondo:0012853,0.03125
+oracle_refined_mrr,mondo:0004976,1484,41,17,True,amyotrophic lateral sclerosis,0.05412658773652742,mondo:0012853,0.15625
+oracle_refined_mrr,oba:0005494,150,2,18,False,aging rate,0.0,mondo:0012853,0.234375
+oracle_refined_mrr,mondo:0009419,137,3,19,False,Woodhouse-Sakati syndrome,0.037267799624996496,mondo:0012853,0.1375
+oracle_refined_mrr,mondo:0008694,6,2,20,False,pseudoprogeria syndrome,0.09682458365518543,mondo:0012853,0.234375
+oracle_refined_mrr,mondo:0012453,5,1,21,False,hereditary spastic paraplegia 31,0.02341464528954235,mondo:0012853,0.1875
+oracle_refined_mrr,mondo:0014601,6,1,22,False,autosomal recessive spinocerebellar ataxia 20,0.07009651926150554,mondo:0012853,0.125
+oracle_refined_mrr,mondo:0008452,26,2,23,False,"spinal muscular atrophy, facioscapulohumeral type",0.05892556509887897,mondo:0012853,0.4296875
+oracle_refined_mrr,mondo:0013951,2,1,24,False,peroxisome biogenesis disorder 12A (Zellweger),0.13074409009212268,mondo:0012853,0.1875
+oracle_refined_mrr,mondo:0014807,6,2,25,False,spinal muscular atrophy with congenital bone fractures 2,0.10206207261596575,mondo:0012853,0.3125
+oracle_refined_mrr,mondo:0044877,31,2,26,False,paraneoplastic cerebellar degeneration,0.0,mondo:0012853,0.625
+oracle_refined_mrr,mondo:0010079,96,4,28,False,Canavan disease,0.02001601922563589,mondo:0012853,0.1125
+oracle_refined_hits10_sensitivity,mondo:0004885,12,4,1,False,choroidal sclerosis,0.0,mondo:0012853,0.05625
+oracle_refined_hits10_sensitivity,mondo:0008407,1,1,2,False,"neurogenic scapuloperoneal syndrome, Kaeser type",0.02830692585361489,mondo:0012853,0.125
+oracle_refined_hits10_sensitivity,mondo:0017948,1,1,3,False,ABetaA21G amyloidosis,0.0,mondo:0012853,0.125
+oracle_refined_hits10_sensitivity,mondo:0013932,2,1,4,False,peroxisome biogenesis disorder 5A (Zellweger),0.16413304107465318,mondo:0012853,0.125
+oracle_refined_hits10_sensitivity,mondo:0015339,153,24,5,True,adrenomyeloneuropathy,0.0,mondo:0012853,1.0
+oracle_refined_hits10_sensitivity,mondo:0010006,215,12,6,False,Sandhoff disease,0.016778901380350607,mondo:0012853,0.1125
+oracle_refined_hits10_sensitivity,mondo:0013523,35,11,7,False,Nestor-Guillermo progeria syndrome,0.14580296087995107,mondo:0012853,0.5
+oracle_refined_hits10_sensitivity,mondo:0015140,167,10,8,False,early-onset autosomal dominant Alzheimer disease,0.0,mondo:0012853,0.1125
+oracle_refined_hits10_sensitivity,mondo:0018911,389,19,9,False,maturity-onset diabetes of the young,0.0,mondo:0012853,0.11137500000000002
+oracle_refined_hits10_sensitivity,mondo:0008695,58,5,10,False,chorea-acanthocytosis,0.0,mondo:0012853,0.25
+oracle_refined_hits10_sensitivity,mondo:0012414,7,2,11,False,neuronal ceroid lipofuscinosis 10,0.09165444688834581,mondo:0012853,0.10125
+oracle_refined_hits10_sensitivity,mondo:0054817,6,1,12,False,"leukodystrophy, hypomyelinating, 17",0.09820927516479827,mondo:0012853,0.125
+oracle_refined_hits10_sensitivity,mondo:0011402,11,1,13,False,congenital cataracts-facial dysmorphism-neuropathy syndrome,0.01750350105035012,mondo:0012853,0.03796875
+oracle_refined_hits10_sensitivity,mondo:0013486,877,10,14,False,spinocerebellar ataxia type 32,0.03857583749052298,mondo:0012853,0.09375
+oracle_refined_hits10_sensitivity,mondo:0018866,232,17,15,False,Aicardi-Goutieres syndrome,0.0,mondo:0012853,0.1125
+oracle_refined_hits10_sensitivity,mondo:0017917,44,3,16,False,maternally-inherited spastic paraplegia,0.0,mondo:0012853,0.2025
+oracle_refined_hits10_sensitivity,mondo:0013951,2,1,17,False,peroxisome biogenesis disorder 12A (Zellweger),0.13074409009212268,mondo:0012853,0.125
+oracle_refined_hits10_sensitivity,mondo:0011771,26,1,18,False,"neuronopathy, distal hereditary motor, autosomal recessive 3",0.0,mondo:0012853,0.25
+oracle_refined_hits10_sensitivity,mondo:0010839,47,2,19,False,"neuronopathy, distal hereditary motor, autosomal dominant 8",0.0625,mondo:0012853,0.1125
+oracle_refined_hits10_sensitivity,mondo:0008694,6,2,20,False,pseudoprogeria syndrome,0.09682458365518543,mondo:0012853,0.125
+oracle_refined_hits10_sensitivity,mondo:0012905,3,1,21,False,hypomyelinating leukodystrophy 6,0.05499266813300749,mondo:0012853,0.125
+oracle_refined_hits10_sensitivity,mondo:0017947,11,3,22,False,"ABeta amyloidosis, Italian type",0.0,mondo:0012853,0.225
+oracle_refined_hits10_sensitivity,mondo:0011038,29,3,23,False,cerebellar ataxia-areflexia-pes cavus-optic atrophy-sensorineural hearing loss syndrome,0.033113308926626096,mondo:0012853,0.15625
+oracle_refined_hits10_sensitivity,mondo:0018342,18,1,24,False,Joubert syndrome with Jeune asphyxiating thoracic dystrophy,0.06900655593423542,mondo:0012853,0.1375
+oracle_refined_hits10_sensitivity,mondo:0000902,24,1,25,False,agenesis of the corpus callosum with peripheral neuropathy,0.08111071056538127,mondo:0012853,0.15625
+oracle_refined_hits10_sensitivity,mondo:0009841,25,1,26,False,PEHO syndrome,0.07216878364870323,mondo:0012853,0.15625
+deployable_phenotype_cosine,orphanet:2963,10,3,,False,"Progeroid syndrome, Petty type",1.0,mondo:0012853,1.0
+deployable_phenotype_cosine,orphanet:276432,1,0,,False,Premature aging appearance-developmental delay-cardiac arrhythmia syndrome,0.24687096555050939,mondo:0012853,0.24687096555050939
+deployable_phenotype_cosine,mondo:0014176,13,0,,False,"hypotonia, infantile, with psychomotor retardation and characteristic facies",0.2288021576612147,mondo:0012853,0.2288021576612147
+deployable_phenotype_cosine,mondo:0024567,5,0,,False,"hypotonia, infantile, with psychomotor retardation and characteristic facies 1",0.2288021576612147,mondo:0012853,0.2288021576612147
+deployable_phenotype_cosine,mondo:0011150,29,4,,False,acroosteolysis-keloid-like lesions-premature aging syndrome,0.21859641244629688,mondo:0012853,0.21859641244629688
+deployable_phenotype_cosine,orphanet:75496,45,5,,False,"Ehlers-Danlos syndrome, progeroid type",0.18495750945292896,mondo:0012853,0.18495750945292896
+deployable_phenotype_cosine,mondo:0014831,2,0,,False,progeroid and marfanoid aspect-lipodystrophy syndrome,0.1732050807568877,mondo:0012853,0.1732050807568877
+deployable_phenotype_cosine,mondo:0016364,46,13,,False,Joubert syndrome with ocular defect,0.17309692896316617,mondo:0012853,0.17309692896316617
+deployable_phenotype_cosine,mondo:0014688,10,1,,False,short-rib thoracic dysplasia 14 with polydactyly,0.17251638983558856,mondo:0012853,0.17251638983558856
+deployable_phenotype_cosine,mondo:0008953,21,1,,False,peroxisome biogenesis disorder 1A (Zellweger),0.16703827619526523,mondo:0012853,0.16703827619526523
+oracle_refined_mrr,mondo:0008311,12,5,1,False,progeria-short stature-pigmented nevi syndrome,0.1382602259640567,mondo:0014157,0.125
+oracle_refined_mrr,mondo:0020380,2932,17,2,False,autosomal dominant cerebellar ataxia,0.0,mondo:0014157,0.15625
+oracle_refined_mrr,mondo:0008948,317,8,3,False,cerebrotendinous xanthomatosis,0.030816677568068284,mondo:0014157,0.1375
+oracle_refined_mrr,mondo:0030885,20,1,4,False,amyotrophic lateral sclerosis 26 with or without frontotemporal dementia,0.05555555555555555,mondo:0014157,0.084375
+oracle_refined_mrr,mondo:0007669,307,9,5,False,renal cysts and diabetes syndrome,0.0949157995752499,mondo:0014157,0.15625
+oracle_refined_mrr,mondo:0008452,26,1,6,False,"spinal muscular atrophy, facioscapulohumeral type",0.1111111111111111,mondo:0014157,0.125
+oracle_refined_mrr,mondo:0020047,329,1,7,False,autosomal recessive syndromic cerebellar ataxia,0.0,mondo:0014157,0.10125
+oracle_refined_mrr,mondo:0012480,214,7,8,False,"diabetes mellitus, transient neonatal, 2",0.1111111111111111,mondo:0014157,0.1375
+oracle_refined_mrr,mondo:0018203,41,1,9,False,LMNA-related cardiocutaneous progeria syndrome,0.0,mondo:0014157,0.1125
+oracle_refined_mrr,mondo:0020250,235,2,10,False,autosomal dominant optic atrophy,0.0,mondo:0014157,0.125
+oracle_refined_mrr,oba:0005494,150,2,11,False,aging rate,0.0,mondo:0014157,0.13612500000000002
+oracle_refined_mrr,mondo:0018544,303,4,12,False,adrenoleukodystrophy,0.0,mondo:0014157,0.1375
+oracle_refined_mrr,mondo:0008972,36,1,13,False,rhizomelic chondrodysplasia punctata type 1,0.07147416898918632,mondo:0014157,0.125
+oracle_refined_hits10_sensitivity,mondo:0008311,12,5,1,False,progeria-short stature-pigmented nevi syndrome,0.1382602259640567,mondo:0014157,0.125
+oracle_refined_hits10_sensitivity,mondo:0020380,2932,17,2,False,autosomal dominant cerebellar ataxia,0.0,mondo:0014157,0.0140625
+oracle_refined_hits10_sensitivity,mondo:0030880,16,2,3,False,mandibuloacral dysplasia progeroid syndrome,0.17391639824998364,mondo:0014157,0.125
+oracle_refined_hits10_sensitivity,mondo:0015548,1624,10,4,False,Huntington disease-like syndrome,0.0,mondo:0014157,0.25
+oracle_refined_hits10_sensitivity,mondo:0010196,857,11,5,False,Werner syndrome,0.26403934479377983,mondo:0014157,0.03515625
+oracle_refined_hits10_sensitivity,mondo:0008948,317,8,6,False,cerebrotendinous xanthomatosis,0.030816677568068284,mondo:0014157,0.15125000000000002
+oracle_refined_hits10_sensitivity,mondo:0009672,138,2,7,False,"spinal muscular atrophy, type III",0.0,mondo:0014157,0.25
+oracle_refined_hits10_sensitivity,mondo:0100165,381,12,8,False,permanent neonatal diabetes mellitus 1,0.06804138174397717,mondo:0014157,0.1875
+oracle_refined_hits10_sensitivity,mondo:0009959,12,1,9,False,peroxisome biogenesis disorder type 3B,0.1005037815259212,mondo:0014157,0.1125
+oracle_refined_hits10_sensitivity,oba:0005494,150,2,10,False,aging rate,0.0,mondo:0014157,0.10209375000000002
+oracle_refined_hits10_sensitivity,mondo:0010079,96,1,11,False,Canavan disease,0.0,mondo:0014157,0.06150937500000001
+deployable_phenotype_cosine,mondo:0010196,857,11,,False,Werner syndrome,0.26403934479377983,mondo:0014157,0.26403934479377983
+deployable_phenotype_cosine,mondo:0030880,16,2,,False,mandibuloacral dysplasia progeroid syndrome,0.17391639824998364,mondo:0014157,0.17391639824998364
+deployable_phenotype_cosine,mondo:0012590,8,0,,False,XFE progeroid syndrome,0.15819299929208316,mondo:0014157,0.15819299929208316
+deployable_phenotype_cosine,mondo:0013240,3,0,,False,maturity-onset diabetes of the young type 10,0.15713484026367722,mondo:0014157,0.15713484026367722
+deployable_phenotype_cosine,mondo:0008311,12,5,,False,progeria-short stature-pigmented nevi syndrome,0.1382602259640567,mondo:0014157,0.1382602259640567
+deployable_phenotype_cosine,mondo:0012853,230,6,,False,Fontaine progeroid syndrome,0.13749298523071757,mondo:0014157,0.13749298523071757
+deployable_phenotype_cosine,orphanet:2963,10,1,,False,"Progeroid syndrome, Petty type",0.13749298523071757,mondo:0014157,0.13749298523071757
+deployable_phenotype_cosine,mondo:0011668,5,0,,False,maturity-onset diabetes of the young type 6,0.13608276348795434,mondo:0014157,0.13608276348795434
+deployable_phenotype_cosine,mondo:0011101,22,0,,False,peroxisome biogenesis disorder 1B,0.12909944487358058,mondo:0014157,0.12909944487358058
+deployable_phenotype_cosine,mondo:0014176,13,0,,False,"hypotonia, infantile, with psychomotor retardation and characteristic facies",0.12326671027227314,mondo:0014157,0.12326671027227314
+oracle_refined_mrr,mondo:0017639,7,6,1,False,carbon monoxide-induced parkinsonism,0.0,mondo:0957576,0.125
+oracle_refined_mrr,mondo:0011862,22,14,2,False,hereditary spastic paraplegia 24,0.10206207261596577,mondo:0957576,0.125
+oracle_refined_mrr,mondo:0017636,37,16,3,False,hemiparkinsonism-hemiatrophy syndrome,0.0,mondo:0957576,0.1375
+oracle_refined_mrr,mondo:0014813,25,11,4,False,hypomyelinating leukodystrophy 13,0.05773502691896257,mondo:0957576,0.1375
+oracle_refined_mrr,mondo:0020505,23,7,5,False,ravine syndrome,0.0,mondo:0957576,0.1171875
+oracle_refined_mrr,mondo:0018544,303,9,6,False,adrenoleukodystrophy,0.0,mondo:0957576,0.1125
+oracle_refined_mrr,mondo:0013905,1,1,7,False,autosomal recessive spinocerebellar ataxia 13,0.10206207261596577,mondo:0957576,0.125
+oracle_refined_mrr,mondo:0013645,1,1,8,False,autosomal recessive spinocerebellar ataxia 11,0.07715167498104596,mondo:0957576,0.125
+oracle_refined_mrr,mondo:0017224,1,1,9,False,Pelizaeus-Merzbacher disease in female carriers,0.0,mondo:0957576,0.125
+oracle_refined_mrr,mondo:0009480,153,3,10,False,Joubert syndrome with oculorenal defect,0.05227083734893167,mondo:0957576,0.09375
+oracle_refined_mrr,mondo:0012522,302,1,11,False,"diabetes mellitus, transient neonatal, 3",0.0,mondo:0957576,0.028125
+oracle_refined_mrr,mondo:0008938,46,1,12,False,early-onset cerebellar ataxia with retained tendon reflexes,0.0,mondo:0957576,0.09375
+oracle_refined_mrr,mondo:0015339,153,5,13,False,adrenomyeloneuropathy,0.0,mondo:0957576,0.125
+oracle_refined_mrr,mondo:0010382,371,34,14,True,fragile X-associated tremor/ataxia syndrome,0.24056261216234406,mondo:0957576,0.1875
+oracle_refined_mrr,mondo:0007403,114,10,15,False,inherited Creutzfeldt-Jakob disease,0.1203858530857692,mondo:0957576,0.09375
+oracle_refined_mrr,mondo:0030089,467,4,16,False,"diabetes mellitus, permanent neonatal 4",0.10206207261596577,mondo:0957576,0.1125
+oracle_refined_mrr,mondo:0009567,408,3,17,False,Marinesco-Sjogren syndrome,0.09901475429766744,mondo:0957576,0.1375
+oracle_refined_hits10_sensitivity,mondo:0011862,22,14,1,False,hereditary spastic paraplegia 24,0.10206207261596577,mondo:0957576,0.15625
+oracle_refined_hits10_sensitivity,mondo:0017639,7,6,2,False,carbon monoxide-induced parkinsonism,0.0,mondo:0957576,0.375
+oracle_refined_hits10_sensitivity,mondo:0032758,9,4,3,False,"neurodegeneration, early-onset, with choreoathetoid movements and microcytic anemia",0.051031036307982884,mondo:0957576,0.09375
+oracle_refined_hits10_sensitivity,mondo:0013645,1,1,4,False,autosomal recessive spinocerebellar ataxia 11,0.07715167498104596,mondo:0957576,0.125
+oracle_refined_hits10_sensitivity,mondo:0013905,1,1,5,False,autosomal recessive spinocerebellar ataxia 13,0.10206207261596577,mondo:0957576,0.125
+oracle_refined_hits10_sensitivity,mondo:0017830,1,1,6,False,severe Canavan disease,0.0,mondo:0957576,0.125
+oracle_refined_hits10_sensitivity,mondo:0017721,2,1,7,False,"Sandhoff disease, infantile form",0.04745789978762495,mondo:0957576,0.0625
+oracle_refined_hits10_sensitivity,mondo:0020129,234,16,9,False,acquired motor neuron disease,0.0,mondo:0957576,0.3125
+oracle_refined_hits10_sensitivity,mondo:0000902,24,1,10,False,agenesis of the corpus callosum with peripheral neuropathy,0.07647191129018725,mondo:0957576,0.09375
+oracle_refined_hits10_sensitivity,mondo:0011583,40,1,11,False,"cerebral amyloid angiopathy, APP-related",0.0,mondo:0957576,0.09375
+oracle_refined_hits10_sensitivity,mondo:0017224,1,1,12,False,Pelizaeus-Merzbacher disease in female carriers,0.0,mondo:0957576,0.125
+oracle_refined_hits10_sensitivity,mondo:0018544,303,9,13,False,adrenoleukodystrophy,0.0,mondo:0957576,0.125
+oracle_refined_hits10_sensitivity,mondo:0100165,381,4,14,False,permanent neonatal diabetes mellitus 1,0.10206207261596577,mondo:0957576,0.03125
+deployable_phenotype_cosine,mondo:0009830,20,5,,False,parkinsonian-pyramidal syndrome,0.4213504858001922,mondo:0957576,0.4213504858001922
+deployable_phenotype_cosine,mondo:0008838,47,15,,False,ataxia - deafness - intellectual disability syndrome,0.2886751345948129,mondo:0957576,0.2886751345948129
+deployable_phenotype_cosine,mondo:0010049,3,1,,False,spastic paraplegia-glaucoma-intellectual disability syndrome,0.2886751345948129,mondo:0957576,0.2886751345948129
+deployable_phenotype_cosine,mondo:0013060,1,0,,False,autosomal recessive Parkinson disease 14,0.27386127875258304,mondo:0957576,0.27386127875258304
+deployable_phenotype_cosine,mondo:0014290,53,10,,False,neurodegeneration with brain iron accumulation 6,0.2727723627949905,mondo:0957576,0.2727723627949905
+deployable_phenotype_cosine,mondo:0013110,29,2,,False,neurodegenerative syndrome due to cerebral folate transport deficiency,0.2581988897471611,mondo:0957576,0.2581988897471611
+deployable_phenotype_cosine,mondo:0010382,371,34,,True,fragile X-associated tremor/ataxia syndrome,0.24056261216234406,mondo:0957576,0.24056261216234406
+deployable_phenotype_cosine,mondo:0008695,58,0,,False,chorea-acanthocytosis,0.2311250817605121,mondo:0957576,0.2311250817605121
+deployable_phenotype_cosine,mondo:0010476,145,26,,True,neurodegeneration with brain iron accumulation 5,0.21442250696755896,mondo:0957576,0.21442250696755896
+deployable_phenotype_cosine,mondo:0008767,27,0,,False,neuronal ceroid lipofuscinosis 3,0.20412414523193154,mondo:0957576,0.20412414523193154
+oracle_refined_mrr,mondo:0016089,2,2,1,False,infantile Krabbe disease,0.0,mondo:0008199,0.125
+oracle_refined_mrr,mondo:0009830,20,12,2,False,parkinsonian-pyramidal syndrome,0.26648544566940835,mondo:0008199,0.15125000000000002
+oracle_refined_mrr,mondo:0022308,154,15,3,False,corticobasal degeneration disorder,0.0,mondo:0008199,0.09375
+oracle_refined_mrr,mondo:0011299,66,14,4,False,Huntington disease-like 1,0.25819888974716115,mondo:0008199,0.171875
+oracle_refined_mrr,mondo:0015339,153,7,5,False,adrenomyeloneuropathy,0.0,mondo:0008199,0.25
+oracle_refined_mrr,mondo:0019234,355,6,6,False,peroxisome biogenesis disorder,0.0,mondo:0008199,0.1375
+oracle_refined_mrr,mondo:0013060,1,1,7,False,autosomal recessive Parkinson disease 14,0.28867513459481287,mondo:0008199,0.125
+oracle_refined_mrr,mondo:0017830,1,1,8,False,severe Canavan disease,0.0,mondo:0008199,0.125
+oracle_refined_mrr,mondo:0008133,100,2,9,False,optic atrophy 3,0.12171612389003691,mondo:0008199,0.0625
+oracle_refined_mrr,mondo:0020507,22,1,10,False,leukoencephalopathy with vanishing white matter 1,0.06780635036208105,mondo:0008199,0.03125
+oracle_refined_hits10_sensitivity,mondo:0009830,20,12,1,False,parkinsonian-pyramidal syndrome,0.26648544566940835,mondo:0008199,0.375
+oracle_refined_hits10_sensitivity,mondo:0016089,2,2,2,False,infantile Krabbe disease,0.0,mondo:0008199,0.25
+oracle_refined_hits10_sensitivity,mondo:0013060,1,1,3,False,autosomal recessive Parkinson disease 14,0.28867513459481287,mondo:0008199,0.25
+oracle_refined_hits10_sensitivity,mondo:0017830,1,1,4,False,severe Canavan disease,0.0,mondo:0008199,0.125
+oracle_refined_hits10_sensitivity,mondo:0013737,3,1,5,False,hereditary spastic paraplegia 46,0.09004503377814962,mondo:0008199,0.1375
+oracle_refined_hits10_sensitivity,mondo:0015333,1589,18,6,False,progeroid syndrome,0.0,mondo:0008199,0.151875
+oracle_refined_hits10_sensitivity,mondo:0017639,7,3,8,False,carbon monoxide-induced parkinsonism,0.0,mondo:0008199,0.09375
+oracle_refined_hits10_sensitivity,mondo:0022308,154,15,9,False,corticobasal degeneration disorder,0.0,mondo:0008199,0.6875
+oracle_refined_hits10_sensitivity,mondo:0010041,145,6,10,False,Charlevoix-Saguenay spastic ataxia,0.05923488777590923,mondo:0008199,0.45
+oracle_refined_hits10_sensitivity,mondo:0009744,191,1,11,False,neuronal ceroid lipofuscinosis 1,0.09258200997725516,mondo:0008199,0.1875
+oracle_refined_hits10_sensitivity,mondo:0011397,26,3,12,False,"autosomal dominant cerebellar ataxia, deafness and narcolepsy",0.14907119849998599,mondo:0008199,0.25
+oracle_refined_hits10_sensitivity,mondo:0011299,66,14,13,False,Huntington disease-like 1,0.25819888974716115,mondo:0008199,0.22687500000000005
+oracle_refined_hits10_sensitivity,mondo:0036193,65,13,14,False,parkinsonism with polyneuropathy,0.29277002188455997,mondo:0008199,0.45
+oracle_refined_hits10_sensitivity,mondo:0100165,381,3,15,False,permanent neonatal diabetes mellitus 1,0.0,mondo:0008199,0.75
+oracle_refined_hits10_sensitivity,mondo:0002017,122,4,16,False,olivopontocerebellar atrophy,0.0,mondo:0008199,0.275
+oracle_refined_hits10_sensitivity,mondo:0009419,137,3,17,False,Woodhouse-Sakati syndrome,0.1,mondo:0008199,0.12375000000000001
+oracle_refined_hits10_sensitivity,mondo:0014367,17,3,18,False,Aicardi-Goutieres syndrome 7,0.044609973674547054,mondo:0008199,0.0759375
+oracle_refined_hits10_sensitivity,mondo:0030362,14,3,19,False,Aicardi-Goutieres syndrome 9,0.046004370622823615,mondo:0008199,0.125
+oracle_refined_hits10_sensitivity,mondo:0010287,2,1,21,False,hereditary spastic paraplegia 16,0.03806934938134405,mondo:0008199,0.15125000000000002
+oracle_refined_hits10_sensitivity,mondo:0018926,173,5,22,False,human prion disease,0.0,mondo:0008199,0.1375
+oracle_refined_hits10_sensitivity,mondo:0010785,110,2,24,False,maternally-inherited diabetes and deafness,0.04714045207910317,mondo:0008199,0.0078125
+oracle_refined_hits10_sensitivity,mondo:0018133,6,1,27,False,attenuated Chédiak-Higashi syndrome,0.0,mondo:0008199,0.25
+oracle_refined_hits10_sensitivity,mondo:0020505,23,3,28,False,ravine syndrome,0.0,mondo:0008199,0.140625
+oracle_refined_hits10_sensitivity,mondo:0011101,22,1,29,False,peroxisome biogenesis disorder 1B,0.0,mondo:0008199,0.25
+deployable_phenotype_cosine,mondo:0010808,44,3,,False,fatal familial insomnia,0.34426518632954817,mondo:0008199,0.34426518632954817
+deployable_phenotype_cosine,mondo:0010709,131,15,,False,early-onset parkinsonism-intellectual disability syndrome,0.3113995776646092,mondo:0008199,0.3113995776646092
+deployable_phenotype_cosine,mondo:0800027,45,9,,False,"leukoencephalopathy, diffuse hereditary, with spheroids 1",0.3086066999241838,mondo:0008199,0.3086066999241838
+deployable_phenotype_cosine,mondo:0007105,52,7,,False,frontotemporal dementia and/or amyotrophic lateral sclerosis 1,0.29814239699997197,mondo:0008199,0.29814239699997197
+deployable_phenotype_cosine,mondo:0030634,9,3,,False,"leukoencephalopathy, hereditary diffuse, with spheroids 2",0.29277002188455997,mondo:0008199,0.29277002188455997
+deployable_phenotype_cosine,mondo:0036193,65,13,,False,parkinsonism with polyneuropathy,0.29277002188455997,mondo:0008199,0.29277002188455997
+deployable_phenotype_cosine,mondo:0013060,1,1,,False,autosomal recessive Parkinson disease 14,0.28867513459481287,mondo:0008199,0.28867513459481287
+deployable_phenotype_cosine,mondo:0013208,2,0,,False,cirrhosis - dystonia - polycythemia - hypermanganesemia syndrome,0.27888667551135854,mondo:0008199,0.27888667551135854
+deployable_phenotype_cosine,mondo:0010459,88,10,,False,amyotrophic lateral sclerosis type 15,0.27386127875258304,mondo:0008199,0.27386127875258304
+deployable_phenotype_cosine,mondo:0011913,75,8,,False,Alzheimer disease 3,0.27247463045653303,mondo:0008199,0.27247463045653303
+oracle_refined_mrr,mondo:0014589,2,2,1,False,maturity-onset diabetes of the young type 13,0.13678822577626595,mondo:0007669,0.125
+oracle_refined_mrr,mondo:0013930,8,5,2,False,peroxisome biogenesis disorder 4A (Zellweger),0.039872611141445,mondo:0007669,0.12375000000000001
+oracle_refined_mrr,mondo:0013936,20,8,3,False,peroxisome biogenesis disorder 6A (Zellweger),0.039872611141445,mondo:0007669,0.1375
+oracle_refined_mrr,oba:0005494,150,7,4,False,aging rate,0.0,mondo:0007669,0.3125
+oracle_refined_mrr,mondo:0010079,96,1,5,False,Canavan disease,0.0,mondo:0007669,0.1875
+oracle_refined_mrr,mondo:0012192,335,27,6,False,permanent neonatal diabetes mellitus-pancreatic and cerebellar agenesis syndrome,0.06105625108726636,mondo:0007669,0.15625
+oracle_refined_mrr,mondo:0030087,7,3,7,False,"diabetes mellitus, permanent neonatal 2",0.04393747751637468,mondo:0007669,0.125
+oracle_refined_mrr,mondo:0008215,110,3,8,False,adult-onset autosomal dominant demyelinating leukodystrophy,0.031068488300060003,mondo:0007669,0.084375
+oracle_refined_mrr,mondo:0013058,7,2,9,False,cystic leukoencephalopathy without megalencephaly,0.0,mondo:0007669,0.125
+oracle_refined_mrr,mondo:0018866,232,9,10,False,Aicardi-Goutieres syndrome,0.0,mondo:0007669,0.28125
+oracle_refined_mrr,mondo:0013952,6,2,11,False,peroxisome biogenesis disorder 13A (Zellweger),0.0,mondo:0007669,0.084375
+oracle_refined_mrr,mondo:0019037,1681,43,12,True,progressive supranuclear palsy,0.0,mondo:0007669,0.0390625
+oracle_refined_mrr,mondo:0010894,42,13,13,False,maturity-onset diabetes of the young type 3,0.14704292441876154,mondo:0007669,0.275
+oracle_refined_mrr,mondo:0010785,110,7,14,False,maternally-inherited diabetes and deafness,0.0,mondo:0007669,0.09375
+oracle_refined_mrr,mondo:0019207,10,4,15,False,DEND syndrome,0.05812381937190964,mondo:0007669,0.1375
+oracle_refined_mrr,mondo:0009419,137,15,16,False,Woodhouse-Sakati syndrome,0.060030022518766414,mondo:0007669,0.3125
+oracle_refined_mrr,mondo:0014527,29,3,17,False,progeroid features-hepatocellular carcinoma predisposition syndrome,0.0,mondo:0007669,0.125
+oracle_refined_mrr,mondo:0009092,66,2,18,False,polycystic lipomembranous osteodysplasia with sclerosing leukoencephaly,0.0,mondo:0007669,0.25
+oracle_refined_mrr,mondo:0008443,66,3,19,False,spastic paraplegia-precocious puberty syndrome,0.0,mondo:0007669,0.1375
+oracle_refined_mrr,mondo:0013239,9,1,20,False,hereditary spastic paraplegia 41,0.06711560552140243,mondo:0007669,0.1375
+oracle_refined_mrr,mondo:0014688,10,1,21,False,short-rib thoracic dysplasia 14 with polydactyly,0.0,mondo:0007669,0.1546875
+oracle_refined_mrr,mondo:0957266,8,1,22,False,RECON progeroid syndrome,0.0,mondo:0007669,0.1375
+oracle_refined_hits10_sensitivity,mondo:0007453,16,8,1,False,maturity-onset diabetes of the young type 2,0.1898315991504998,mondo:0007669,0.09112500000000001
+oracle_refined_hits10_sensitivity,mondo:0014589,2,2,2,False,maturity-onset diabetes of the young type 13,0.13678822577626595,mondo:0007669,0.125
+oracle_refined_hits10_sensitivity,mondo:0013240,3,2,3,False,maturity-onset diabetes of the young type 10,0.2013468165642073,mondo:0007669,0.034375
+oracle_refined_hits10_sensitivity,mondo:0010785,110,7,4,False,maternally-inherited diabetes and deafness,0.0,mondo:0007669,0.11390625000000003
+oracle_refined_hits10_sensitivity,mondo:0100263,9,5,5,False,peroxisome biogenesis disorder due to PEX6 defect,0.0,mondo:0007669,0.125
+oracle_refined_hits10_sensitivity,mondo:0100164,532,74,6,True,permanent neonatal diabetes mellitus,0.05812381937190964,mondo:0007669,0.625
+oracle_refined_hits10_sensitivity,mondo:0010894,42,13,7,False,maturity-onset diabetes of the young type 3,0.14704292441876154,mondo:0007669,0.125
+oracle_refined_hits10_sensitivity,mondo:0009585,13,3,8,False,encephalopathy due to beta-mercaptolactate-cysteine disulfiduria,0.0,mondo:0007669,0.0928125
+oracle_refined_hits10_sensitivity,mondo:0014688,10,1,9,False,short-rib thoracic dysplasia 14 with polydactyly,0.0,mondo:0007669,0.10125
+oracle_refined_hits10_sensitivity,mondo:0017730,10,1,10,False,"metachromatic leukodystrophy, adult form",0.0,mondo:0007669,0.09112500000000001
+oracle_refined_hits10_sensitivity,mondo:0011408,46,2,11,False,hereditary spastic paraplegia 10,0.03587480016670876,mondo:0007669,0.25
+oracle_refined_hits10_sensitivity,mondo:0010079,96,1,12,False,Canavan disease,0.0,mondo:0007669,0.20047500000000004
+oracle_refined_hits10_sensitivity,mondo:0012522,302,38,13,True,"diabetes mellitus, transient neonatal, 3",0.04956815970966096,mondo:0007669,0.125
+oracle_refined_hits10_sensitivity,mondo:0019234,355,27,14,False,peroxisome biogenesis disorder,0.0,mondo:0007669,0.11137500000000002
+oracle_refined_hits10_sensitivity,efo:0022597,2150,73,16,True,aging,0.0,mondo:0007669,0.07562500000000001
+oracle_refined_hits10_sensitivity,mondo:0009419,137,15,17,False,Woodhouse-Sakati syndrome,0.060030022518766414,mondo:0007669,0.15625
+oracle_refined_hits10_sensitivity,oba:0005494,150,7,18,False,aging rate,0.0,mondo:0007669,0.1375
+oracle_refined_hits10_sensitivity,mondo:0014527,29,3,19,False,progeroid features-hepatocellular carcinoma predisposition syndrome,0.0,mondo:0007669,0.15125000000000002
+oracle_refined_hits10_sensitivity,mondo:0010046,15,1,20,False,hereditary spastic paraplegia 23,0.0,mondo:0007669,0.12375000000000001
+oracle_refined_hits10_sensitivity,mondo:0850514,158,4,21,False,inclusion body myopathy and brain white matter abnormalities,0.03224129401095805,mondo:0007669,0.10125
+deployable_phenotype_cosine,mondo:0011668,5,3,,False,maturity-onset diabetes of the young type 6,0.23249527748763857,mondo:0007669,0.23249527748763857
+deployable_phenotype_cosine,mondo:0013240,3,2,,False,maturity-onset diabetes of the young type 10,0.2013468165642073,mondo:0007669,0.2013468165642073
+deployable_phenotype_cosine,mondo:0007453,16,8,,False,maturity-onset diabetes of the young type 2,0.1898315991504998,mondo:0007669,0.1898315991504998
+deployable_phenotype_cosine,mondo:0011667,9,4,,False,maturity-onset diabetes of the young type 4,0.1898315991504998,mondo:0007669,0.1898315991504998
+deployable_phenotype_cosine,mondo:0010894,42,13,,False,maturity-onset diabetes of the young type 3,0.14704292441876154,mondo:0007669,0.14704292441876154
+deployable_phenotype_cosine,mondo:0014589,2,2,,False,maturity-onset diabetes of the young type 13,0.13678822577626595,mondo:0007669,0.13678822577626595
+deployable_phenotype_cosine,mondo:0008135,53,1,,False,optic atrophy 13 with retinal and foveal abnormalities,0.11624763874381928,mondo:0007669,0.11624763874381928
+deployable_phenotype_cosine,mondo:0013949,4,0,,False,peroxisome biogenesis disorder 11A (Zellweger),0.10762440050012628,mondo:0007669,0.10762440050012628
+deployable_phenotype_cosine,mondo:0007574,90,1,,False,spinocerebellar ataxia type 34,0.10067340828210365,mondo:0007669,0.10067340828210365
+deployable_phenotype_cosine,mondo:0008452,26,0,,False,"spinal muscular atrophy, facioscapulohumeral type",0.0949157995752499,mondo:0007669,0.0949157995752499
+oracle_refined_mrr,mondo:0010796,10,8,1,False,"Parkinson disease, mitochondrial",0.0,mondo:0010785,0.125
+oracle_refined_mrr,mondo:0015150,741,12,2,False,complex hereditary spastic paraplegia,0.0,mondo:0010785,0.0625
+oracle_refined_mrr,mondo:0010894,42,5,3,False,maturity-onset diabetes of the young type 3,0.23094010767585027,mondo:0010785,0.25
+oracle_refined_mrr,mondo:0018866,232,4,4,False,Aicardi-Goutieres syndrome,0.0,mondo:0010785,0.125
+oracle_refined_mrr,mondo:0000341,19,1,5,False,paralytic poliomyelitis,0.0,mondo:0010785,0.125
+oracle_refined_mrr,mondo:0020250,235,16,6,False,autosomal dominant optic atrophy,0.0,mondo:0010785,0.10125
+oracle_refined_mrr,mondo:0011144,95,15,7,True,"ceroid lipofuscinosis, neuronal, 6A",0.17213259316477408,mondo:0010785,0.25
+oracle_refined_mrr,oba:0005494,150,2,8,False,aging rate,0.0,mondo:0010785,0.2025
+oracle_refined_mrr,mondo:0018446,157,7,9,False,autosomal recessive cerebellar ataxia - epilepsy - intellectual disability syndrome,0.0,mondo:0010785,0.125
+oracle_refined_mrr,mondo:0015548,1624,28,10,True,Huntington disease-like syndrome,0.0,mondo:0010785,0.125
+oracle_refined_mrr,mondo:0007088,30,1,11,False,Alzheimer disease type 1,0.0,mondo:0010785,0.084375
+oracle_refined_hits10_sensitivity,mondo:0010796,10,8,1,False,"Parkinson disease, mitochondrial",0.0,mondo:0010785,0.5
+oracle_refined_hits10_sensitivity,mondo:0008954,5,1,3,False,peroxisome biogenesis disorder 2A (Zellweger),0.0761386987626881,mondo:0010785,0.0625
+oracle_refined_hits10_sensitivity,mondo:0015150,741,12,4,False,complex hereditary spastic paraplegia,0.0,mondo:0010785,0.6875
+oracle_refined_hits10_sensitivity,mondo:0000341,19,1,5,False,paralytic poliomyelitis,0.0,mondo:0010785,0.1375
+oracle_refined_hits10_sensitivity,mondo:0011038,29,1,6,False,cerebellar ataxia-areflexia-pes cavus-optic atrophy-sensorineural hearing loss syndrome,0.12565617248750865,mondo:0010785,0.28125
+oracle_refined_hits10_sensitivity,mondo:0011327,133,7,8,False,neuronal intranuclear inclusion disease,0.10327955589886445,mondo:0010785,0.1125
+oracle_refined_hits10_sensitivity,mondo:0008948,317,15,9,False,cerebrotendinous xanthomatosis,0.041344911529736156,mondo:0010785,0.55
+oracle_refined_hits10_sensitivity,mondo:0004885,12,2,10,False,choroidal sclerosis,0.0,mondo:0010785,0.09375
+oracle_refined_hits10_sensitivity,mondo:0700282,13,1,11,False,POLR3-related leukodystrophy,0.0,mondo:0010785,0.25
+oracle_refined_hits10_sensitivity,mondo:0007453,16,4,12,False,maturity-onset diabetes of the young type 2,0.0,mondo:0010785,0.309375
+oracle_refined_hits10_sensitivity,mondo:0100164,532,8,13,False,permanent neonatal diabetes mellitus,0.09128709291752768,mondo:0010785,0.0078125
+oracle_refined_hits10_sensitivity,mondo:0030088,40,2,15,False,"diabetes mellitus, permanent neonatal 3",0.06900655593423542,mondo:0010785,0.05625
+oracle_refined_hits10_sensitivity,mondo:0012480,214,6,16,False,"diabetes mellitus, transient neonatal, 2",0.14907119849998599,mondo:0010785,0.0052734375
+oracle_refined_hits10_sensitivity,mondo:0000902,24,6,17,False,agenesis of the corpus callosum with peripheral neuropathy,0.06839855680567694,mondo:0010785,0.275
+oracle_refined_hits10_sensitivity,mondo:0008935,37,4,18,False,cerebellar ataxia-hypogonadism syndrome,0.06454972243679027,mondo:0010785,0.140625
+oracle_refined_hits10_sensitivity,mondo:0011144,95,15,19,True,"ceroid lipofuscinosis, neuronal, 6A",0.17213259316477408,mondo:0010785,0.25
+oracle_refined_hits10_sensitivity,mondo:0012192,335,11,20,False,permanent neonatal diabetes mellitus-pancreatic and cerebellar agenesis syndrome,0.09589266029707683,mondo:0010785,0.5
+oracle_refined_hits10_sensitivity,mondo:0010079,96,11,21,False,Canavan disease,0.0,mondo:0010785,0.55
+oracle_refined_hits10_sensitivity,mondo:0009669,159,7,22,False,"spinal muscular atrophy, type 1",0.0,mondo:0010785,0.5
+oracle_refined_hits10_sensitivity,mondo:0013952,6,1,27,False,peroxisome biogenesis disorder 13A (Zellweger),0.04637388957601683,mondo:0010785,0.0421875
+oracle_refined_hits10_sensitivity,mondo:0012077,62,1,29,False,amyotrophic lateral sclerosis type 8,0.055048188256318034,mondo:0010785,0.0421875
+oracle_refined_hits10_sensitivity,mondo:0007669,307,6,30,False,renal cysts and diabetes syndrome,0.0,mondo:0010785,0.125
+oracle_refined_hits10_sensitivity,mondo:0012514,29,1,31,False,hypomyelinating leukodystrophy 5,0.09759000729485333,mondo:0010785,0.275
+oracle_refined_hits10_sensitivity,mondo:0044877,31,1,32,False,paraneoplastic cerebellar degeneration,0.0,mondo:0010785,0.25
+oracle_refined_hits10_sensitivity,mondo:0017639,7,1,33,False,carbon monoxide-induced parkinsonism,0.0,mondo:0010785,0.15625
+oracle_refined_hits10_sensitivity,mondo:0800027,45,1,34,False,"leukoencephalopathy, diffuse hereditary, with spheroids 1",0.08728715609439695,mondo:0010785,0.15125000000000002
+deployable_phenotype_cosine,mondo:0010894,42,5,,False,maturity-onset diabetes of the young type 3,0.23094010767585027,mondo:0010785,0.23094010767585027
+deployable_phenotype_cosine,mondo:0030514,7,0,,False,"leukodystrophy, hypomyelinating, 23, with ataxia, deafness, liver dysfunction, and dilated cardiomyopathy",0.2,mondo:0010785,0.2
+deployable_phenotype_cosine,mondo:0100095,18,0,,False,"neurodegeneration, childhood-onset, stress-induced, with variable ataxia and seizures",0.19178532059415365,mondo:0010785,0.19178532059415365
+deployable_phenotype_cosine,mondo:0014339,16,0,,False,autosomal recessive spinocerebellar ataxia 16,0.18786728732554486,mondo:0010785,0.18786728732554486
+deployable_phenotype_cosine,mondo:0014311,56,0,,False,autosomal recessive spinocerebellar ataxia 15,0.1732050807568877,mondo:0010785,0.1732050807568877
+deployable_phenotype_cosine,mondo:0011144,95,15,,True,"ceroid lipofuscinosis, neuronal, 6A",0.17213259316477408,mondo:0010785,0.17213259316477408
+deployable_phenotype_cosine,mondo:0007296,195,0,,False,spinocerebellar ataxia type 31,0.16329931618554522,mondo:0010785,0.16329931618554522
+deployable_phenotype_cosine,mondo:0030323,3,0,,False,"spinocerebellar ataxia, autosomal recessive 31",0.15936381457791915,mondo:0010785,0.15936381457791915
+deployable_phenotype_cosine,mondo:0009745,9,1,,False,neuronal ceroid lipofuscinosis 5,0.15491933384829668,mondo:0010785,0.15491933384829668
+deployable_phenotype_cosine,mondo:0013179,1,0,,False,hereditary spastic paraplegia 44,0.15191090506255,mondo:0010785,0.15191090506255
+oracle_refined_mrr,mondo:0011667,9,7,1,False,maturity-onset diabetes of the young type 4,0.0,mondo:0012192,0.125
+oracle_refined_mrr,mondo:0009133,294,48,2,True,"cerebellar ataxia, intellectual disability, and dysequilibrium",0.0,mondo:0012192,0.15125000000000002
+oracle_refined_mrr,mondo:0010578,12,3,3,False,deafness dystonia syndrome,0.0,mondo:0012192,0.125
+oracle_refined_mrr,mondo:0007435,210,17,4,False,dentatorubral-pallidoluysian atrophy,0.04503773491110449,mondo:0012192,0.09375
+oracle_refined_mrr,mondo:0012853,230,24,5,False,Fontaine progeroid syndrome,0.15161960871578067,mondo:0012192,0.5
+oracle_refined_mrr,mondo:0008840,41,8,6,False,ataxia telangiectasia,0.13263952726932277,mondo:0012192,0.1875
+oracle_refined_mrr,mondo:0008201,108,6,7,False,Perry syndrome,0.0,mondo:0012192,0.09375
+oracle_refined_mrr,mondo:0013486,877,20,8,False,spinocerebellar ataxia type 32,0.0,mondo:0012192,0.125
+oracle_refined_mrr,mondo:0011101,22,3,9,False,peroxisome biogenesis disorder 1B,0.12456821978060995,mondo:0012192,0.04510687500000001
+oracle_refined_mrr,mondo:0011781,260,9,10,False,spinocerebellar ataxia type 17,0.029361010975735173,mondo:0012192,0.10546875
+oracle_refined_mrr,mondo:0008310,468,50,11,True,Hutchinson-Gilford progeria syndrome,0.04794633014853841,mondo:0012192,0.125
+oracle_refined_mrr,mondo:0008038,438,24,12,False,ataxia-pancytopenia syndrome,0.04052204492365539,mondo:0012192,0.125
+oracle_refined_mrr,mondo:0030088,40,9,13,False,"diabetes mellitus, permanent neonatal 3",0.09925833339709302,mondo:0012192,0.22687500000000005
+oracle_refined_hits10_sensitivity,mondo:0011667,9,7,1,False,maturity-onset diabetes of the young type 4,0.0,mondo:0012192,0.1375
+oracle_refined_hits10_sensitivity,mondo:0004885,12,4,2,False,choroidal sclerosis,0.0,mondo:0012192,0.125
+oracle_refined_hits10_sensitivity,mondo:0013932,2,1,3,False,peroxisome biogenesis disorder 5A (Zellweger),0.11945177983233637,mondo:0012192,0.07734375
+oracle_refined_hits10_sensitivity,mondo:0009133,294,48,4,True,"cerebellar ataxia, intellectual disability, and dysequilibrium",0.0,mondo:0012192,0.125
+oracle_refined_hits10_sensitivity,mondo:0008840,41,8,5,False,ataxia telangiectasia,0.13263952726932277,mondo:0012192,0.25
+oracle_refined_hits10_sensitivity,mondo:0010578,12,3,6,False,deafness dystonia syndrome,0.0,mondo:0012192,0.1375
+oracle_refined_hits10_sensitivity,mondo:0030088,40,9,7,False,"diabetes mellitus, permanent neonatal 3",0.09925833339709302,mondo:0012192,0.25
+oracle_refined_hits10_sensitivity,mondo:0007182,285,29,8,False,Machado-Joseph disease,0.0,mondo:0012192,0.5
+oracle_refined_hits10_sensitivity,efo:0005422,368,45,9,True,skin aging,0.0,mondo:0012192,0.275
+oracle_refined_hits10_sensitivity,mondo:0000507,235,10,10,False,inclusion body myopathy with Paget disease of bone and frontotemporal dementia,0.0,mondo:0012192,0.1125
+oracle_refined_hits10_sensitivity,mondo:0007669,307,26,11,False,renal cysts and diabetes syndrome,0.06105625108726636,mondo:0012192,0.15625
+oracle_refined_hits10_sensitivity,mondo:0018945,392,42,12,True,McLeod neuroacanthocytosis syndrome,0.033351867298253506,mondo:0012192,0.1375
+oracle_refined_hits10_sensitivity,mondo:0013942,16,1,13,False,peroxisome biogenesis disorder 8A (Zellweger),0.14888750009563953,mondo:0012192,0.15625
+oracle_refined_hits10_sensitivity,mondo:0014367,17,2,14,False,Aicardi-Goutieres syndrome 7,0.06805888885393986,mondo:0012192,0.171875
+oracle_refined_hits10_sensitivity,mondo:0008963,176,10,15,False,Chediak-Higashi syndrome,0.10951713563867871,mondo:0012192,0.15125000000000002
+oracle_refined_hits10_sensitivity,mondo:0020732,706,61,16,True,progeria,0.0,mondo:0012192,0.15625
+oracle_refined_hits10_sensitivity,mondo:0009745,9,1,17,False,neuronal ceroid lipofuscinosis 5,0.07427813527082075,mondo:0012192,0.084375
+oracle_refined_hits10_sensitivity,mondo:0008443,66,2,18,False,spastic paraplegia-precocious puberty syndrome,0.0,mondo:0012192,0.24750000000000003
+oracle_refined_hits10_sensitivity,mondo:0013069,15,1,19,False,"autosomal recessive optic atrophy, OPA7 type",0.04962916669854651,mondo:0012192,0.05625
+oracle_refined_hits10_sensitivity,mondo:0018911,389,36,20,False,maturity-onset diabetes of the young,0.0,mondo:0012192,0.1171875
+oracle_refined_hits10_sensitivity,mondo:0011038,29,4,21,False,cerebellar ataxia-areflexia-pes cavus-optic atrophy-sensorineural hearing loss syndrome,0.0301237616564389,mondo:0012192,0.10312500000000001
+oracle_refined_hits10_sensitivity,mondo:0030087,7,2,22,False,"diabetes mellitus, permanent neonatal 2",0.09925833339709302,mondo:0012192,0.1125
+oracle_refined_hits10_sensitivity,mondo:0009786,107,4,23,False,optic atrophy 6,0.061898446059017294,mondo:0012192,0.125
+oracle_refined_hits10_sensitivity,mondo:0017276,1668,82,24,True,frontotemporal dementia,0.0,mondo:0012192,0.1375
+oracle_refined_hits10_sensitivity,mondo:0009165,5,1,25,False,Aicardi-Goutieres syndrome 1,0.07958371636159366,mondo:0012192,0.125
+deployable_phenotype_cosine,mondo:0014567,25,0,,False,glutamate pyruvate transaminase 2 deficiency,0.214422506967559,mondo:0012192,0.214422506967559
+deployable_phenotype_cosine,mondo:0013949,4,0,,False,peroxisome biogenesis disorder 11A (Zellweger),0.20261022461827694,mondo:0012192,0.20261022461827694
+deployable_phenotype_cosine,mondo:0019207,10,3,,False,DEND syndrome,0.19695964928958382,mondo:0012192,0.19695964928958382
+deployable_phenotype_cosine,mondo:0054817,6,1,,False,"leukodystrophy, hypomyelinating, 17",0.17868542247296582,mondo:0012192,0.17868542247296582
+deployable_phenotype_cosine,mondo:0014176,13,0,,False,"hypotonia, infantile, with psychomotor retardation and characteristic facies",0.17841031003501578,mondo:0012192,0.17841031003501578
+deployable_phenotype_cosine,mondo:0024567,5,0,,False,"hypotonia, infantile, with psychomotor retardation and characteristic facies 1",0.17841031003501578,mondo:0012192,0.17841031003501578
+deployable_phenotype_cosine,mondo:0008694,6,0,,False,pseudoprogeria syndrome,0.17616606585441102,mondo:0012192,0.17616606585441102
+deployable_phenotype_cosine,mondo:0009843,1,0,,False,hypomyelinating leukodystrophy 3,0.1724137931034483,mondo:0012192,0.1724137931034483
+deployable_phenotype_cosine,mondo:0014719,3,0,,False,"developmental and epileptic encephalopathy, 35",0.17040572913692198,mondo:0012192,0.17040572913692198
+deployable_phenotype_cosine,mondo:0014846,33,2,,False,"spinocerebellar ataxia, autosomal recessive 23",0.1679677532867563,mondo:0012192,0.1679677532867563
+oracle_refined_mrr,mondo:0014589,2,1,1,False,maturity-onset diabetes of the young type 13,0.7526178090063816,mondo:0012522,0.125
+oracle_refined_mrr,mondo:0030087,7,3,2,False,"diabetes mellitus, permanent neonatal 2",0.24174688920761409,mondo:0012522,0.12375000000000001
+oracle_refined_mrr,mondo:0007669,307,39,3,True,renal cysts and diabetes syndrome,0.04956815970966096,mondo:0012522,0.1875
+oracle_refined_mrr,mondo:0010733,36,2,4,False,hereditary spastic paraplegia 2,0.1257389226923863,mondo:0012522,0.2025
+oracle_refined_mrr,mondo:0010894,42,6,5,False,maturity-onset diabetes of the young type 3,0.40451991747794525,mondo:0012522,0.25
+oracle_refined_mrr,mondo:0018945,392,18,6,False,McLeod neuroacanthocytosis syndrome,0.0,mondo:0012522,0.08542968750000002
+oracle_refined_mrr,mondo:0014464,8,1,7,False,progressive encephalopathy with leukodystrophy due to DECR deficiency,0.04351941398892446,mondo:0012522,0.1125
+oracle_refined_mrr,mondo:0019207,10,2,8,False,DEND syndrome,0.31980107453341566,mondo:0012522,0.0094921875
+oracle_refined_mrr,mondo:0004976,1484,37,9,False,amyotrophic lateral sclerosis,0.053300179088902604,mondo:0012522,0.20625000000000002
+oracle_refined_mrr,mondo:0013938,6,1,10,False,peroxisome biogenesis disorder 7A (Zellweger),0.0,mondo:0012522,0.125
+oracle_refined_mrr,mondo:0100339,2060,43,11,True,Friedreich ataxia,0.0,mondo:0012522,0.125
+oracle_refined_mrr,mondo:0014157,60,7,12,False,mandibular hypoplasia-deafness-progeroid syndrome,0.058025885318565944,mondo:0012522,0.275
+oracle_refined_mrr,mondo:0007088,30,3,13,False,Alzheimer disease type 1,0.10050378152592121,mondo:0012522,0.18984375
+oracle_refined_mrr,mondo:0011038,29,1,14,False,cerebellar ataxia-areflexia-pes cavus-optic atrophy-sensorineural hearing loss syndrome,0.14673479641335554,mondo:0012522,0.0284765625
+oracle_refined_mrr,orphanet:75496,45,1,15,False,"Ehlers-Danlos syndrome, progeroid type",0.03214121732666125,mondo:0012522,0.0703125
+oracle_refined_mrr,efo:0007796,68,4,16,False,parental longevity,0.0,mondo:0012522,0.026103515625000004
+oracle_refined_mrr,mondo:0008695,58,2,17,False,chorea-acanthocytosis,0.0,mondo:0012522,0.275
+oracle_refined_mrr,mondo:0044877,31,1,18,False,paraneoplastic cerebellar degeneration,0.0,mondo:0012522,0.0146484375
+oracle_refined_hits10_sensitivity,mondo:0030087,7,3,1,False,"diabetes mellitus, permanent neonatal 2",0.24174688920761409,mondo:0012522,0.15625
+oracle_refined_hits10_sensitivity,mondo:0011667,9,3,2,False,maturity-onset diabetes of the young type 4,0.17407765595569785,mondo:0012522,0.1375
+oracle_refined_hits10_sensitivity,mondo:0007669,307,39,3,True,renal cysts and diabetes syndrome,0.04956815970966096,mondo:0012522,0.1375
+oracle_refined_hits10_sensitivity,mondo:0008692,203,14,4,False,abetalipoproteinemia,0.0,mondo:0012522,0.5
+oracle_refined_hits10_sensitivity,mondo:0859300,21,1,5,False,"neuronopathy, distal hereditary motor, autosomal dominant 10",0.1315903389919538,mondo:0012522,0.10125
+oracle_refined_hits10_sensitivity,mondo:0013802,23,1,6,False,infantile cerebellar-retinal degeneration,0.060302268915552716,mondo:0012522,0.10125
+oracle_refined_hits10_sensitivity,mondo:0100339,2060,43,7,True,Friedreich ataxia,0.0,mondo:0012522,0.3375
+oracle_refined_hits10_sensitivity,mondo:0019321,27,4,8,False,atypical Werner syndrome,0.0,mondo:0012522,0.25
+oracle_refined_hits10_sensitivity,mondo:0018247,52,3,9,False,CADDS,0.06917144638660747,mondo:0012522,0.225
+oracle_refined_hits10_sensitivity,mondo:0018911,389,46,11,True,maturity-onset diabetes of the young,0.0,mondo:0012522,0.25
+oracle_refined_hits10_sensitivity,mondo:0013952,6,2,12,False,peroxisome biogenesis disorder 13A (Zellweger),0.05415303610738823,mondo:0012522,0.1125
+oracle_refined_hits10_sensitivity,mondo:0016364,46,3,13,False,Joubert syndrome with ocular defect,0.0,mondo:0012522,0.15625
+oracle_refined_hits10_sensitivity,mondo:0018203,41,4,14,False,LMNA-related cardiocutaneous progeria syndrome,0.0,mondo:0012522,0.125
+oracle_refined_hits10_sensitivity,mondo:0009744,191,2,15,False,neuronal ceroid lipofuscinosis 1,0.0,mondo:0012522,0.25
+oracle_refined_hits10_sensitivity,mondo:0017593,194,5,16,False,juvenile amyotrophic lateral sclerosis,0.0,mondo:0012522,0.1265625
+oracle_refined_hits10_sensitivity,mondo:0010524,83,16,17,True,X-linked sideroblastic anemia with ataxia,0.08058229640253803,mondo:0012522,0.1375
+oracle_refined_hits10_sensitivity,mondo:0008938,46,3,18,False,early-onset cerebellar ataxia with retained tendon reflexes,0.0,mondo:0012522,0.1125
+oracle_refined_hits10_sensitivity,mondo:0010079,96,1,19,False,Canavan disease,0.05913123959890826,mondo:0012522,0.1875
+oracle_refined_hits10_sensitivity,mondo:0014601,6,1,20,False,autosomal recessive spinocerebellar ataxia 20,0.12424730498438732,mondo:0012522,0.125
+oracle_refined_hits10_sensitivity,mondo:0022308,154,3,21,False,corticobasal degeneration disorder,0.0,mondo:0012522,0.15625
+oracle_refined_hits10_sensitivity,mondo:0044877,31,1,22,False,paraneoplastic cerebellar degeneration,0.0,mondo:0012522,0.171875
+oracle_refined_hits10_sensitivity,mondo:0011992,14,1,23,False,hereditary spastic paraplegia 25,0.0,mondo:0012522,0.171875
+deployable_phenotype_cosine,mondo:0014589,2,1,,False,maturity-onset diabetes of the young type 13,0.7526178090063816,mondo:0012522,0.7526178090063816
+deployable_phenotype_cosine,mondo:0010894,42,6,,False,maturity-onset diabetes of the young type 3,0.40451991747794525,mondo:0012522,0.40451991747794525
+deployable_phenotype_cosine,mondo:0019207,10,2,,False,DEND syndrome,0.31980107453341566,mondo:0012522,0.31980107453341566
+deployable_phenotype_cosine,mondo:0013240,3,1,,False,maturity-onset diabetes of the young type 10,0.24618298195866545,mondo:0012522,0.24618298195866545
+deployable_phenotype_cosine,mondo:0030087,7,3,,False,"diabetes mellitus, permanent neonatal 2",0.24174688920761409,mondo:0012522,0.24174688920761409
+deployable_phenotype_cosine,mondo:0008135,53,0,,False,optic atrophy 13 with retinal and foveal abnormalities,0.21320071635561041,mondo:0012522,0.21320071635561041
+deployable_phenotype_cosine,mondo:0011668,5,2,,False,maturity-onset diabetes of the young type 6,0.21320071635561041,mondo:0012522,0.21320071635561041
+deployable_phenotype_cosine,mondo:0859246,5,0,,False,"leukodystrophy, childhood-onset, remitting",0.20100756305184242,mondo:0012522,0.20100756305184242
+deployable_phenotype_cosine,mondo:0014007,63,6,,False,Aicardi-Goutieres syndrome 6,0.17739371879672478,mondo:0012522,0.17739371879672478
+deployable_phenotype_cosine,mondo:0007453,16,5,,False,maturity-onset diabetes of the young type 2,0.17407765595569785,mondo:0012522,0.17407765595569785
+oracle_refined_mrr,mondo:0019207,10,8,1,False,DEND syndrome,1.0,mondo:0100164,0.125
+oracle_refined_mrr,mondo:0015519,5,5,2,False,congenital or early infantile CACH syndrome,0.0,mondo:0100164,0.125
+oracle_refined_mrr,mondo:0030087,7,6,3,False,"diabetes mellitus, permanent neonatal 2",0.2834733547569204,mondo:0100164,0.125
+oracle_refined_mrr,mondo:0013240,3,3,4,False,maturity-onset diabetes of the young type 10,0.43301270189221935,mondo:0100164,0.125
+oracle_refined_mrr,mondo:0007453,16,5,5,False,maturity-onset diabetes of the young type 2,0.0,mondo:0100164,0.1125
+oracle_refined_mrr,mondo:0009669,159,9,6,False,"spinal muscular atrophy, type 1",0.08333333333333333,mondo:0100164,0.1171875
+oracle_refined_mrr,mondo:0014744,74,7,7,False,acute infantile liver failure-cerebellar ataxia-peripheral sensory motor neuropathy syndrome,0.06933752452815364,mondo:0100164,0.25
+oracle_refined_mrr,mondo:0007669,307,69,8,True,renal cysts and diabetes syndrome,0.05812381937190964,mondo:0100164,0.1125
+oracle_refined_mrr,efo:0007796,68,4,9,False,parental longevity,0.0,mondo:0100164,0.10312500000000001
+oracle_refined_mrr,mondo:0100087,405,15,10,False,familial Alzheimer disease,0.0,mondo:0100164,0.0625
+oracle_refined_mrr,mondo:0009959,12,1,11,False,peroxisome biogenesis disorder type 3B,0.06154574548966636,mondo:0100164,0.0078125
+oracle_refined_mrr,mondo:0014846,33,4,12,False,"spinocerebellar ataxia, autosomal recessive 23",0.10660035817780521,mondo:0100164,0.15125000000000002
+oracle_refined_mrr,mondo:0020507,22,7,13,False,leukoencephalopathy with vanishing white matter 1,0.06565321642986127,mondo:0100164,0.15625
+oracle_refined_mrr,mondo:0018203,41,2,14,False,LMNA-related cardiocutaneous progeria syndrome,0.0,mondo:0100164,0.15625
+oracle_refined_mrr,oba:0005494,150,9,15,False,aging rate,0.0,mondo:0100164,0.07562500000000001
+oracle_refined_hits10_sensitivity,mondo:0019207,10,8,1,False,DEND syndrome,1.0,mondo:0100164,0.5
+oracle_refined_hits10_sensitivity,mondo:0015519,5,5,2,False,congenital or early infantile CACH syndrome,0.0,mondo:0100164,0.25
+oracle_refined_hits10_sensitivity,mondo:0030087,7,6,3,False,"diabetes mellitus, permanent neonatal 2",0.2834733547569204,mondo:0100164,0.375
+oracle_refined_hits10_sensitivity,mondo:0007453,16,5,4,False,maturity-onset diabetes of the young type 2,0.0,mondo:0100164,0.05625
+oracle_refined_hits10_sensitivity,mondo:0013240,3,3,5,False,maturity-onset diabetes of the young type 10,0.43301270189221935,mondo:0100164,0.25
+oracle_refined_hits10_sensitivity,mondo:0011668,5,3,6,False,maturity-onset diabetes of the young type 6,0.0,mondo:0100164,0.125
+oracle_refined_hits10_sensitivity,mondo:0020507,22,7,7,False,leukoencephalopathy with vanishing white matter 1,0.06565321642986127,mondo:0100164,0.12375000000000001
+oracle_refined_hits10_sensitivity,mondo:0007182,285,14,8,False,Machado-Joseph disease,0.0,mondo:0100164,0.5
+oracle_refined_hits10_sensitivity,mondo:0015333,1589,66,11,True,progeroid syndrome,0.0,mondo:0100164,0.9
+oracle_refined_hits10_sensitivity,mondo:0010894,42,12,12,False,maturity-onset diabetes of the young type 3,0.15811388300841897,mondo:0100164,0.25
+oracle_refined_hits10_sensitivity,oba:0005494,150,9,13,False,aging rate,0.0,mondo:0100164,0.46875
+oracle_refined_hits10_sensitivity,mondo:0030880,16,1,14,False,mandibuloacral dysplasia progeroid syndrome,0.09128709291752768,mondo:0100164,0.20625000000000002
+oracle_refined_hits10_sensitivity,mondo:0007669,307,69,15,True,renal cysts and diabetes syndrome,0.05812381937190964,mondo:0100164,0.625
+oracle_refined_hits10_sensitivity,mondo:0009744,191,5,16,False,neuronal ceroid lipofuscinosis 1,0.05976143046671968,mondo:0100164,0.20625000000000002
+oracle_refined_hits10_sensitivity,mondo:0009585,13,2,21,False,encephalopathy due to beta-mercaptolactate-cysteine disulfiduria,0.125,mondo:0100164,0.20625000000000002
+oracle_refined_hits10_sensitivity,mondo:0014464,8,1,22,False,progressive encephalopathy with leukodystrophy due to DECR deficiency,0.10206207261596577,mondo:0100164,0.056953125
+oracle_refined_hits10_sensitivity,mondo:0018866,232,13,24,False,Aicardi-Goutieres syndrome,0.0,mondo:0100164,0.051562500000000004
+oracle_refined_hits10_sensitivity,mondo:0007105,52,2,25,False,frontotemporal dementia and/or amyotrophic lateral sclerosis 1,0.0,mondo:0100164,0.15625
+oracle_refined_hits10_sensitivity,mondo:0010524,83,16,26,False,X-linked sideroblastic anemia with ataxia,0.0472455591261534,mondo:0100164,0.1875
+oracle_refined_hits10_sensitivity,mondo:0011426,148,25,27,True,aceruloplasminemia,0.17149858514250882,mondo:0100164,0.1875
+oracle_refined_hits10_sensitivity,mondo:0009419,137,6,29,False,Woodhouse-Sakati syndrome,0.12909944487358055,mondo:0100164,0.015625
+oracle_refined_hits10_sensitivity,mondo:0015353,21,1,30,False,"neuronopathy, distal hereditary motor, type 5A",0.0,mondo:0100164,0.10125
+deployable_phenotype_cosine,mondo:0019207,10,8,,False,DEND syndrome,1.0,mondo:0100164,1.0
+deployable_phenotype_cosine,mondo:0013240,3,3,,False,maturity-onset diabetes of the young type 10,0.43301270189221935,mondo:0100164,0.43301270189221935
+deployable_phenotype_cosine,mondo:0014589,2,2,,False,maturity-onset diabetes of the young type 13,0.3922322702763681,mondo:0100164,0.3922322702763681
+deployable_phenotype_cosine,mondo:0030087,7,6,,False,"diabetes mellitus, permanent neonatal 2",0.2834733547569204,mondo:0100164,0.2834733547569204
+deployable_phenotype_cosine,mondo:0010196,857,35,,False,Werner syndrome,0.24253562503633297,mondo:0100164,0.24253562503633297
+deployable_phenotype_cosine,mondo:0008311,12,0,,False,progeria-short stature-pigmented nevi syndrome,0.19050019050028574,mondo:0100164,0.19050019050028574
+deployable_phenotype_cosine,mondo:0011436,12,0,,False,autosomal recessive distal spinal muscular atrophy 1,0.1875,mondo:0100164,0.1875
+deployable_phenotype_cosine,mondo:0008838,47,3,,False,ataxia - deafness - intellectual disability syndrome,0.17677669529663687,mondo:0100164,0.17677669529663687
+deployable_phenotype_cosine,mondo:0010049,3,0,,False,spastic paraplegia-glaucoma-intellectual disability syndrome,0.17677669529663687,mondo:0100164,0.17677669529663687
+deployable_phenotype_cosine,mondo:0011426,148,25,,True,aceruloplasminemia,0.17149858514250882,mondo:0100164,0.17149858514250882
+oracle_refined_mrr,mondo:0014589,2,1,1,False,maturity-onset diabetes of the young type 13,0.3922322702763681,mondo:0100165,0.125
+oracle_refined_mrr,mondo:0030087,7,4,2,False,"diabetes mellitus, permanent neonatal 2",0.2834733547569204,mondo:0100165,0.125
+oracle_refined_mrr,mondo:0007669,307,56,3,True,renal cysts and diabetes syndrome,0.05812381937190964,mondo:0100165,0.171875
+oracle_refined_mrr,mondo:0019791,30,2,4,False,recessive mitochondrial ataxia syndrome,0.0,mondo:0100165,0.25
+oracle_refined_mrr,mondo:0018945,392,17,5,False,McLeod neuroacanthocytosis syndrome,0.0,mondo:0100165,0.15125000000000002
+oracle_refined_mrr,mondo:0013938,6,2,6,False,peroxisome biogenesis disorder 7A (Zellweger),0.07071067811865475,mondo:0100165,0.1125
+oracle_refined_mrr,mondo:0018346,41,2,7,False,ferro-cerebro-cutaneous syndrome,0.0,mondo:0100165,0.140625
+oracle_refined_mrr,mondo:0859518,31,2,8,False,"leukodystrophy, hypomyelinating, 26, with chondrodysplasia",0.0625,mondo:0100165,0.04159375000000001
+oracle_refined_mrr,mondo:0010894,42,10,9,False,maturity-onset diabetes of the young type 3,0.15811388300841897,mondo:0100165,0.25
+oracle_refined_mrr,mondo:0019207,10,2,10,False,DEND syndrome,1.0,mondo:0100165,0.01318359375
+oracle_refined_mrr,mondo:0100339,2060,50,11,True,Friedreich ataxia,0.11322770341445956,mondo:0100165,0.18562500000000004
+oracle_refined_mrr,mondo:0014464,8,1,12,False,progressive encephalopathy with leukodystrophy due to DECR deficiency,0.10206207261596577,mondo:0100165,0.1125
+oracle_refined_mrr,mondo:0019046,2180,53,13,True,leukodystrophy,0.0,mondo:0100165,0.051562500000000004
+oracle_refined_mrr,mondo:0019321,27,4,14,False,atypical Werner syndrome,0.0,mondo:0100165,0.0703125
+oracle_refined_mrr,mondo:0030885,20,3,15,False,amyotrophic lateral sclerosis 26 with or without frontotemporal dementia,0.0,mondo:0100165,0.12375000000000001
+oracle_refined_mrr,mondo:0009419,137,7,16,False,Woodhouse-Sakati syndrome,0.12909944487358055,mondo:0100165,0.125
+oracle_refined_mrr,mondo:0014688,10,1,17,False,short-rib thoracic dysplasia 14 with polydactyly,0.05976143046671968,mondo:0100165,0.1375
+oracle_refined_hits10_sensitivity,mondo:0030087,7,4,1,False,"diabetes mellitus, permanent neonatal 2",0.2834733547569204,mondo:0100165,0.1375
+oracle_refined_hits10_sensitivity,mondo:0011667,9,3,2,False,maturity-onset diabetes of the young type 4,0.0,mondo:0100165,0.09375
+oracle_refined_hits10_sensitivity,mondo:0007669,307,56,4,True,renal cysts and diabetes syndrome,0.05812381937190964,mondo:0100165,0.375
+oracle_refined_hits10_sensitivity,mondo:0010894,42,10,5,False,maturity-onset diabetes of the young type 3,0.15811388300841897,mondo:0100165,0.225
+oracle_refined_hits10_sensitivity,mondo:0010524,83,10,6,False,X-linked sideroblastic anemia with ataxia,0.0472455591261534,mondo:0100165,0.275
+oracle_refined_hits10_sensitivity,mondo:0020046,1956,53,7,True,autosomal recessive degenerative and progressive cerebellar ataxia,0.0,mondo:0100165,0.225
+oracle_refined_hits10_sensitivity,mondo:0008938,46,1,8,False,early-onset cerebellar ataxia with retained tendon reflexes,0.0,mondo:0100165,0.151875
+oracle_refined_hits10_sensitivity,mondo:0014688,10,1,9,False,short-rib thoracic dysplasia 14 with polydactyly,0.05976143046671968,mondo:0100165,0.15625
+oracle_refined_hits10_sensitivity,mondo:0012638,13,1,10,False,microphthalmia-brain atrophy syndrome,0.0,mondo:0100165,0.078125
+oracle_refined_hits10_sensitivity,mondo:0014589,2,1,11,False,maturity-onset diabetes of the young type 13,0.3922322702763681,mondo:0100165,0.125
+oracle_refined_hits10_sensitivity,mondo:0030885,20,3,12,False,amyotrophic lateral sclerosis 26 with or without frontotemporal dementia,0.0,mondo:0100165,0.125
+oracle_refined_hits10_sensitivity,mondo:0018307,811,39,13,False,neurodegeneration with brain iron accumulation,0.0,mondo:0100165,0.1125
+oracle_refined_hits10_sensitivity,oba:0005494,150,3,14,False,aging rate,0.0,mondo:0100165,0.375
+oracle_refined_hits10_sensitivity,mondo:0020044,583,25,16,False,autosomal recessive metabolic cerebellar ataxia,0.0,mondo:0100165,0.061875000000000006
+oracle_refined_hits10_sensitivity,mondo:0008311,12,2,17,False,progeria-short stature-pigmented nevi syndrome,0.19050019050028574,mondo:0100165,0.1875
+deployable_phenotype_cosine,mondo:0019207,10,2,,False,DEND syndrome,1.0,mondo:0100165,1.0
+deployable_phenotype_cosine,mondo:0013240,3,0,,False,maturity-onset diabetes of the young type 10,0.43301270189221935,mondo:0100165,0.43301270189221935
+deployable_phenotype_cosine,mondo:0014589,2,1,,False,maturity-onset diabetes of the young type 13,0.3922322702763681,mondo:0100165,0.3922322702763681
+deployable_phenotype_cosine,mondo:0030087,7,4,,False,"diabetes mellitus, permanent neonatal 2",0.2834733547569204,mondo:0100165,0.2834733547569204
+deployable_phenotype_cosine,mondo:0010196,857,34,,False,Werner syndrome,0.24253562503633297,mondo:0100165,0.24253562503633297
+deployable_phenotype_cosine,mondo:0008311,12,2,,False,progeria-short stature-pigmented nevi syndrome,0.19050019050028574,mondo:0100165,0.19050019050028574
+deployable_phenotype_cosine,mondo:0011436,12,0,,False,autosomal recessive distal spinal muscular atrophy 1,0.1875,mondo:0100165,0.1875
+deployable_phenotype_cosine,mondo:0008838,47,1,,False,ataxia - deafness - intellectual disability syndrome,0.17677669529663687,mondo:0100165,0.17677669529663687
+deployable_phenotype_cosine,mondo:0010049,3,0,,False,spastic paraplegia-glaucoma-intellectual disability syndrome,0.17677669529663687,mondo:0100165,0.17677669529663687
+deployable_phenotype_cosine,mondo:0011426,148,18,,True,aceruloplasminemia,0.17149858514250882,mondo:0100165,0.17149858514250882

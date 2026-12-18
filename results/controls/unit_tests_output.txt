@@ -1,0 +1,21 @@
+test_donor_order_tie_breaks (test_controls.TestDonorExclusion.test_donor_order_tie_breaks) ... ok
+test_eligible_donors_exclude_every_strip_list (test_controls.TestDonorExclusion.test_eligible_donors_exclude_every_strip_list) ... ok
+test_excluded_perfect_donor_cannot_be_selected (test_controls.TestDonorExclusion.test_excluded_perfect_donor_cannot_be_selected) ... ok
+test_known_positives_removed_before_hits (test_controls.TestFilteredHits.test_known_positives_removed_before_hits) ... ok
+test_sample_matched_exact_strata (test_controls.TestMatchedRandomOracleRepetition.test_sample_matched_exact_strata) ... ok
+test_sample_matched_fallback_nearest_band_same_distance (test_controls.TestMatchedRandomOracleRepetition.test_sample_matched_fallback_nearest_band_same_distance) ... ok
+test_selection_recomputed_per_random_set (test_controls.TestMatchedRandomOracleRepetition.test_selection_recomputed_per_random_set) ... ok
+test_degree_band_and_dist_group (test_controls.TestMatchingBinsAndSummary.test_degree_band_and_dist_group) ... ok
+test_summarize_random_hand_arithmetic (test_controls.TestMatchingBinsAndSummary.test_summarize_random_hand_arithmetic) ... ok
+test_planted_copy_recovers_exactly (test_controls.TestPositiveControlToys.test_planted_copy_recovers_exactly) ... ok
+test_visible_self_score_recovers_exactly (test_controls.TestPositiveControlToys.test_visible_self_score_recovers_exactly) ... ok
+test_distance_ranks_ascending_via_negation (test_controls.TestRankingDirection.test_distance_ranks_ascending_via_negation) ... ok
+test_higher_score_ranks_first (test_controls.TestRankingDirection.test_higher_score_ranks_first) ... ok
+test_average_ties (test_controls.TestTies.test_average_ties) ... ok
+test_pessimistic_ties (test_controls.TestTies.test_pessimistic_ties) ... ok
+test_two_targets_both_tie_rules (test_controls.TestTies.test_two_targets_both_tie_rules) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 0.005s
+
+OK

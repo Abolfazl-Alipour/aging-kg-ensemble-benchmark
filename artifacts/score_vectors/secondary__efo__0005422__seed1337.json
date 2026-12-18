@@ -1,0 +1,19 @@
+{
+  "unit": "efo:0005422",
+  "export_dir": "/path/to/regrade/extract/persist/data_processed/m2/lodo_exports/efo__0005422_keep_disphe",
+  "checkpoint": "/path/to/regrade/extract/persist/checkpoints_wave2_secondary/efo__0005422_keep_disphe_pass1.pth",
+  "disease_idx": 5331,
+  "relation": "ASSOCIATED_WITH",
+  "relation_idx": 1,
+  "num_entity": 42825,
+  "num_relation": 25,
+  "n_export_genes": 16954,
+  "load_sec": 29.579764925176278,
+  "infer_sec": 46.01910536014475,
+  "wall_sec": 75.65370556502603,
+  "peak_rss_mb": 1059.63671875,
+  "torch_threads": 2,
+  "logits_min": -5.575822353363037,
+  "logits_max": -1.126968502998352,
+  "logits_finite": true
+}

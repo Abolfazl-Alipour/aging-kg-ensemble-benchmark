@@ -1,0 +1,5045 @@
+{
+  "primary_protocol": "17,448 pinned candidates; retained train2+valid target positives filtered identically; other test positives remain competitors; pessimistic ties; disease-to-gene",
+  "sensitivity_protocol": "remove other test positives too (locked disease-held-out style); inflated in completion because known positives are 37.7% PD and 71.2% AD of universe",
+  "units": {
+    "mondo:0005180": {
+      "name": "Parkinson disease",
+      "candidates": 17448,
+      "retained_filtered": 6245,
+      "candidate_after_retained_filter": 11203,
+      "old_protocol_sanity": {
+        "biopathnet": {
+          "n": 339,
+          "mrr": 0.01887126000684704,
+          "hits10_count": 10,
+          "hits10": 0.029498525073746312,
+          "hits100_count": 100,
+          "hits100": 0.2949852507374631,
+          "median_rank": 170.0,
+          "mean_rank": 188.75221238938053
+        },
+        "degree": {
+          "n": 339,
+          "mrr": 0.008336225163268792,
+          "hits10_count": 4,
+          "hits10": 0.011799410029498525,
+          "hits100_count": 34,
+          "hits100": 0.10029498525073746,
+          "median_rank": 1602.0,
+          "mean_rank": 2320.9115044247787
+        },
+        "ppr": {
+          "n": 339,
+          "mrr": 0.006555318094612132,
+          "hits10_count": 3,
+          "hits10": 0.008849557522123894,
+          "hits100_count": 19,
+          "hits100": 0.05604719764011799,
+          "median_rank": 1613.0,
+          "mean_rank": 2353.828908554572
+        },
+        "counting": {
+          "n": 339,
+          "mrr": 0.014838454645248826,
+          "hits10_count": 10,
+          "hits10": 0.029498525073746312,
+          "hits100_count": 69,
+          "hits100": 0.20353982300884957,
+          "median_rank": 698.0,
+          "mean_rank": 1481.5457227138643
+        }
+      },
+      "analyses": {
+        "completion": {
+          "n_test": 339,
+          "test_genes": [
+            "ensembl:ENSG00000006607",
+            "ensembl:ENSG00000008710",
+            "ensembl:ENSG00000016082",
+            "ensembl:ENSG00000021826",
+            "ensembl:ENSG00000022556",
+            "ensembl:ENSG00000024048",
+            "ensembl:ENSG00000028277",
+            "ensembl:ENSG00000033800",
+            "ensembl:ENSG00000038002",
+            "ensembl:ENSG00000041515",
+            "ensembl:ENSG00000048052",
+            "ensembl:ENSG00000054356",
+            "ensembl:ENSG00000056998",
+            "ensembl:ENSG00000057294",
+            "ensembl:ENSG00000059377",
+            "ensembl:ENSG00000066427",
+            "ensembl:ENSG00000069535",
+            "ensembl:ENSG00000070610",
+            "ensembl:ENSG00000070785",
+            "ensembl:ENSG00000070831",
+            "ensembl:ENSG00000071205",
+            "ensembl:ENSG00000071242",
+            "ensembl:ENSG00000072840",
+            "ensembl:ENSG00000073060",
+            "ensembl:ENSG00000073969",
+            "ensembl:ENSG00000074800",
+            "ensembl:ENSG00000075856",
+            "ensembl:ENSG00000076248",
+            "ensembl:ENSG00000078081",
+            "ensembl:ENSG00000079156",
+            "ensembl:ENSG00000079435",
+            "ensembl:ENSG00000079459",
+            "ensembl:ENSG00000079999",
+            "ensembl:ENSG00000081479",
+            "ensembl:ENSG00000082293",
+            "ensembl:ENSG00000082512",
+            "ensembl:ENSG00000084453",
+            "ensembl:ENSG00000084733",
+            "ensembl:ENSG00000085978",
+            "ensembl:ENSG00000087586",
+            "ensembl:ENSG00000087842",
+            "ensembl:ENSG00000088827",
+            "ensembl:ENSG00000090020",
+            "ensembl:ENSG00000090382",
+            "ensembl:ENSG00000090686",
+            "ensembl:ENSG00000091704",
+            "ensembl:ENSG00000092621",
+            "ensembl:ENSG00000095319",
+            "ensembl:ENSG00000099904",
+            "ensembl:ENSG00000099995",
+            "ensembl:ENSG00000100106",
+            "ensembl:ENSG00000100226",
+            "ensembl:ENSG00000100241",
+            "ensembl:ENSG00000100312",
+            "ensembl:ENSG00000101158",
+            "ensembl:ENSG00000101180",
+            "ensembl:ENSG00000101224",
+            "ensembl:ENSG00000101294",
+            "ensembl:ENSG00000101890",
+            "ensembl:ENSG00000102158",
+            "ensembl:ENSG00000103056",
+            "ensembl:ENSG00000103126",
+            "ensembl:ENSG00000103342",
+            "ensembl:ENSG00000103356",
+            "ensembl:ENSG00000103653",
+            "ensembl:ENSG00000104133",
+            "ensembl:ENSG00000104522",
+            "ensembl:ENSG00000104723",
+            "ensembl:ENSG00000105229",
+            "ensembl:ENSG00000105383",
+            "ensembl:ENSG00000105568",
+            "ensembl:ENSG00000106245",
+            "ensembl:ENSG00000106258",
+            "ensembl:ENSG00000106261",
+            "ensembl:ENSG00000107165",
+            "ensembl:ENSG00000107651",
+            "ensembl:ENSG00000107745",
+            "ensembl:ENSG00000107951",
+            "ensembl:ENSG00000108379",
+            "ensembl:ENSG00000109814",
+            "ensembl:ENSG00000109956",
+            "ensembl:ENSG00000110076",
+            "ensembl:ENSG00000110848",
+            "ensembl:ENSG00000110944",
+            "ensembl:ENSG00000111445",
+            "ensembl:ENSG00000111652",
+            "ensembl:ENSG00000111684",
+            "ensembl:ENSG00000111704",
+            "ensembl:ENSG00000112186",
+            "ensembl:ENSG00000112799",
+            "ensembl:ENSG00000113430",
+            "ensembl:ENSG00000113575",
+            "ensembl:ENSG00000113971",
+            "ensembl:ENSG00000114841",
+            "ensembl:ENSG00000114948",
+            "ensembl:ENSG00000115041",
+            "ensembl:ENSG00000115107",
+            "ensembl:ENSG00000115306",
+            "ensembl:ENSG00000115310",
+            "ensembl:ENSG00000115461",
+            "ensembl:ENSG00000116032",
+            "ensembl:ENSG00000116584",
+            "ensembl:ENSG00000116786",
+            "ensembl:ENSG00000117676",
+            "ensembl:ENSG00000118785",
+            "ensembl:ENSG00000119138",
+            "ensembl:ENSG00000120802",
+            "ensembl:ENSG00000121057",
+            "ensembl:ENSG00000121318",
+            "ensembl:ENSG00000121361",
+            "ensembl:ENSG00000121749",
+            "ensembl:ENSG00000122882",
+            "ensembl:ENSG00000122884",
+            "ensembl:ENSG00000123595",
+            "ensembl:ENSG00000124107",
+            "ensembl:ENSG00000124214",
+            "ensembl:ENSG00000124541",
+            "ensembl:ENSG00000124613",
+            "ensembl:ENSG00000124782",
+            "ensembl:ENSG00000125144",
+            "ensembl:ENSG00000125492",
+            "ensembl:ENSG00000125508",
+            "ensembl:ENSG00000125656",
+            "ensembl:ENSG00000125875",
+            "ensembl:ENSG00000125885",
+            "ensembl:ENSG00000126233",
+            "ensembl:ENSG00000126561",
+            "ensembl:ENSG00000126583",
+            "ensembl:ENSG00000127419",
+            "ensembl:ENSG00000127445",
+            "ensembl:ENSG00000127472",
+            "ensembl:ENSG00000128274",
+            "ensembl:ENSG00000129003",
+            "ensembl:ENSG00000129450",
+            "ensembl:ENSG00000129991",
+            "ensembl:ENSG00000130294",
+            "ensembl:ENSG00000130600",
+            "ensembl:ENSG00000131203",
+            "ensembl:ENSG00000131467",
+            "ensembl:ENSG00000131899",
+            "ensembl:ENSG00000132549",
+            "ensembl:ENSG00000132570",
+            "ensembl:ENSG00000132744",
+            "ensembl:ENSG00000133169",
+            "ensembl:ENSG00000133195",
+            "ensembl:ENSG00000134250",
+            "ensembl:ENSG00000134352",
+            "ensembl:ENSG00000134602",
+            "ensembl:ENSG00000135046",
+            "ensembl:ENSG00000135249",
+            "ensembl:ENSG00000135341",
+            "ensembl:ENSG00000135423",
+            "ensembl:ENSG00000135525",
+            "ensembl:ENSG00000135655",
+            "ensembl:ENSG00000135842",
+            "ensembl:ENSG00000136144",
+            "ensembl:ENSG00000136643",
+            "ensembl:ENSG00000136720",
+            "ensembl:ENSG00000136942",
+            "ensembl:ENSG00000136950",
+            "ensembl:ENSG00000137198",
+            "ensembl:ENSG00000137507",
+            "ensembl:ENSG00000137843",
+            "ensembl:ENSG00000138039",
+            "ensembl:ENSG00000138279",
+            "ensembl:ENSG00000138413",
+            "ensembl:ENSG00000138821",
+            "ensembl:ENSG00000139053",
+            "ensembl:ENSG00000139304",
+            "ensembl:ENSG00000140009",
+            "ensembl:ENSG00000140263",
+            "ensembl:ENSG00000140564",
+            "ensembl:ENSG00000143199",
+            "ensembl:ENSG00000143252",
+            "ensembl:ENSG00000143622",
+            "ensembl:ENSG00000143839",
+            "ensembl:ENSG00000144455",
+            "ensembl:ENSG00000144674",
+            "ensembl:ENSG00000145040",
+            "ensembl:ENSG00000145284",
+            "ensembl:ENSG00000145604",
+            "ensembl:ENSG00000146399",
+            "ensembl:ENSG00000147434",
+            "ensembl:ENSG00000148123",
+            "ensembl:ENSG00000148399",
+            "ensembl:ENSG00000148498",
+            "ensembl:ENSG00000149294",
+            "ensembl:ENSG00000150361",
+            "ensembl:ENSG00000150459",
+            "ensembl:ENSG00000150764",
+            "ensembl:ENSG00000151067",
+            "ensembl:ENSG00000151224",
+            "ensembl:ENSG00000151503",
+            "ensembl:ENSG00000151617",
+            "ensembl:ENSG00000151929",
+            "ensembl:ENSG00000152193",
+            "ensembl:ENSG00000152380",
+            "ensembl:ENSG00000152495",
+            "ensembl:ENSG00000153291",
+            "ensembl:ENSG00000153774",
+            "ensembl:ENSG00000154277",
+            "ensembl:ENSG00000155097",
+            "ensembl:ENSG00000155561",
+            "ensembl:ENSG00000156052",
+            "ensembl:ENSG00000156467",
+            "ensembl:ENSG00000158480",
+            "ensembl:ENSG00000158604",
+            "ensembl:ENSG00000158864",
+            "ensembl:ENSG00000159346",
+            "ensembl:ENSG00000159840",
+            "ensembl:ENSG00000160097",
+            "ensembl:ENSG00000160180",
+            "ensembl:ENSG00000160310",
+            "ensembl:ENSG00000160714",
+            "ensembl:ENSG00000160741",
+            "ensembl:ENSG00000160868",
+            "ensembl:ENSG00000160917",
+            "ensembl:ENSG00000161217",
+            "ensembl:ENSG00000161905",
+            "ensembl:ENSG00000163235",
+            "ensembl:ENSG00000163528",
+            "ensembl:ENSG00000163581",
+            "ensembl:ENSG00000163630",
+            "ensembl:ENSG00000163811",
+            "ensembl:ENSG00000163904",
+            "ensembl:ENSG00000164362",
+            "ensembl:ENSG00000164494",
+            "ensembl:ENSG00000164715",
+            "ensembl:ENSG00000164896",
+            "ensembl:ENSG00000164932",
+            "ensembl:ENSG00000164938",
+            "ensembl:ENSG00000165169",
+            "ensembl:ENSG00000165240",
+            "ensembl:ENSG00000165629",
+            "ensembl:ENSG00000165795",
+            "ensembl:ENSG00000166145",
+            "ensembl:ENSG00000166913",
+            "ensembl:ENSG00000166920",
+            "ensembl:ENSG00000167208",
+            "ensembl:ENSG00000167723",
+            "ensembl:ENSG00000167971",
+            "ensembl:ENSG00000168040",
+            "ensembl:ENSG00000168135",
+            "ensembl:ENSG00000168291",
+            "ensembl:ENSG00000168329",
+            "ensembl:ENSG00000168394",
+            "ensembl:ENSG00000168959",
+            "ensembl:ENSG00000169067",
+            "ensembl:ENSG00000169231",
+            "ensembl:ENSG00000169248",
+            "ensembl:ENSG00000170180",
+            "ensembl:ENSG00000170266",
+            "ensembl:ENSG00000171522",
+            "ensembl:ENSG00000171860",
+            "ensembl:ENSG00000171872",
+            "ensembl:ENSG00000173281",
+            "ensembl:ENSG00000174485",
+            "ensembl:ENSG00000174607",
+            "ensembl:ENSG00000177098",
+            "ensembl:ENSG00000177425",
+            "ensembl:ENSG00000177606",
+            "ensembl:ENSG00000179222",
+            "ensembl:ENSG00000179407",
+            "ensembl:ENSG00000181090",
+            "ensembl:ENSG00000181761",
+            "ensembl:ENSG00000182636",
+            "ensembl:ENSG00000183185",
+            "ensembl:ENSG00000183421",
+            "ensembl:ENSG00000184156",
+            "ensembl:ENSG00000184254",
+            "ensembl:ENSG00000184432",
+            "ensembl:ENSG00000185122",
+            "ensembl:ENSG00000185619",
+            "ensembl:ENSG00000186416",
+            "ensembl:ENSG00000186529",
+            "ensembl:ENSG00000186868",
+            "ensembl:ENSG00000186919",
+            "ensembl:ENSG00000187134",
+            "ensembl:ENSG00000187258",
+            "ensembl:ENSG00000187758",
+            "ensembl:ENSG00000188290",
+            "ensembl:ENSG00000188389",
+            "ensembl:ENSG00000188786",
+            "ensembl:ENSG00000188906",
+            "ensembl:ENSG00000189052",
+            "ensembl:ENSG00000196683",
+            "ensembl:ENSG00000196743",
+            "ensembl:ENSG00000196782",
+            "ensembl:ENSG00000197170",
+            "ensembl:ENSG00000197321",
+            "ensembl:ENSG00000197535",
+            "ensembl:ENSG00000197782",
+            "ensembl:ENSG00000197958",
+            "ensembl:ENSG00000198160",
+            "ensembl:ENSG00000198183",
+            "ensembl:ENSG00000198722",
+            "ensembl:ENSG00000198804",
+            "ensembl:ENSG00000198862",
+            "ensembl:ENSG00000204227",
+            "ensembl:ENSG00000204252",
+            "ensembl:ENSG00000204296",
+            "ensembl:ENSG00000204444",
+            "ensembl:ENSG00000204655",
+            "ensembl:ENSG00000204671",
+            "ensembl:ENSG00000206559",
+            "ensembl:ENSG00000209042",
+            "ensembl:ENSG00000211937",
+            "ensembl:ENSG00000211951",
+            "ensembl:ENSG00000211968",
+            "ensembl:ENSG00000212907",
+            "ensembl:ENSG00000213619",
+            "ensembl:ENSG00000213780",
+            "ensembl:ENSG00000213886",
+            "ensembl:ENSG00000219481",
+            "ensembl:ENSG00000221963",
+            "ensembl:ENSG00000223738",
+            "ensembl:ENSG00000225151",
+            "ensembl:ENSG00000228278",
+            "ensembl:ENSG00000229937",
+            "ensembl:ENSG00000231500",
+            "ensembl:ENSG00000237541",
+            "ensembl:ENSG00000237872",
+            "ensembl:ENSG00000239789",
+            "ensembl:ENSG00000240344",
+            "ensembl:ENSG00000241186",
+            "ensembl:ENSG00000241468",
+            "ensembl:ENSG00000241553",
+            "ensembl:ENSG00000244437",
+            "ensembl:ENSG00000247077",
+            "ensembl:ENSG00000254550",
+            "ensembl:ENSG00000257056",
+            "ensembl:ENSG00000258791",
+            "ensembl:ENSG00000258818",
+            "ensembl:ENSG00000269335",
+            "ensembl:ENSG00000271296",
+            "ensembl:ENSG00000272333",
+            "ensembl:ENSG00000275302",
+            "ensembl:ENSG00000276085",
+            "ensembl:ENSG00000276160"
+          ],
+          "metrics": {
+            "biopathnet": {
+              "n": 339,
+              "mrr": 0.018869648065586178,
+              "hits10_count": 10,
+              "hits10": 0.029498525073746312,
+              "hits100_count": 100,
+              "hits100": 0.2949852507374631,
+              "median_rank": 170.0,
+              "mean_rank": 188.75811209439527
+            },
+            "degree": {
+              "n": 339,
+              "mrr": 0.008279823966955447,
+              "hits10_count": 4,
+              "hits10": 0.011799410029498525,
+              "hits100_count": 34,
+              "hits100": 0.10029498525073746,
+              "median_rank": 1636.0,
+              "mean_rank": 2358.787610619469
+            },
+            "ppr": {
+              "n": 339,
+              "mrr": 0.006555317940761859,
+              "hits10_count": 3,
+              "hits10": 0.008849557522123894,
+              "hits100_count": 19,
+              "hits100": 0.05604719764011799,
+              "median_rank": 1613.0,
+              "mean_rank": 2353.834808259587
+            },
+            "consensus": {
+              "n": 339,
+              "mrr": 0.00804586158627455,
+              "hits10_count": 4,
+              "hits10": 0.011799410029498525,
+              "hits100_count": 29,
+              "hits100": 0.0855457227138643,
+              "median_rank": 1493.0,
+              "mean_rank": 2283.362831858407
+            },
+            "counting": {
+              "n": 339,
+              "mrr": 0.014838222067112527,
+              "hits10_count": 10,
+              "hits10": 0.029498525073746312,
+              "hits100_count": 69,
+              "hits100": 0.20353982300884957,
+              "median_rank": 698.0,
+              "mean_rank": 1482.2507374631268
+            },
+            "ensemble_mean_score": {
+              "n": 339,
+              "mrr": 0.012071862621929831,
+              "hits10_count": 10,
+              "hits10": 0.029498525073746312,
+              "hits100_count": 31,
+              "hits100": 0.09144542772861357,
+              "median_rank": 1812.0,
+              "mean_rank": 2571.6961651917404
+            },
+            "gbm_mean": {
+              "n": 339,
+              "mrr": 0.012514848525223516,
+              "hits10_count": 10,
+              "hits10": 0.029498525073746312,
+              "hits100_count": 44,
+              "hits100": 0.12979351032448377,
+              "median_rank": 1242.0,
+              "mean_rank": 2359.418879056047
+            },
+            "matrix_factorization": {
+              "n": 339,
+              "mrr": 0.01070606191217291,
+              "hits10_count": 8,
+              "hits10": 0.02359882005899705,
+              "hits100_count": 29,
+              "hits100": 0.0855457227138643,
+              "median_rank": 2712.0,
+              "mean_rank": 4399.76401179941
+            },
+            "donor_vote": {
+              "n": 339,
+              "mrr": 0.009297800456070877,
+              "hits10_count": 4,
+              "hits10": 0.011799410029498525,
+              "hits100_count": 24,
+              "hits100": 0.07079646017699115,
+              "median_rank": 1580.0,
+              "mean_rank": 2788.6106194690265
+            },
+            "ensemble_seed1": {
+              "n": 339,
+              "mrr": 0.01209476239641634,
+              "hits10_count": 10,
+              "hits10": 0.029498525073746312,
+              "hits100_count": 30,
+              "hits100": 0.08849557522123894,
+              "median_rank": 1861.0,
+              "mean_rank": 2622.014749262537
+            },
+            "ensemble_seed2": {
+              "n": 339,
+              "mrr": 0.011886207733397743,
+              "hits10_count": 10,
+              "hits10": 0.029498525073746312,
+              "hits100_count": 29,
+              "hits100": 0.0855457227138643,
+              "median_rank": 1732.0,
+              "mean_rank": 2576.5840707964603
+            },
+            "ensemble_seed3": {
+              "n": 339,
+              "mrr": 0.011935168741771236,
+              "hits10_count": 9,
+              "hits10": 0.02654867256637168,
+              "hits100_count": 32,
+              "hits100": 0.0943952802359882,
+              "median_rank": 1825.0,
+              "mean_rank": 2559.604719764012
+            },
+            "ensemble_seed4": {
+              "n": 339,
+              "mrr": 0.011864482538923433,
+              "hits10_count": 10,
+              "hits10": 0.029498525073746312,
+              "hits100_count": 32,
+              "hits100": 0.0943952802359882,
+              "median_rank": 1817.0,
+              "mean_rank": 2562.5634218289088
+            },
+            "ensemble_seed5": {
+              "n": 339,
+              "mrr": 0.012006882732243405,
+              "hits10_count": 10,
+              "hits10": 0.029498525073746312,
+              "hits100_count": 31,
+              "hits100": 0.09144542772861357,
+              "median_rank": 1745.0,
+              "mean_rank": 2568.6725663716816
+            },
+            "ensemble_seed_summary": {
+              "mrr_mean": 0.011957500828550429,
+              "mrr_sd": 9.42246519585577e-05,
+              "hits10_mean": 0.028908554572271383,
+              "hits100_mean": 0.09085545722713864
+            }
+          },
+          "bootstrap": {
+            "biopathnet": {
+              "mrr_ci95": [
+                0.01295236093719862,
+                0.026956904501852844
+              ],
+              "hits10_ci95": [
+                0.011799410029498525,
+                0.05014749262536873
+              ]
+            },
+            "degree": {
+              "mrr_ci95": [
+                0.0038553663520843433,
+                0.015517418138509079
+              ],
+              "hits10_ci95": [
+                0.0029498525073746312,
+                0.02359882005899705
+              ]
+            },
+            "ppr": {
+              "mrr_ci95": [
+                0.002151111212175606,
+                0.013494253483880312
+              ],
+              "hits10_ci95": [
+                0.0,
+                0.02064896755162242
+              ]
+            },
+            "consensus": {
+              "mrr_ci95": [
+                0.003441017167171737,
+                0.015260998164629393
+              ],
+              "hits10_ci95": [
+                0.0029498525073746312,
+                0.02359882005899705
+              ]
+            },
+            "counting": {
+              "mrr_ci95": [
+                0.00871999686414168,
+                0.02314733466797539
+              ],
+              "hits10_ci95": [
+                0.011799410029498525,
+                0.05014749262536873
+              ]
+            },
+            "ensemble_mean_score": {
+              "mrr_ci95": [
+                0.006176001649371941,
+                0.020086169590724106
+              ],
+              "hits10_ci95": [
+                0.014749262536873156,
+                0.047271386430677395
+              ]
+            },
+            "biopathnet_minus_degree": {
+              "mrr_diff": 0.010589824098630731,
+              "ci95": [
+                0.0019448984909039742,
+                0.019697905648329746
+              ],
+              "prob_gt0": 0.9888
+            },
+            "biopathnet_minus_ppr": {
+              "mrr_diff": 0.01231433012482432,
+              "ci95": [
+                0.0034207803347076704,
+                0.021830969998440676
+              ],
+              "prob_gt0": 0.9952
+            },
+            "biopathnet_minus_consensus": {
+              "mrr_diff": 0.010823786479311629,
+              "ci95": [
+                0.002016564968712164,
+                0.0201266598427812
+              ],
+              "prob_gt0": 0.9912
+            },
+            "biopathnet_minus_counting": {
+              "mrr_diff": 0.004031425998473651,
+              "ci95": [
+                -0.004150347888657901,
+                0.012915448317222281
+              ],
+              "prob_gt0": 0.8218
+            },
+            "biopathnet_minus_ensemble_mean_score": {
+              "mrr_diff": 0.006797785443656347,
+              "ci95": [
+                -0.001056038920070554,
+                0.015827408513394415
+              ],
+              "prob_gt0": 0.9524
+            },
+            "degree_minus_ppr": {
+              "mrr_diff": 0.0017245060261935879,
+              "ci95": [
+                -0.006227706927153442,
+                0.009372835814140657
+              ],
+              "prob_gt0": 0.6838
+            },
+            "degree_minus_consensus": {
+              "mrr_diff": 0.00023396238068089728,
+              "ci95": [
+                -0.007280524142243354,
+                0.006489359418595055
+              ],
+              "prob_gt0": 0.58
+            },
+            "degree_minus_counting": {
+              "mrr_diff": -0.0065583981001570806,
+              "ci95": [
+                -0.014424521316940058,
+                0.0011948051892844648
+              ],
+              "prob_gt0": 0.043
+            },
+            "degree_minus_ensemble_mean_score": {
+              "mrr_diff": -0.003792038654974385,
+              "ci95": [
+                -0.012005024744926969,
+                0.004893284244522396
+              ],
+              "prob_gt0": 0.173
+            },
+            "ppr_minus_consensus": {
+              "mrr_diff": -0.0014905436455126906,
+              "ci95": [
+                -0.0037301003048782035,
+                0.0011472499434633861
+              ],
+              "prob_gt0": 0.116
+            },
+            "ppr_minus_counting": {
+              "mrr_diff": -0.008282904126350668,
+              "ci95": [
+                -0.01819857619616375,
+                0.0007251171870696341
+              ],
+              "prob_gt0": 0.036
+            },
+            "ppr_minus_ensemble_mean_score": {
+              "mrr_diff": -0.005516544681167973,
+              "ci95": [
+                -0.015031004487254725,
+                0.003827318960020639
+              ],
+              "prob_gt0": 0.1138
+            },
+            "consensus_minus_counting": {
+              "mrr_diff": -0.006792360480837978,
+              "ci95": [
+                -0.01595936776403921,
+                0.0019620791180737064
+              ],
+              "prob_gt0": 0.0596
+            },
+            "consensus_minus_ensemble_mean_score": {
+              "mrr_diff": -0.004026001035655282,
+              "ci95": [
+                -0.013046576829545168,
+                0.005169114169244046
+              ],
+              "prob_gt0": 0.1738
+            },
+            "counting_minus_ensemble_mean_score": {
+              "mrr_diff": 0.0027663594451826957,
+              "ci95": [
+                -0.000882673562736985,
+                0.006201710917209238
+              ],
+              "prob_gt0": 0.9374
+            }
+          }
+        },
+        "temporal_clean_ge2020": {
+          "n_test": 29,
+          "test_genes": [
+            "ensembl:ENSG00000048342",
+            "ensembl:ENSG00000059377",
+            "ensembl:ENSG00000070669",
+            "ensembl:ENSG00000090975",
+            "ensembl:ENSG00000101746",
+            "ensembl:ENSG00000107651",
+            "ensembl:ENSG00000115216",
+            "ensembl:ENSG00000116128",
+            "ensembl:ENSG00000116151",
+            "ensembl:ENSG00000116539",
+            "ensembl:ENSG00000116584",
+            "ensembl:ENSG00000138767",
+            "ensembl:ENSG00000141956",
+            "ensembl:ENSG00000143622",
+            "ensembl:ENSG00000154556",
+            "ensembl:ENSG00000163346",
+            "ensembl:ENSG00000163462",
+            "ensembl:ENSG00000164253",
+            "ensembl:ENSG00000169288",
+            "ensembl:ENSG00000177602",
+            "ensembl:ENSG00000181315",
+            "ensembl:ENSG00000182636",
+            "ensembl:ENSG00000184445",
+            "ensembl:ENSG00000185619",
+            "ensembl:ENSG00000200170",
+            "ensembl:ENSG00000224524",
+            "ensembl:ENSG00000241549",
+            "ensembl:ENSG00000250772",
+            "ensembl:ENSG00000260238"
+          ],
+          "metrics": {
+            "biopathnet": {
+              "n": 29,
+              "mrr": 0.0037256491021619015,
+              "hits10_count": 0,
+              "hits10": 0.0,
+              "hits100_count": 1,
+              "hits100": 0.034482758620689655,
+              "median_rank": 5594.0,
+              "mean_rank": 5428.482758620689
+            },
+            "degree": {
+              "n": 29,
+              "mrr": 0.0005464741899980939,
+              "hits10_count": 0,
+              "hits10": 0.0,
+              "hits100_count": 0,
+              "hits100": 0.0,
+              "median_rank": 4194.0,
+              "mean_rank": 5190.6551724137935
+            },
+            "ppr": {
+              "n": 29,
+              "mrr": 0.0004246994087000945,
+              "hits10_count": 0,
+              "hits10": 0.0,
+              "hits100_count": 0,
+              "hits100": 0.0,
+              "median_rank": 4278.0,
+              "mean_rank": 5278.896551724138
+            },
+            "consensus": {
+              "n": 29,
+              "mrr": 0.00048796241099842934,
+              "hits10_count": 0,
+              "hits10": 0.0,
+              "hits100_count": 0,
+              "hits100": 0.0,
+              "median_rank": 4409.0,
+              "mean_rank": 5184.896551724138
+            },
+            "counting": {
+              "n": 29,
+              "mrr": 0.0020217921229840254,
+              "hits10_count": 0,
+              "hits10": 0.0,
+              "hits100_count": 2,
+              "hits100": 0.06896551724137931,
+              "median_rank": 5211.0,
+              "mean_rank": 5467.758620689655
+            },
+            "ensemble_mean_score": {
+              "n": 29,
+              "mrr": 0.000808468164693323,
+              "hits10_count": 0,
+              "hits10": 0.0,
+              "hits100_count": 0,
+              "hits100": 0.0,
+              "median_rank": 5171.0,
+              "mean_rank": 5566.103448275862
+            },
+            "gbm_mean": {
+              "n": 29,
+              "mrr": 0.000892551517752842,
+              "hits10_count": 0,
+              "hits10": 0.0,
+              "hits100_count": 1,
+              "hits100": 0.034482758620689655,
+              "median_rank": 4972.0,
+              "mean_rank": 5382.517241379311
+            },
+            "matrix_factorization": {
+              "n": 29,
+              "mrr": 0.0006016399535617233,
+              "hits10_count": 0,
+              "hits10": 0.0,
+              "hits100_count": 0,
+              "hits100": 0.0,
+              "median_rank": 5440.0,
+              "mean_rank": 5409.9655172413795
+            },
+            "donor_vote": {
+              "n": 29,
+              "mrr": 0.0005139565755887595,
+              "hits10_count": 0,
+              "hits10": 0.0,
+              "hits100_count": 0,
+              "hits100": 0.0,
+              "median_rank": 5635.0,
+              "mean_rank": 6137.689655172414
+            },
+            "ensemble_seed1": {
+              "n": 29,
+              "mrr": 0.0007975175536287611,
+              "hits10_count": 0,
+              "hits10": 0.0,
+              "hits100_count": 0,
+              "hits100": 0.0,
+              "median_rank": 4727.0,
+              "mean_rank": 5624.448275862069
+            },
+            "ensemble_seed2": {
+              "n": 29,
+              "mrr": 0.0007902934021330043,
+              "hits10_count": 0,
+              "hits10": 0.0,
+              "hits100_count": 0,
+              "hits100": 0.0,
+              "median_rank": 5503.0,
+              "mean_rank": 5589.3448275862065
+            },
+            "ensemble_seed3": {
+              "n": 29,
+              "mrr": 0.0008239973304780153,
+              "hits10_count": 0,
+              "hits10": 0.0,
+              "hits100_count": 0,
+              "hits100": 0.0,
+              "median_rank": 5753.0,
+              "mean_rank": 5556.103448275862
+            },
+            "ensemble_seed4": {
+              "n": 29,
+              "mrr": 0.0008031242631869373,
+              "hits10_count": 0,
+              "hits10": 0.0,
+              "hits100_count": 0,
+              "hits100": 0.0,
+              "median_rank": 4520.0,
+              "mean_rank": 5569.6551724137935
+            },
+            "ensemble_seed5": {
+              "n": 29,
+              "mrr": 0.0008225604293276269,
+              "hits10_count": 0,
+              "hits10": 0.0,
+              "hits100_count": 0,
+              "hits100": 0.0,
+              "median_rank": 5420.0,
+              "mean_rank": 5489.9655172413795
+            },
+            "ensemble_seed_summary": {
+              "mrr_mean": 0.000807498595750869,
+              "mrr_sd": 1.5114907814324198e-05,
+              "hits10_mean": 0.0,
+              "hits100_mean": 0.0
+            }
+          },
+          "bootstrap": {
+            "biopathnet": {
+              "mrr_ci95": [
+                0.0005195190005853537,
+                0.009715759593292704
+              ],
+              "hits10_ci95": [
+                0.0,
+                0.0
+              ]
+            },
+            "degree": {
+              "mrr_ci95": [
+                0.00024388702621268245,
+                0.000958867999783931
+              ],
+              "hits10_ci95": [
+                0.0,
+                0.0
+              ]
+            },
+            "ppr": {
+              "mrr_ci95": [
+                0.0002476858654206035,
+                0.0006551813316869741
+              ],
+              "hits10_ci95": [
+                0.0,
+                0.0
+              ]
+            },
+            "consensus": {
+              "mrr_ci95": [
+                0.00024781738067360636,
+                0.0008067680897213195
+              ],
+              "hits10_ci95": [
+                0.0,
+                0.0
+              ]
+            },
+            "counting": {
+              "mrr_ci95": [
+                0.00021658743241188017,
+                0.0047613222950808306
+              ],
+              "hits10_ci95": [
+                0.0,
+                0.0
+              ]
+            },
+            "ensemble_mean_score": {
+              "mrr_ci95": [
+                0.00024307804132422055,
+                0.0014974850148172026
+              ],
+              "hits10_ci95": [
+                0.0,
+                0.0
+              ]
+            },
+            "biopathnet_minus_degree": {
+              "mrr_diff": 0.0031791749121638075,
+              "ci95": [
+                9.537059633316139e-05,
+                0.008955484432546297
+              ],
+              "prob_gt0": 0.9928
+            },
+            "biopathnet_minus_ppr": {
+              "mrr_diff": 0.003300949693461807,
+              "ci95": [
+                0.00013418005685193786,
+                0.009228277130048257
+              ],
+              "prob_gt0": 0.9924
+            },
+            "biopathnet_minus_consensus": {
+              "mrr_diff": 0.003237686691163472,
+              "ci95": [
+                0.00015901622653643335,
+                0.009050981603357598
+              ],
+              "prob_gt0": 0.998
+            },
+            "biopathnet_minus_counting": {
+              "mrr_diff": 0.001703856979177876,
+              "ci95": [
+                -0.0014946765596667937,
+                0.006290557287660375
+              ],
+              "prob_gt0": 0.7874
+            },
+            "biopathnet_minus_ensemble_mean_score": {
+              "mrr_diff": 0.0029171809374685786,
+              "ci95": [
+                -0.000264692454008449,
+                0.008658900748624914
+              ],
+              "prob_gt0": 0.9202
+            },
+            "degree_minus_ppr": {
+              "mrr_diff": 0.00012177478129799939,
+              "ci95": [
+                -0.00017346505955393005,
+                0.0004530535419739131
+              ],
+              "prob_gt0": 0.7908
+            },
+            "degree_minus_consensus": {
+              "mrr_diff": 5.851177899966455e-05,
+              "ci95": [
+                -1.568336066308441e-05,
+                0.00015881144091327493
+              ],
+              "prob_gt0": 0.9148
+            },
+            "degree_minus_counting": {
+              "mrr_diff": -0.0014753179329859314,
+              "ci95": [
+                -0.0038433026711186783,
+                6.787401731858711e-05
+              ],
+              "prob_gt0": 0.0918
+            },
+            "degree_minus_ensemble_mean_score": {
+              "mrr_diff": -0.0002619939746952291,
+              "ci95": [
+                -0.0007789273166078238,
+                6.204743840860038e-05
+              ],
+              "prob_gt0": 0.108
+            },
+            "ppr_minus_consensus": {
+              "mrr_diff": -6.326300229833484e-05,
+              "ci95": [
+                -0.0002972220484490651,
+                0.00016513702998857942
+              ],
+              "prob_gt0": 0.2944
+            },
+            "ppr_minus_counting": {
+              "mrr_diff": -0.0015970927142839309,
+              "ci95": [
+                -0.004232386834050284,
+                0.00019983487407169813
+              ],
+              "prob_gt0": 0.109
+            },
+            "ppr_minus_ensemble_mean_score": {
+              "mrr_diff": -0.0003837687559932285,
+              "ci95": [
+                -0.0010377581332882803,
+                0.00014927293308045596
+              ],
+              "prob_gt0": 0.0954
+            },
+            "consensus_minus_counting": {
+              "mrr_diff": -0.0015338297119855961,
+              "ci95": [
+                -0.003987137905606653,
+                7.476862343932031e-05
+              ],
+              "prob_gt0": 0.094
+            },
+            "consensus_minus_ensemble_mean_score": {
+              "mrr_diff": -0.00032050575369489367,
+              "ci95": [
+                -0.0008670595374964633,
+                4.986610167737116e-05
+              ],
+              "prob_gt0": 0.0632
+            },
+            "counting_minus_ensemble_mean_score": {
+              "mrr_diff": 0.0012133239582907025,
+              "ci95": [
+                -0.0004023298625414167,
+                0.0034459323439940156
+              ],
+              "prob_gt0": 0.8848
+            }
+          }
+        },
+        "temporal_clean_gt2020": {
+          "n_test": 28,
+          "test_genes": [
+            "ensembl:ENSG00000048342",
+            "ensembl:ENSG00000059377",
+            "ensembl:ENSG00000070669",
+            "ensembl:ENSG00000090975",
+            "ensembl:ENSG00000101746",
+            "ensembl:ENSG00000107651",
+            "ensembl:ENSG00000115216",
+            "ensembl:ENSG00000116128",
+            "ensembl:ENSG00000116151",
+            "ensembl:ENSG00000116539",
+            "ensembl:ENSG00000116584",
+            "ensembl:ENSG00000138767",
+            "ensembl:ENSG00000141956",
+            "ensembl:ENSG00000143622",
+            "ensembl:ENSG00000154556",
+            "ensembl:ENSG00000163346",
+            "ensembl:ENSG00000163462",
+            "ensembl:ENSG00000164253",
+            "ensembl:ENSG00000169288",
+            "ensembl:ENSG00000177602",
+            "ensembl:ENSG00000181315",
+            "ensembl:ENSG00000182636",
+            "ensembl:ENSG00000184445",
+            "ensembl:ENSG00000185619",
+            "ensembl:ENSG00000224524",
+            "ensembl:ENSG00000241549",
+            "ensembl:ENSG00000250772",
+            "ensembl:ENSG00000260238"
+          ],
+          "metrics": {
+            "biopathnet": {
+              "n": 28,
+              "mrr": 0.00385525534150273,
+              "hits10_count": 0,
+              "hits10": 0.0,
+              "hits100_count": 1,
+              "hits100": 0.03571428571428571,
+              "median_rank": 5542.0,
+              "mean_rank": 5252.928571428572
+            },
+            "degree": {
+              "n": 28,
+              "mrr": 0.0005628032037525368,
+              "hits10_count": 0,
+              "hits10": 0.0,
+              "hits100_count": 0,
+              "hits100": 0.0,
+              "median_rank": 3929.0,
+              "mean_rank": 4975.928571428572
+            },
+            "ppr": {
+              "n": 28,
+              "mrr": 0.0004366263839524766,
+              "hits10_count": 0,
+              "hits10": 0.0,
+              "hits100_count": 0,
+              "hits100": 0.0,
+              "median_rank": 4215.5,
+              "mean_rank": 5073.857142857143
+            },
+            "consensus": {
+              "n": 28,
+              "mrr": 0.0005021511301953135,
+              "hits10_count": 0,
+              "hits10": 0.0,
+              "hits100_count": 0,
+              "hits100": 0.0,
+              "median_rank": 4210.0,
+              "mean_rank": 4976.214285714285
+            },
+            "counting": {
+              "n": 28,
+              "mrr": 0.002090319754508426,
+              "hits10_count": 0,
+              "hits10": 0.0,
+              "hits100_count": 2,
+              "hits100": 0.07142857142857142,
+              "median_rank": 5042.0,
+              "mean_rank": 5316.357142857143
+            },
+            "ensemble_mean_score": {
+              "n": 28,
+              "mrr": 0.00083370587563966,
+              "hits10_count": 0,
+              "hits10": 0.0,
+              "hits100_count": 0,
+              "hits100": 0.0,
+              "median_rank": 4789.5,
+              "mean_rank": 5414.107142857143
+            },
+            "gbm_mean": {
+              "n": 28,
+              "mrr": 0.0009212404360699544,
+              "hits10_count": 0,
+              "hits10": 0.0,
+              "hits100_count": 1,
+              "hits100": 0.03571428571428571,
+              "median_rank": 4777.0,
+              "mean_rank": 5174.642857142857
+            },
+            "matrix_factorization": {
+              "n": 28,
+              "mrr": 0.0006179831676806667,
+              "hits10_count": 0,
+              "hits10": 0.0,
+              "hits100_count": 0,
+              "hits100": 0.0,
+              "median_rank": 5328.0,
+              "mean_rank": 5355.214285714285
+            },
+            "donor_vote": {
+              "n": 28,
+              "mrr": 0.0005278904409782712,
+              "hits10_count": 0,
+              "hits10": 0.0,
+              "hits100_count": 0,
+              "hits100": 0.0,
+              "median_rank": 5625.0,
+              "mean_rank": 6068.428571428572
+            },
+            "ensemble_seed1": {
+              "n": 28,
+              "mrr": 0.0008223682390206326,
+              "hits10_count": 0,
+              "hits10": 0.0,
+              "hits100_count": 0,
+              "hits100": 0.0,
+              "median_rank": 4712.0,
+              "mean_rank": 5474.142857142857
+            },
+            "ensemble_seed2": {
+              "n": 28,
+              "mrr": 0.0008148831246919166,
+              "hits10_count": 0,
+              "hits10": 0.0,
+              "hits100_count": 0,
+              "hits100": 0.0,
+              "median_rank": 4705.5,
+              "mean_rank": 5438.071428571428
+            },
+            "ensemble_seed3": {
+              "n": 28,
+              "mrr": 0.0008497271440028989,
+              "hits10_count": 0,
+              "hits10": 0.0,
+              "hits100_count": 0,
+              "hits100": 0.0,
+              "median_rank": 4916.0,
+              "mean_rank": 5409.678571428572
+            },
+            "ensemble_seed4": {
+              "n": 28,
+              "mrr": 0.0008282113920272394,
+              "hits10_count": 0,
+              "hits10": 0.0,
+              "hits100_count": 0,
+              "hits100": 0.0,
+              "median_rank": 4488.5,
+              "mean_rank": 5413.857142857143
+            },
+            "ensemble_seed5": {
+              "n": 28,
+              "mrr": 0.0008482846995446677,
+              "hits10_count": 0,
+              "hits10": 0.0,
+              "hits100_count": 0,
+              "hits100": 0.0,
+              "median_rank": 5218.0,
+              "mean_rank": 5336.857142857143
+            },
+            "ensemble_seed_summary": {
+              "mrr_mean": 0.000832694919857471,
+              "mrr_sd": 1.562962168420498e-05,
+              "hits10_mean": 0.0,
+              "hits100_mean": 0.0
+            }
+          },
+          "bootstrap": {
+            "biopathnet": {
+              "mrr_ci95": [
+                0.0005319629556616483,
+                0.010080424098184488
+              ],
+              "hits10_ci95": [
+                0.0,
+                0.0
+              ]
+            },
+            "degree": {
+              "mrr_ci95": [
+                0.00025024065066040104,
+                0.0009891420122570805
+              ],
+              "hits10_ci95": [
+                0.0,
+                0.0
+              ]
+            },
+            "ppr": {
+              "mrr_ci95": [
+                0.00025466597694191317,
+                0.0006760353774728101
+              ],
+              "hits10_ci95": [
+                0.0,
+                0.0
+              ]
+            },
+            "consensus": {
+              "mrr_ci95": [
+                0.0002518328582009418,
+                0.0008300052687325623
+              ],
+              "hits10_ci95": [
+                0.0,
+                0.0
+              ]
+            },
+            "counting": {
+              "mrr_ci95": [
+                0.00022060734488600723,
+                0.004933887662739407
+              ],
+              "hits10_ci95": [
+                0.0,
+                0.0
+              ]
+            },
+            "ensemble_mean_score": {
+              "mrr_ci95": [
+                0.0002503089708997299,
+                0.0015478920064067084
+              ],
+              "hits10_ci95": [
+                0.0,
+                0.0
+              ]
+            },
+            "biopathnet_minus_degree": {
+              "mrr_diff": 0.003292452137750193,
+              "ci95": [
+                9.498851658746583e-05,
+                0.009265078583946545
+              ],
+              "prob_gt0": 0.991
+            },
+            "biopathnet_minus_ppr": {
+              "mrr_diff": 0.0034186289575502534,
+              "ci95": [
+                0.00010775442293404621,
+                0.00957592441310684
+              ],
+              "prob_gt0": 0.9914
+            },
+            "biopathnet_minus_consensus": {
+              "mrr_diff": 0.0033531042113074164,
+              "ci95": [
+                0.00015525836992235563,
+                0.009372740911172468
+              ],
+              "prob_gt0": 0.9974
+            },
+            "biopathnet_minus_counting": {
+              "mrr_diff": 0.0017649355869943039,
+              "ci95": [
+                -0.0015992596668280732,
+                0.006502597122144513
+              ],
+              "prob_gt0": 0.7808
+            },
+            "biopathnet_minus_ensemble_mean_score": {
+              "mrr_diff": 0.00302154946586307,
+              "ci95": [
+                -0.00029726378642972313,
+                0.00897976933103622
+              ],
+              "prob_gt0": 0.9148
+            },
+            "degree_minus_ppr": {
+              "mrr_diff": 0.00012617681980006023,
+              "ci95": [
+                -0.0001829457391572278,
+                0.0004738091360989601
+              ],
+              "prob_gt0": 0.7928
+            },
+            "degree_minus_consensus": {
+              "mrr_diff": 6.065207355722337e-05,
+              "ci95": [
+                -1.54602264750082e-05,
+                0.0001684512223192285
+              ],
+              "prob_gt0": 0.9154
+            },
+            "degree_minus_counting": {
+              "mrr_diff": -0.0015275165507558893,
+              "ci95": [
+                -0.003984721511828425,
+                7.52545580994992e-05
+              ],
+              "prob_gt0": 0.095
+            },
+            "degree_minus_ensemble_mean_score": {
+              "mrr_diff": -0.00027090267188712314,
+              "ci95": [
+                -0.000793133259738576,
+                7.077601518048621e-05
+              ],
+              "prob_gt0": 0.1048
+            },
+            "ppr_minus_consensus": {
+              "mrr_diff": -6.552474624283686e-05,
+              "ci95": [
+                -0.00030996656850758477,
+                0.0001718776447627795
+              ],
+              "prob_gt0": 0.2946
+            },
+            "ppr_minus_counting": {
+              "mrr_diff": -0.0016536933705559493,
+              "ci95": [
+                -0.004426972042509639,
+                0.00019835591540083323
+              ],
+              "prob_gt0": 0.1076
+            },
+            "ppr_minus_ensemble_mean_score": {
+              "mrr_diff": -0.00039707949168718337,
+              "ci95": [
+                -0.0010654429561343512,
+                0.00014842767944689905
+              ],
+              "prob_gt0": 0.0938
+            },
+            "consensus_minus_counting": {
+              "mrr_diff": -0.0015881686243131125,
+              "ci95": [
+                -0.004138130881882376,
+                8.350199654748936e-05
+              ],
+              "prob_gt0": 0.0944
+            },
+            "consensus_minus_ensemble_mean_score": {
+              "mrr_diff": -0.0003315547454443465,
+              "ci95": [
+                -0.000884951512700808,
+                5.8417902194861055e-05
+              ],
+              "prob_gt0": 0.0656
+            },
+            "counting_minus_ensemble_mean_score": {
+              "mrr_diff": 0.0012566138788687661,
+              "ci95": [
+                -0.0004383873631826728,
+                0.0035880634131784397
+              ],
+              "prob_gt0": 0.8876
+            }
+          }
+        },
+        "temporal_direct_ge2020_clean": {
+          "n_test": 19,
+          "test_genes": [
+            "ensembl:ENSG00000048342",
+            "ensembl:ENSG00000090975",
+            "ensembl:ENSG00000101746",
+            "ensembl:ENSG00000107651",
+            "ensembl:ENSG00000116128",
+            "ensembl:ENSG00000116539",
+            "ensembl:ENSG00000116584",
+            "ensembl:ENSG00000143622",
+            "ensembl:ENSG00000163346",
+            "ensembl:ENSG00000163462",
+            "ensembl:ENSG00000164253",
+            "ensembl:ENSG00000177602",
+            "ensembl:ENSG00000181315",
+            "ensembl:ENSG00000184445",
+            "ensembl:ENSG00000185619",
+            "ensembl:ENSG00000200170",
+            "ensembl:ENSG00000224524",
+            "ensembl:ENSG00000241549",
+            "ensembl:ENSG00000260238"
+          ],
+          "metrics": {
+            "biopathnet": {
+              "n": 19,
+              "mrr": 0.000930460308651882,
+              "hits10_count": 0,
+              "hits10": 0.0,
+              "hits100_count": 0,
+              "hits100": 0.0,
+              "median_rank": 6480.0,
+              "mean_rank": 6185.0526315789475
+            },
+            "degree": {
+              "n": 19,
+              "mrr": 0.00047442989456222546,
+              "hits10_count": 0,
+              "hits10": 0.0,
+              "hits100_count": 0,
+              "hits100": 0.0,
+              "median_rank": 4608.0,
+              "mean_rank": 5576.368421052632
+            },
+            "ppr": {
+              "n": 19,
+              "mrr": 0.0002792735940878552,
+              "hits10_count": 0,
+              "hits10": 0.0,
+              "hits100_count": 0,
+              "hits100": 0.0,
+              "median_rank": 5494.0,
+              "mean_rank": 5766.9473684210525
+            },
+            "consensus": {
+              "n": 19,
+              "mrr": 0.0004025040947748641,
+              "hits10_count": 0,
+              "hits10": 0.0,
+              "hits100_count": 0,
+              "hits100": 0.0,
+              "median_rank": 4434.0,
+              "mean_rank": 5621.473684210527
+            },
+            "counting": {
+              "n": 19,
+              "mrr": 0.0015010142050262615,
+              "hits10_count": 0,
+              "hits10": 0.0,
+              "hits100_count": 1,
+              "hits100": 0.05263157894736842,
+              "median_rank": 4838.0,
+              "mean_rank": 4877.526315789473
+            },
+            "ensemble_mean_score": {
+              "n": 19,
+              "mrr": 0.0008481474870790914,
+              "hits10_count": 0,
+              "hits10": 0.0,
+              "hits100_count": 0,
+              "hits100": 0.0,
+              "median_rank": 4408.0,
+              "mean_rank": 5249.894736842105
+            },
+            "gbm_mean": {
+              "n": 19,
+              "mrr": 0.0006481491955533219,
+              "hits10_count": 0,
+              "hits10": 0.0,
+              "hits100_count": 0,
+              "hits100": 0.0,
+              "median_rank": 5371.0,
+              "mean_rank": 5449.0526315789475
+            },
+            "matrix_factorization": {
+              "n": 19,
+              "mrr": 0.0006277736883303102,
+              "hits10_count": 0,
+              "hits10": 0.0,
+              "hits100_count": 0,
+              "hits100": 0.0,
+              "median_rank": 5216.0,
+              "mean_rank": 5180.473684210527
+            },
+            "donor_vote": {
+              "n": 19,
+              "mrr": 0.0006370988718127661,
+              "hits10_count": 0,
+              "hits10": 0.0,
+              "hits100_count": 0,
+              "hits100": 0.0,
+              "median_rank": 5615.0,
+              "mean_rank": 5598.8421052631575
+            },
+            "ensemble_seed1": {
+              "n": 19,
+              "mrr": 0.0008232846616571281,
+              "hits10_count": 0,
+              "hits10": 0.0,
+              "hits100_count": 0,
+              "hits100": 0.0,
+              "median_rank": 4697.0,
+              "mean_rank": 5326.894736842105
+            },
+            "ensemble_seed2": {
+              "n": 19,
+              "mrr": 0.00084298395171361,
+              "hits10_count": 0,
+              "hits10": 0.0,
+              "hits100_count": 0,
+              "hits100": 0.0,
+              "median_rank": 3908.0,
+              "mean_rank": 5269.0526315789475
+            },
+            "ensemble_seed3": {
+              "n": 19,
+              "mrr": 0.0008587815308097991,
+              "hits10_count": 0,
+              "hits10": 0.0,
+              "hits100_count": 0,
+              "hits100": 0.0,
+              "median_rank": 4079.0,
+              "mean_rank": 5240.9473684210525
+            },
+            "ensemble_seed4": {
+              "n": 19,
+              "mrr": 0.0008495843596768845,
+              "hits10_count": 0,
+              "hits10": 0.0,
+              "hits100_count": 0,
+              "hits100": 0.0,
+              "median_rank": 4457.0,
+              "mean_rank": 5214.894736842105
+            },
+            "ensemble_seed5": {
+              "n": 19,
+              "mrr": 0.0008788779207463401,
+              "hits10_count": 0,
+              "hits10": 0.0,
+              "hits100_count": 0,
+              "hits100": 0.0,
+              "median_rank": 5016.0,
+              "mean_rank": 5219.894736842105
+            },
+            "ensemble_seed_summary": {
+              "mrr_mean": 0.0008507024849207524,
+              "mrr_sd": 2.044314773882194e-05,
+              "hits10_mean": 0.0,
+              "hits100_mean": 0.0
+            }
+          },
+          "bootstrap": {
+            "biopathnet": {
+              "mrr_ci95": [
+                0.0003221531948738107,
+                0.001679348358710288
+              ],
+              "hits10_ci95": [
+                0.0,
+                0.0
+              ]
+            },
+            "degree": {
+              "mrr_ci95": [
+                0.0001891760705457937,
+                0.0009702096953067602
+              ],
+              "hits10_ci95": [
+                0.0,
+                0.0
+              ]
+            },
+            "ppr": {
+              "mrr_ci95": [
+                0.00017842430735026,
+                0.0004290087669924311
+              ],
+              "hits10_ci95": [
+                0.0,
+                0.0
+              ]
+            },
+            "consensus": {
+              "mrr_ci95": [
+                0.00018310942525682716,
+                0.0007784601182084827
+              ],
+              "hits10_ci95": [
+                0.0,
+                0.0
+              ]
+            },
+            "counting": {
+              "mrr_ci95": [
+                0.00021749189917111755,
+                0.003959132601713782
+              ],
+              "hits10_ci95": [
+                0.0,
+                0.0
+              ]
+            },
+            "ensemble_mean_score": {
+              "mrr_ci95": [
+                0.00021221959407697192,
+                0.0017518668544907353
+              ],
+              "hits10_ci95": [
+                0.0,
+                0.0
+              ]
+            },
+            "biopathnet_minus_degree": {
+              "mrr_diff": 0.0004560304140896565,
+              "ci95": [
+                -0.00014508586728096708,
+                0.0011652752924497527
+              ],
+              "prob_gt0": 0.9248
+            },
+            "biopathnet_minus_ppr": {
+              "mrr_diff": 0.0006511867145640268,
+              "ci95": [
+                0.00012936550095853105,
+                0.0013374906225469795
+              ],
+              "prob_gt0": 0.9894
+            },
+            "biopathnet_minus_consensus": {
+              "mrr_diff": 0.0005279562138770179,
+              "ci95": [
+                -6.471803150768889e-05,
+                0.001204229973930264
+              ],
+              "prob_gt0": 0.9656
+            },
+            "biopathnet_minus_counting": {
+              "mrr_diff": -0.0005705538963743796,
+              "ci95": [
+                -0.0030481974421743717,
+                0.0009953545743424412
+              ],
+              "prob_gt0": 0.3564
+            },
+            "biopathnet_minus_ensemble_mean_score": {
+              "mrr_diff": 8.231282157279056e-05,
+              "ci95": [
+                -0.0009076699965384409,
+                0.0009672764821413884
+              ],
+              "prob_gt0": 0.586
+            },
+            "degree_minus_ppr": {
+              "mrr_diff": 0.00019515630047437025,
+              "ci95": [
+                -1.0427216880426211e-05,
+                0.0005505572995972962
+              ],
+              "prob_gt0": 0.95
+            },
+            "degree_minus_consensus": {
+              "mrr_diff": 7.192579978736137e-05,
+              "ci95": [
+                -1.5943126183035067e-06,
+                0.0001963018626586453
+              ],
+              "prob_gt0": 0.9682
+            },
+            "degree_minus_counting": {
+              "mrr_diff": -0.001026584310464036,
+              "ci95": [
+                -0.003022856523321209,
+                2.5431836093837476e-05
+              ],
+              "prob_gt0": 0.0604
+            },
+            "degree_minus_ensemble_mean_score": {
+              "mrr_diff": -0.00037371759251686595,
+              "ci95": [
+                -0.0010860893068948168,
+                3.971955317832352e-05
+              ],
+              "prob_gt0": 0.0904
+            },
+            "ppr_minus_consensus": {
+              "mrr_diff": -0.00012323050068700889,
+              "ci95": [
+                -0.0003559071782084606,
+                9.105099916066432e-06
+              ],
+              "prob_gt0": 0.0694
+            },
+            "ppr_minus_counting": {
+              "mrr_diff": -0.0012217406109384064,
+              "ci95": [
+                -0.0035456529337410873,
+                -1.671539794984023e-05
+              ],
+              "prob_gt0": 0.0056
+            },
+            "ppr_minus_ensemble_mean_score": {
+              "mrr_diff": -0.0005688738929912362,
+              "ci95": [
+                -0.0013993895764014606,
+                -4.348300854937657e-06
+              ],
+              "prob_gt0": 0.0188
+            },
+            "consensus_minus_counting": {
+              "mrr_diff": -0.0010985101102513974,
+              "ci95": [
+                -0.0032070971148678426,
+                1.6194063009692421e-06
+              ],
+              "prob_gt0": 0.0262
+            },
+            "consensus_minus_ensemble_mean_score": {
+              "mrr_diff": -0.0004456433923042273,
+              "ci95": [
+                -0.0011949218725194467,
+                1.7748039455921176e-05
+              ],
+              "prob_gt0": 0.0434
+            },
+            "counting_minus_ensemble_mean_score": {
+              "mrr_diff": 0.0006528667179471701,
+              "ci95": [
+                -0.0009092589402921988,
+                0.0028657444516017967
+              ],
+              "prob_gt0": 0.728
+            }
+          }
+        }
+      },
+      "locked_filter_sensitivity": {
+        "completion": {
+          "biopathnet": {
+            "n": 339,
+            "mrr": 0.9582272637053676,
+            "hits10_count": 330,
+            "hits10": 0.9734513274336283,
+            "hits100_count": 335,
+            "hits100": 0.9882005899705014,
+            "median_rank": 1.0,
+            "mean_rank": 19.755162241887906
+          },
+          "degree": {
+            "n": 339,
+            "mrr": 0.010875041137544457,
+            "hits10_count": 6,
+            "hits10": 0.017699115044247787,
+            "hits100_count": 49,
+            "hits100": 0.14454277286135694,
+            "median_rank": 1466.0,
+            "mean_rank": 2189.2566371681414
+          },
+          "ppr": {
+            "n": 339,
+            "mrr": 0.007649362982300253,
+            "hits10_count": 3,
+            "hits10": 0.008849557522123894,
+            "hits100_count": 21,
+            "hits100": 0.061946902654867256,
+            "median_rank": 1444.0,
+            "mean_rank": 2184.83185840708
+          },
+          "consensus": {
+            "n": 339,
+            "mrr": 0.010278556849309242,
+            "hits10_count": 7,
+            "hits10": 0.02064896755162242,
+            "hits100_count": 41,
+            "hits100": 0.12094395280235988,
+            "median_rank": 1324.0,
+            "mean_rank": 2114.3510324483777
+          },
+          "counting": {
+            "n": 339,
+            "mrr": 0.05924331162332819,
+            "hits10_count": 42,
+            "hits10": 0.12389380530973451,
+            "hits100_count": 92,
+            "hits100": 0.2713864306784661,
+            "median_rank": 529.0,
+            "mean_rank": 1312.9410029498524
+          },
+          "ensemble_mean_score": {
+            "n": 339,
+            "mrr": 0.0451767812633282,
+            "hits10_count": 22,
+            "hits10": 0.06489675516224189,
+            "hits100_count": 34,
+            "hits100": 0.10029498525073746,
+            "median_rank": 1643.0,
+            "mean_rank": 2402.693215339233
+          }
+        },
+        "temporal_clean_ge2020": {
+          "biopathnet": {
+            "n": 29,
+            "mrr": 0.0037333368314424894,
+            "hits10_count": 0,
+            "hits10": 0.0,
+            "hits100_count": 1,
+            "hits100": 0.034482758620689655,
+            "median_rank": 5580.0,
+            "mean_rank": 5414.448275862069
+          },
+          "degree": {
+            "n": 29,
+            "mrr": 0.0005476427927947761,
+            "hits10_count": 0,
+            "hits10": 0.0,
+            "hits100_count": 0,
+            "hits100": 0.0,
+            "median_rank": 4180.0,
+            "mean_rank": 5176.551724137931
+          },
+          "ppr": {
+            "n": 29,
+            "mrr": 0.00042555555870958564,
+            "hits10_count": 0,
+            "hits10": 0.0,
+            "hits100_count": 0,
+            "hits100": 0.0,
+            "median_rank": 4264.0,
+            "mean_rank": 5264.862068965517
+          },
+          "consensus": {
+            "n": 29,
+            "mrr": 0.000488975766885072,
+            "hits10_count": 0,
+            "hits10": 0.0,
+            "hits100_count": 0,
+            "hits100": 0.0,
+            "median_rank": 4395.0,
+            "mean_rank": 5170.862068965517
+          },
+          "counting": {
+            "n": 29,
+            "mrr": 0.002041445071377466,
+            "hits10_count": 0,
+            "hits10": 0.0,
+            "hits100_count": 2,
+            "hits100": 0.06896551724137931,
+            "median_rank": 5197.0,
+            "mean_rank": 5453.517241379311
+          },
+          "ensemble_mean_score": {
+            "n": 29,
+            "mrr": 0.0008120478085040803,
+            "hits10_count": 0,
+            "hits10": 0.0,
+            "hits100_count": 0,
+            "hits100": 0.0,
+            "median_rank": 5157.0,
+            "mean_rank": 5552.068965517241
+          }
+        },
+        "temporal_clean_gt2020": {
+          "biopathnet": {
+            "n": 28,
+            "mrr": 0.0038632080258797197,
+            "hits10_count": 0,
+            "hits10": 0.0,
+            "hits100_count": 1,
+            "hits100": 0.03571428571428571,
+            "median_rank": 5528.5,
+            "mean_rank": 5239.428571428572
+          },
+          "degree": {
+            "n": 28,
+            "mrr": 0.0005640052687680261,
+            "hits10_count": 0,
+            "hits10": 0.0,
+            "hits100_count": 0,
+            "hits100": 0.0,
+            "median_rank": 3915.5,
+            "mean_rank": 4962.357142857143
+          },
+          "ppr": {
+            "n": 28,
+            "mrr": 0.00043750455971797083,
+            "hits10_count": 0,
+            "hits10": 0.0,
+            "hits100_count": 0,
+            "hits100": 0.0,
+            "median_rank": 4202.0,
+            "mean_rank": 5060.357142857143
+          },
+          "consensus": {
+            "n": 28,
+            "mrr": 0.0005031921387516583,
+            "hits10_count": 0,
+            "hits10": 0.0,
+            "hits100_count": 0,
+            "hits100": 0.0,
+            "median_rank": 4196.5,
+            "mean_rank": 4962.714285714285
+          },
+          "counting": {
+            "n": 28,
+            "mrr": 0.002110662993847017,
+            "hits10_count": 0,
+            "hits10": 0.0,
+            "hits100_count": 2,
+            "hits100": 0.07142857142857142,
+            "median_rank": 5028.5,
+            "mean_rank": 5302.714285714285
+          },
+          "ensemble_mean_score": {
+            "n": 28,
+            "mrr": 0.0008374028139411721,
+            "hits10_count": 0,
+            "hits10": 0.0,
+            "hits100_count": 0,
+            "hits100": 0.0,
+            "median_rank": 4776.0,
+            "mean_rank": 5400.607142857143
+          }
+        },
+        "temporal_direct_ge2020_clean": {
+          "biopathnet": {
+            "n": 19,
+            "mrr": 0.0009344925422153551,
+            "hits10_count": 0,
+            "hits10": 0.0,
+            "hits100_count": 0,
+            "hits100": 0.0,
+            "median_rank": 6471.0,
+            "mean_rank": 6176.0526315789475
+          },
+          "degree": {
+            "n": 19,
+            "mrr": 0.00047475601292390517,
+            "hits10_count": 0,
+            "hits10": 0.0,
+            "hits100_count": 0,
+            "hits100": 0.0,
+            "median_rank": 4599.0,
+            "mean_rank": 5567.315789473684
+          },
+          "ppr": {
+            "n": 19,
+            "mrr": 0.0002795488077461741,
+            "hits10_count": 0,
+            "hits10": 0.0,
+            "hits100_count": 0,
+            "hits100": 0.0,
+            "median_rank": 5485.0,
+            "mean_rank": 5757.9473684210525
+          },
+          "consensus": {
+            "n": 19,
+            "mrr": 0.00040280116001559934,
+            "hits10_count": 0,
+            "hits10": 0.0,
+            "hits100_count": 0,
+            "hits100": 0.0,
+            "median_rank": 4425.0,
+            "mean_rank": 5612.473684210527
+          },
+          "counting": {
+            "n": 19,
+            "mrr": 0.0015014601220615798,
+            "hits10_count": 0,
+            "hits10": 0.0,
+            "hits100_count": 1,
+            "hits100": 0.05263157894736842,
+            "median_rank": 4829.0,
+            "mean_rank": 4868.473684210527
+          },
+          "ensemble_mean_score": {
+            "n": 19,
+            "mrr": 0.0008500609063308015,
+            "hits10_count": 0,
+            "hits10": 0.0,
+            "hits100_count": 0,
+            "hits100": 0.0,
+            "median_rank": 4399.0,
+            "mean_rank": 5240.894736842105
+          }
+        }
+      }
+    },
+    "mondo:0004975": {
+      "name": "Alzheimer disease",
+      "candidates": 17448,
+      "retained_filtered": 11793,
+      "candidate_after_retained_filter": 5655,
+      "old_protocol_sanity": {
+        "biopathnet": {
+          "n": 621,
+          "mrr": 0.010609919129276836,
+          "hits10_count": 10,
+          "hits10": 0.01610305958132045,
+          "hits100_count": 100,
+          "hits100": 0.1610305958132045,
+          "median_rank": 395.0,
+          "mean_rank": 995.7729468599034
+        },
+        "degree": {
+          "n": 621,
+          "mrr": 0.0090832796618537,
+          "hits10_count": 10,
+          "hits10": 0.01610305958132045,
+          "hits100_count": 76,
+          "hits100": 0.12238325281803543,
+          "median_rank": 752.0,
+          "mean_rank": 1393.268921095008
+        },
+        "ppr": {
+          "n": 621,
+          "mrr": 0.006861903680127592,
+          "hits10_count": 8,
+          "hits10": 0.01288244766505636,
+          "hits100_count": 39,
+          "hits100": 0.06280193236714976,
+          "median_rank": 1161.0,
+          "mean_rank": 1621.8808373590982
+        },
+        "counting": {
+          "n": 621,
+          "mrr": 0.009749823393983786,
+          "hits10_count": 10,
+          "hits10": 0.01610305958132045,
+          "hits100_count": 89,
+          "hits100": 0.143317230273752,
+          "median_rank": 806.0,
+          "mean_rank": 1681.9468599033817
+        }
+      },
+      "analyses": {
+        "completion": {
+          "n_test": 621,
+          "test_genes": [
+            "ensembl:ENSG00000002746",
+            "ensembl:ENSG00000003989",
+            "ensembl:ENSG00000005073",
+            "ensembl:ENSG00000005483",
+            "ensembl:ENSG00000005513",
+            "ensembl:ENSG00000006712",
+            "ensembl:ENSG00000007216",
+            "ensembl:ENSG00000007350",
+            "ensembl:ENSG00000008311",
+            "ensembl:ENSG00000008513",
+            "ensembl:ENSG00000011347",
+            "ensembl:ENSG00000013503",
+            "ensembl:ENSG00000013583",
+            "ensembl:ENSG00000015413",
+            "ensembl:ENSG00000023330",
+            "ensembl:ENSG00000025423",
+            "ensembl:ENSG00000029363",
+            "ensembl:ENSG00000030066",
+            "ensembl:ENSG00000034510",
+            "ensembl:ENSG00000034713",
+            "ensembl:ENSG00000038945",
+            "ensembl:ENSG00000041982",
+            "ensembl:ENSG00000049130",
+            "ensembl:ENSG00000049618",
+            "ensembl:ENSG00000053371",
+            "ensembl:ENSG00000053918",
+            "ensembl:ENSG00000056998",
+            "ensembl:ENSG00000064012",
+            "ensembl:ENSG00000064300",
+            "ensembl:ENSG00000065060",
+            "ensembl:ENSG00000065548",
+            "ensembl:ENSG00000065559",
+            "ensembl:ENSG00000065923",
+            "ensembl:ENSG00000065978",
+            "ensembl:ENSG00000067646",
+            "ensembl:ENSG00000071564",
+            "ensembl:ENSG00000071575",
+            "ensembl:ENSG00000072071",
+            "ensembl:ENSG00000073146",
+            "ensembl:ENSG00000073670",
+            "ensembl:ENSG00000075239",
+            "ensembl:ENSG00000076554",
+            "ensembl:ENSG00000077498",
+            "ensembl:ENSG00000077942",
+            "ensembl:ENSG00000078900",
+            "ensembl:ENSG00000079277",
+            "ensembl:ENSG00000080603",
+            "ensembl:ENSG00000080618",
+            "ensembl:ENSG00000082175",
+            "ensembl:ENSG00000083312",
+            "ensembl:ENSG00000084073",
+            "ensembl:ENSG00000085185",
+            "ensembl:ENSG00000085265",
+            "ensembl:ENSG00000085377",
+            "ensembl:ENSG00000085998",
+            "ensembl:ENSG00000087274",
+            "ensembl:ENSG00000088305",
+            "ensembl:ENSG00000089220",
+            "ensembl:ENSG00000089289",
+            "ensembl:ENSG00000090554",
+            "ensembl:ENSG00000091428",
+            "ensembl:ENSG00000091664",
+            "ensembl:ENSG00000092009",
+            "ensembl:ENSG00000092199",
+            "ensembl:ENSG00000092758",
+            "ensembl:ENSG00000092964",
+            "ensembl:ENSG00000093072",
+            "ensembl:ENSG00000095015",
+            "ensembl:ENSG00000095321",
+            "ensembl:ENSG00000095739",
+            "ensembl:ENSG00000096384",
+            "ensembl:ENSG00000096654",
+            "ensembl:ENSG00000099901",
+            "ensembl:ENSG00000099937",
+            "ensembl:ENSG00000100147",
+            "ensembl:ENSG00000100479",
+            "ensembl:ENSG00000101040",
+            "ensembl:ENSG00000101158",
+            "ensembl:ENSG00000101413",
+            "ensembl:ENSG00000101557",
+            "ensembl:ENSG00000101938",
+            "ensembl:ENSG00000102870",
+            "ensembl:ENSG00000102878",
+            "ensembl:ENSG00000103056",
+            "ensembl:ENSG00000103089",
+            "ensembl:ENSG00000103269",
+            "ensembl:ENSG00000103375",
+            "ensembl:ENSG00000103423",
+            "ensembl:ENSG00000103489",
+            "ensembl:ENSG00000103647",
+            "ensembl:ENSG00000103671",
+            "ensembl:ENSG00000103876",
+            "ensembl:ENSG00000104228",
+            "ensembl:ENSG00000104327",
+            "ensembl:ENSG00000104408",
+            "ensembl:ENSG00000104524",
+            "ensembl:ENSG00000104823",
+            "ensembl:ENSG00000104918",
+            "ensembl:ENSG00000104960",
+            "ensembl:ENSG00000105122",
+            "ensembl:ENSG00000105254",
+            "ensembl:ENSG00000105369",
+            "ensembl:ENSG00000105370",
+            "ensembl:ENSG00000105398",
+            "ensembl:ENSG00000105641",
+            "ensembl:ENSG00000105649",
+            "ensembl:ENSG00000105974",
+            "ensembl:ENSG00000106178",
+            "ensembl:ENSG00000106327",
+            "ensembl:ENSG00000106538",
+            "ensembl:ENSG00000107738",
+            "ensembl:ENSG00000107745",
+            "ensembl:ENSG00000108055",
+            "ensembl:ENSG00000108352",
+            "ensembl:ENSG00000108506",
+            "ensembl:ENSG00000108551",
+            "ensembl:ENSG00000108797",
+            "ensembl:ENSG00000108813",
+            "ensembl:ENSG00000108854",
+            "ensembl:ENSG00000108883",
+            "ensembl:ENSG00000109047",
+            "ensembl:ENSG00000109163",
+            "ensembl:ENSG00000109472",
+            "ensembl:ENSG00000110080",
+            "ensembl:ENSG00000110243",
+            "ensembl:ENSG00000110367",
+            "ensembl:ENSG00000110497",
+            "ensembl:ENSG00000110675",
+            "ensembl:ENSG00000110696",
+            "ensembl:ENSG00000111142",
+            "ensembl:ENSG00000111664",
+            "ensembl:ENSG00000112149",
+            "ensembl:ENSG00000112182",
+            "ensembl:ENSG00000112280",
+            "ensembl:ENSG00000112293",
+            "ensembl:ENSG00000112343",
+            "ensembl:ENSG00000112379",
+            "ensembl:ENSG00000112655",
+            "ensembl:ENSG00000113369",
+            "ensembl:ENSG00000113520",
+            "ensembl:ENSG00000114279",
+            "ensembl:ENSG00000114315",
+            "ensembl:ENSG00000114405",
+            "ensembl:ENSG00000114423",
+            "ensembl:ENSG00000114455",
+            "ensembl:ENSG00000114554",
+            "ensembl:ENSG00000114631",
+            "ensembl:ENSG00000114739",
+            "ensembl:ENSG00000115020",
+            "ensembl:ENSG00000115042",
+            "ensembl:ENSG00000115053",
+            "ensembl:ENSG00000115138",
+            "ensembl:ENSG00000115159",
+            "ensembl:ENSG00000115194",
+            "ensembl:ENSG00000115592",
+            "ensembl:ENSG00000115598",
+            "ensembl:ENSG00000115738",
+            "ensembl:ENSG00000115816",
+            "ensembl:ENSG00000115875",
+            "ensembl:ENSG00000115896",
+            "ensembl:ENSG00000116017",
+            "ensembl:ENSG00000116670",
+            "ensembl:ENSG00000116833",
+            "ensembl:ENSG00000116962",
+            "ensembl:ENSG00000116981",
+            "ensembl:ENSG00000117013",
+            "ensembl:ENSG00000117410",
+            "ensembl:ENSG00000117600",
+            "ensembl:ENSG00000117625",
+            "ensembl:ENSG00000117682",
+            "ensembl:ENSG00000119147",
+            "ensembl:ENSG00000119471",
+            "ensembl:ENSG00000119661",
+            "ensembl:ENSG00000119685",
+            "ensembl:ENSG00000119900",
+            "ensembl:ENSG00000119969",
+            "ensembl:ENSG00000120029",
+            "ensembl:ENSG00000120948",
+            "ensembl:ENSG00000120949",
+            "ensembl:ENSG00000122180",
+            "ensembl:ENSG00000122432",
+            "ensembl:ENSG00000122863",
+            "ensembl:ENSG00000123146",
+            "ensembl:ENSG00000123240",
+            "ensembl:ENSG00000123342",
+            "ensembl:ENSG00000123576",
+            "ensembl:ENSG00000124380",
+            "ensembl:ENSG00000124469",
+            "ensembl:ENSG00000124486",
+            "ensembl:ENSG00000124827",
+            "ensembl:ENSG00000124831",
+            "ensembl:ENSG00000125084",
+            "ensembl:ENSG00000125304",
+            "ensembl:ENSG00000125375",
+            "ensembl:ENSG00000125841",
+            "ensembl:ENSG00000126524",
+            "ensembl:ENSG00000126709",
+            "ensembl:ENSG00000126803",
+            "ensembl:ENSG00000126870",
+            "ensembl:ENSG00000128524",
+            "ensembl:ENSG00000128617",
+            "ensembl:ENSG00000128805",
+            "ensembl:ENSG00000128918",
+            "ensembl:ENSG00000129103",
+            "ensembl:ENSG00000129167",
+            "ensembl:ENSG00000129514",
+            "ensembl:ENSG00000129744",
+            "ensembl:ENSG00000129810",
+            "ensembl:ENSG00000129824",
+            "ensembl:ENSG00000130175",
+            "ensembl:ENSG00000130305",
+            "ensembl:ENSG00000130600",
+            "ensembl:ENSG00000130706",
+            "ensembl:ENSG00000131069",
+            "ensembl:ENSG00000131094",
+            "ensembl:ENSG00000131203",
+            "ensembl:ENSG00000131398",
+            "ensembl:ENSG00000131409",
+            "ensembl:ENSG00000131482",
+            "ensembl:ENSG00000131737",
+            "ensembl:ENSG00000131931",
+            "ensembl:ENSG00000132199",
+            "ensembl:ENSG00000132326",
+            "ensembl:ENSG00000132341",
+            "ensembl:ENSG00000132612",
+            "ensembl:ENSG00000132819",
+            "ensembl:ENSG00000133067",
+            "ensembl:ENSG00000133226",
+            "ensembl:ENSG00000133627",
+            "ensembl:ENSG00000133636",
+            "ensembl:ENSG00000133740",
+            "ensembl:ENSG00000134108",
+            "ensembl:ENSG00000134323",
+            "ensembl:ENSG00000134438",
+            "ensembl:ENSG00000134594",
+            "ensembl:ENSG00000134640",
+            "ensembl:ENSG00000134853",
+            "ensembl:ENSG00000135018",
+            "ensembl:ENSG00000135480",
+            "ensembl:ENSG00000135636",
+            "ensembl:ENSG00000135776",
+            "ensembl:ENSG00000135968",
+            "ensembl:ENSG00000136250",
+            "ensembl:ENSG00000136630",
+            "ensembl:ENSG00000136997",
+            "ensembl:ENSG00000137309",
+            "ensembl:ENSG00000137491",
+            "ensembl:ENSG00000137675",
+            "ensembl:ENSG00000137710",
+            "ensembl:ENSG00000137857",
+            "ensembl:ENSG00000138101",
+            "ensembl:ENSG00000138279",
+            "ensembl:ENSG00000138303",
+            "ensembl:ENSG00000138379",
+            "ensembl:ENSG00000138381",
+            "ensembl:ENSG00000139083",
+            "ensembl:ENSG00000139200",
+            "ensembl:ENSG00000139370",
+            "ensembl:ENSG00000139597",
+            "ensembl:ENSG00000139624",
+            "ensembl:ENSG00000139679",
+            "ensembl:ENSG00000140022",
+            "ensembl:ENSG00000140044",
+            "ensembl:ENSG00000140465",
+            "ensembl:ENSG00000140481",
+            "ensembl:ENSG00000140521",
+            "ensembl:ENSG00000140598",
+            "ensembl:ENSG00000140988",
+            "ensembl:ENSG00000141279",
+            "ensembl:ENSG00000141380",
+            "ensembl:ENSG00000141485",
+            "ensembl:ENSG00000141503",
+            "ensembl:ENSG00000141526",
+            "ensembl:ENSG00000141556",
+            "ensembl:ENSG00000142025",
+            "ensembl:ENSG00000142192",
+            "ensembl:ENSG00000142530",
+            "ensembl:ENSG00000142606",
+            "ensembl:ENSG00000142676",
+            "ensembl:ENSG00000142867",
+            "ensembl:ENSG00000143127",
+            "ensembl:ENSG00000143155",
+            "ensembl:ENSG00000143224",
+            "ensembl:ENSG00000143257",
+            "ensembl:ENSG00000143278",
+            "ensembl:ENSG00000143499",
+            "ensembl:ENSG00000143627",
+            "ensembl:ENSG00000143632",
+            "ensembl:ENSG00000143768",
+            "ensembl:ENSG00000143797",
+            "ensembl:ENSG00000143921",
+            "ensembl:ENSG00000144161",
+            "ensembl:ENSG00000144331",
+            "ensembl:ENSG00000144452",
+            "ensembl:ENSG00000144554",
+            "ensembl:ENSG00000144566",
+            "ensembl:ENSG00000144642",
+            "ensembl:ENSG00000144724",
+            "ensembl:ENSG00000144834",
+            "ensembl:ENSG00000145715",
+            "ensembl:ENSG00000145730",
+            "ensembl:ENSG00000145743",
+            "ensembl:ENSG00000145781",
+            "ensembl:ENSG00000146085",
+            "ensembl:ENSG00000146411",
+            "ensembl:ENSG00000146674",
+            "ensembl:ENSG00000146733",
+            "ensembl:ENSG00000146830",
+            "ensembl:ENSG00000147119",
+            "ensembl:ENSG00000147145",
+            "ensembl:ENSG00000147262",
+            "ensembl:ENSG00000147649",
+            "ensembl:ENSG00000147650",
+            "ensembl:ENSG00000147684",
+            "ensembl:ENSG00000148154",
+            "ensembl:ENSG00000148516",
+            "ensembl:ENSG00000148660",
+            "ensembl:ENSG00000149091",
+            "ensembl:ENSG00000149196",
+            "ensembl:ENSG00000149292",
+            "ensembl:ENSG00000149311",
+            "ensembl:ENSG00000149435",
+            "ensembl:ENSG00000149564",
+            "ensembl:ENSG00000149735",
+            "ensembl:ENSG00000149925",
+            "ensembl:ENSG00000150347",
+            "ensembl:ENSG00000150556",
+            "ensembl:ENSG00000150787",
+            "ensembl:ENSG00000150938",
+            "ensembl:ENSG00000151623",
+            "ensembl:ENSG00000151715",
+            "ensembl:ENSG00000153162",
+            "ensembl:ENSG00000153291",
+            "ensembl:ENSG00000153391",
+            "ensembl:ENSG00000153707",
+            "ensembl:ENSG00000153975",
+            "ensembl:ENSG00000153993",
+            "ensembl:ENSG00000154928",
+            "ensembl:ENSG00000155093",
+            "ensembl:ENSG00000155660",
+            "ensembl:ENSG00000155897",
+            "ensembl:ENSG00000156395",
+            "ensembl:ENSG00000156413",
+            "ensembl:ENSG00000156466",
+            "ensembl:ENSG00000156650",
+            "ensembl:ENSG00000156711",
+            "ensembl:ENSG00000157368",
+            "ensembl:ENSG00000157404",
+            "ensembl:ENSG00000157502",
+            "ensembl:ENSG00000158488",
+            "ensembl:ENSG00000158825",
+            "ensembl:ENSG00000158859",
+            "ensembl:ENSG00000158985",
+            "ensembl:ENSG00000159147",
+            "ensembl:ENSG00000159228",
+            "ensembl:ENSG00000159842",
+            "ensembl:ENSG00000160007",
+            "ensembl:ENSG00000160229",
+            "ensembl:ENSG00000160233",
+            "ensembl:ENSG00000160255",
+            "ensembl:ENSG00000160293",
+            "ensembl:ENSG00000160688",
+            "ensembl:ENSG00000160963",
+            "ensembl:ENSG00000162444",
+            "ensembl:ENSG00000162482",
+            "ensembl:ENSG00000162892",
+            "ensembl:ENSG00000162946",
+            "ensembl:ENSG00000162980",
+            "ensembl:ENSG00000163029",
+            "ensembl:ENSG00000163106",
+            "ensembl:ENSG00000163395",
+            "ensembl:ENSG00000163463",
+            "ensembl:ENSG00000163564",
+            "ensembl:ENSG00000163596",
+            "ensembl:ENSG00000163599",
+            "ensembl:ENSG00000163686",
+            "ensembl:ENSG00000163814",
+            "ensembl:ENSG00000163904",
+            "ensembl:ENSG00000164096",
+            "ensembl:ENSG00000164099",
+            "ensembl:ENSG00000164219",
+            "ensembl:ENSG00000164326",
+            "ensembl:ENSG00000164330",
+            "ensembl:ENSG00000164347",
+            "ensembl:ENSG00000164485",
+            "ensembl:ENSG00000164850",
+            "ensembl:ENSG00000165025",
+            "ensembl:ENSG00000165175",
+            "ensembl:ENSG00000165501",
+            "ensembl:ENSG00000165959",
+            "ensembl:ENSG00000165973",
+            "ensembl:ENSG00000166341",
+            "ensembl:ENSG00000166484",
+            "ensembl:ENSG00000166508",
+            "ensembl:ENSG00000166575",
+            "ensembl:ENSG00000166793",
+            "ensembl:ENSG00000166938",
+            "ensembl:ENSG00000167257",
+            "ensembl:ENSG00000167283",
+            "ensembl:ENSG00000167394",
+            "ensembl:ENSG00000167461",
+            "ensembl:ENSG00000167548",
+            "ensembl:ENSG00000167653",
+            "ensembl:ENSG00000167754",
+            "ensembl:ENSG00000167863",
+            "ensembl:ENSG00000167916",
+            "ensembl:ENSG00000167978",
+            "ensembl:ENSG00000168135",
+            "ensembl:ENSG00000168172",
+            "ensembl:ENSG00000168259",
+            "ensembl:ENSG00000168329",
+            "ensembl:ENSG00000168356",
+            "ensembl:ENSG00000168481",
+            "ensembl:ENSG00000168487",
+            "ensembl:ENSG00000168505",
+            "ensembl:ENSG00000168843",
+            "ensembl:ENSG00000169021",
+            "ensembl:ENSG00000169047",
+            "ensembl:ENSG00000169242",
+            "ensembl:ENSG00000169258",
+            "ensembl:ENSG00000169618",
+            "ensembl:ENSG00000170011",
+            "ensembl:ENSG00000170142",
+            "ensembl:ENSG00000170310",
+            "ensembl:ENSG00000170542",
+            "ensembl:ENSG00000170632",
+            "ensembl:ENSG00000170745",
+            "ensembl:ENSG00000170893",
+            "ensembl:ENSG00000170935",
+            "ensembl:ENSG00000171033",
+            "ensembl:ENSG00000171132",
+            "ensembl:ENSG00000171421",
+            "ensembl:ENSG00000171634",
+            "ensembl:ENSG00000172037",
+            "ensembl:ENSG00000172081",
+            "ensembl:ENSG00000172208",
+            "ensembl:ENSG00000172458",
+            "ensembl:ENSG00000172803",
+            "ensembl:ENSG00000172817",
+            "ensembl:ENSG00000172939",
+            "ensembl:ENSG00000173040",
+            "ensembl:ENSG00000173085",
+            "ensembl:ENSG00000173482",
+            "ensembl:ENSG00000173548",
+            "ensembl:ENSG00000173660",
+            "ensembl:ENSG00000174156",
+            "ensembl:ENSG00000174282",
+            "ensembl:ENSG00000174365",
+            "ensembl:ENSG00000174876",
+            "ensembl:ENSG00000174938",
+            "ensembl:ENSG00000175416",
+            "ensembl:ENSG00000175505",
+            "ensembl:ENSG00000175592",
+            "ensembl:ENSG00000175691",
+            "ensembl:ENSG00000175899",
+            "ensembl:ENSG00000176165",
+            "ensembl:ENSG00000176299",
+            "ensembl:ENSG00000176797",
+            "ensembl:ENSG00000177143",
+            "ensembl:ENSG00000177455",
+            "ensembl:ENSG00000177462",
+            "ensembl:ENSG00000177468",
+            "ensembl:ENSG00000177485",
+            "ensembl:ENSG00000177570",
+            "ensembl:ENSG00000177606",
+            "ensembl:ENSG00000177697",
+            "ensembl:ENSG00000177885",
+            "ensembl:ENSG00000178057",
+            "ensembl:ENSG00000178685",
+            "ensembl:ENSG00000178951",
+            "ensembl:ENSG00000179399",
+            "ensembl:ENSG00000180198",
+            "ensembl:ENSG00000180269",
+            "ensembl:ENSG00000180806",
+            "ensembl:ENSG00000180815",
+            "ensembl:ENSG00000180953",
+            "ensembl:ENSG00000181031",
+            "ensembl:ENSG00000181036",
+            "ensembl:ENSG00000181072",
+            "ensembl:ENSG00000181090",
+            "ensembl:ENSG00000181333",
+            "ensembl:ENSG00000181690",
+            "ensembl:ENSG00000181722",
+            "ensembl:ENSG00000181885",
+            "ensembl:ENSG00000182346",
+            "ensembl:ENSG00000182836",
+            "ensembl:ENSG00000182872",
+            "ensembl:ENSG00000182899",
+            "ensembl:ENSG00000182957",
+            "ensembl:ENSG00000183018",
+            "ensembl:ENSG00000183864",
+            "ensembl:ENSG00000183978",
+            "ensembl:ENSG00000184076",
+            "ensembl:ENSG00000184486",
+            "ensembl:ENSG00000184489",
+            "ensembl:ENSG00000184743",
+            "ensembl:ENSG00000184900",
+            "ensembl:ENSG00000184903",
+            "ensembl:ENSG00000184979",
+            "ensembl:ENSG00000185453",
+            "ensembl:ENSG00000185863",
+            "ensembl:ENSG00000186010",
+            "ensembl:ENSG00000186517",
+            "ensembl:ENSG00000186628",
+            "ensembl:ENSG00000186868",
+            "ensembl:ENSG00000187048",
+            "ensembl:ENSG00000187140",
+            "ensembl:ENSG00000187608",
+            "ensembl:ENSG00000187772",
+            "ensembl:ENSG00000187796",
+            "ensembl:ENSG00000187871",
+            "ensembl:ENSG00000188037",
+            "ensembl:ENSG00000188227",
+            "ensembl:ENSG00000188229",
+            "ensembl:ENSG00000188641",
+            "ensembl:ENSG00000188706",
+            "ensembl:ENSG00000188859",
+            "ensembl:ENSG00000188909",
+            "ensembl:ENSG00000188917",
+            "ensembl:ENSG00000189060",
+            "ensembl:ENSG00000189221",
+            "ensembl:ENSG00000196132",
+            "ensembl:ENSG00000196240",
+            "ensembl:ENSG00000196296",
+            "ensembl:ENSG00000196468",
+            "ensembl:ENSG00000196517",
+            "ensembl:ENSG00000197119",
+            "ensembl:ENSG00000197283",
+            "ensembl:ENSG00000197555",
+            "ensembl:ENSG00000197694",
+            "ensembl:ENSG00000197766",
+            "ensembl:ENSG00000197780",
+            "ensembl:ENSG00000197838",
+            "ensembl:ENSG00000197893",
+            "ensembl:ENSG00000198171",
+            "ensembl:ENSG00000198301",
+            "ensembl:ENSG00000198513",
+            "ensembl:ENSG00000198586",
+            "ensembl:ENSG00000198765",
+            "ensembl:ENSG00000198805",
+            "ensembl:ENSG00000198815",
+            "ensembl:ENSG00000198843",
+            "ensembl:ENSG00000198911",
+            "ensembl:ENSG00000198938",
+            "ensembl:ENSG00000200170",
+            "ensembl:ENSG00000200320",
+            "ensembl:ENSG00000204316",
+            "ensembl:ENSG00000204580",
+            "ensembl:ENSG00000204941",
+            "ensembl:ENSG00000204956",
+            "ensembl:ENSG00000205213",
+            "ensembl:ENSG00000205250",
+            "ensembl:ENSG00000205364",
+            "ensembl:ENSG00000205560",
+            "ensembl:ENSG00000206047",
+            "ensembl:ENSG00000211584",
+            "ensembl:ENSG00000211596",
+            "ensembl:ENSG00000211918",
+            "ensembl:ENSG00000213145",
+            "ensembl:ENSG00000213593",
+            "ensembl:ENSG00000213672",
+            "ensembl:ENSG00000214711",
+            "ensembl:ENSG00000214842",
+            "ensembl:ENSG00000215182",
+            "ensembl:ENSG00000218891",
+            "ensembl:ENSG00000221818",
+            "ensembl:ENSG00000226306",
+            "ensembl:ENSG00000226650",
+            "ensembl:ENSG00000226979",
+            "ensembl:ENSG00000228253",
+            "ensembl:ENSG00000228696",
+            "ensembl:ENSG00000229230",
+            "ensembl:ENSG00000230111",
+            "ensembl:ENSG00000230712",
+            "ensembl:ENSG00000230876",
+            "ensembl:ENSG00000234771",
+            "ensembl:ENSG00000235040",
+            "ensembl:ENSG00000235437",
+            "ensembl:ENSG00000239306",
+            "ensembl:ENSG00000239732",
+            "ensembl:ENSG00000240764",
+            "ensembl:ENSG00000241058",
+            "ensembl:ENSG00000241553",
+            "ensembl:ENSG00000242534",
+            "ensembl:ENSG00000242574",
+            "ensembl:ENSG00000243509",
+            "ensembl:ENSG00000244234",
+            "ensembl:ENSG00000244476",
+            "ensembl:ENSG00000244687",
+            "ensembl:ENSG00000244731",
+            "ensembl:ENSG00000248587",
+            "ensembl:ENSG00000248905",
+            "ensembl:ENSG00000249751",
+            "ensembl:ENSG00000250682",
+            "ensembl:ENSG00000254415",
+            "ensembl:ENSG00000255526",
+            "ensembl:ENSG00000258947",
+            "ensembl:ENSG00000261787",
+            "ensembl:ENSG00000262406",
+            "ensembl:ENSG00000264451",
+            "ensembl:ENSG00000265241",
+            "ensembl:ENSG00000270550",
+            "ensembl:ENSG00000271474",
+            "ensembl:ENSG00000272047",
+            "ensembl:ENSG00000272674",
+            "ensembl:ENSG00000272888",
+            "ensembl:ENSG00000273777",
+            "ensembl:ENSG00000275395",
+            "ensembl:ENSG00000277157",
+            "ensembl:ENSG00000278299",
+            "ensembl:ENSG00000280035",
+            "ensembl:ENSG00000280371",
+            "ensembl:ENSG00000280987",
+            "ensembl:ENSG00000283900",
+            "ensembl:ENSG00000284194",
+            "ensembl:ENSG00000284329",
+            "ensembl:ENSG00000286125",
+            "ensembl:ENSG00000286219",
+            "ensembl:ENSG00000288534",
+            "ensembl:ENSG00000291137",
+            "ensembl:ENSG00000293199"
+          ],
+          "metrics": {
+            "biopathnet": {
+              "n": 621,
+              "mrr": 0.01060986097644289,
+              "hits10_count": 10,
+              "hits10": 0.01610305958132045,
+              "hits100_count": 100,
+              "hits100": 0.1610305958132045,
+              "median_rank": 395.0,
+              "mean_rank": 995.85346215781
+            },
+            "degree": {
+              "n": 621,
+              "mrr": 0.009045724408672552,
+              "hits10_count": 10,
+              "hits10": 0.01610305958132045,
+              "hits100_count": 76,
+              "hits100": 0.12238325281803543,
+              "median_rank": 768.0,
+              "mean_rank": 1417.2850241545893
+            },
+            "ppr": {
+              "n": 621,
+              "mrr": 0.006861900909688298,
+              "hits10_count": 8,
+              "hits10": 0.01288244766505636,
+              "hits100_count": 39,
+              "hits100": 0.06280193236714976,
+              "median_rank": 1161.0,
+              "mean_rank": 1621.9581320450886
+            },
+            "consensus": {
+              "n": 621,
+              "mrr": 0.008489850689459113,
+              "hits10_count": 9,
+              "hits10": 0.014492753623188406,
+              "hits100_count": 69,
+              "hits100": 0.1111111111111111,
+              "median_rank": 797.0,
+              "mean_rank": 1435.8325281803543
+            },
+            "counting": {
+              "n": 621,
+              "mrr": 0.009744057705476731,
+              "hits10_count": 10,
+              "hits10": 0.01610305958132045,
+              "hits100_count": 89,
+              "hits100": 0.143317230273752,
+              "median_rank": 806.0,
+              "mean_rank": 1741.0080515297907
+            },
+            "ensemble_mean_score": {
+              "n": 621,
+              "mrr": 0.00675862155379883,
+              "hits10_count": 5,
+              "hits10": 0.008051529790660225,
+              "hits100_count": 48,
+              "hits100": 0.07729468599033816,
+              "median_rank": 866.0,
+              "mean_rank": 1690.4702093397746
+            },
+            "gbm_mean": {
+              "n": 621,
+              "mrr": 0.007263626774797636,
+              "hits10_count": 5,
+              "hits10": 0.008051529790660225,
+              "hits100_count": 61,
+              "hits100": 0.09822866344605476,
+              "median_rank": 810.0,
+              "mean_rank": 1529.391304347826
+            },
+            "matrix_factorization": {
+              "n": 621,
+              "mrr": 0.006335207726870797,
+              "hits10_count": 5,
+              "hits10": 0.008051529790660225,
+              "hits100_count": 38,
+              "hits100": 0.061191626409017714,
+              "median_rank": 1170.0,
+              "mean_rank": 2057.8953301127212
+            },
+            "donor_vote": {
+              "n": 621,
+              "mrr": 0.0061022843785020695,
+              "hits10_count": 5,
+              "hits10": 0.008051529790660225,
+              "hits100_count": 36,
+              "hits100": 0.057971014492753624,
+              "median_rank": 969.0,
+              "mean_rank": 1993.2495974235105
+            },
+            "ensemble_seed1": {
+              "n": 621,
+              "mrr": 0.0066602282643097475,
+              "hits10_count": 4,
+              "hits10": 0.00644122383252818,
+              "hits100_count": 48,
+              "hits100": 0.07729468599033816,
+              "median_rank": 864.0,
+              "mean_rank": 1697.780998389694
+            },
+            "ensemble_seed2": {
+              "n": 621,
+              "mrr": 0.006682271134045593,
+              "hits10_count": 4,
+              "hits10": 0.00644122383252818,
+              "hits100_count": 49,
+              "hits100": 0.07890499194847021,
+              "median_rank": 879.0,
+              "mean_rank": 1673.256038647343
+            },
+            "ensemble_seed3": {
+              "n": 621,
+              "mrr": 0.0068940348129512335,
+              "hits10_count": 5,
+              "hits10": 0.008051529790660225,
+              "hits100_count": 50,
+              "hits100": 0.08051529790660225,
+              "median_rank": 855.0,
+              "mean_rank": 1697.1610305958131
+            },
+            "ensemble_seed4": {
+              "n": 621,
+              "mrr": 0.00672900546520155,
+              "hits10_count": 5,
+              "hits10": 0.008051529790660225,
+              "hits100_count": 49,
+              "hits100": 0.07890499194847021,
+              "median_rank": 868.0,
+              "mean_rank": 1684.7648953301127
+            },
+            "ensemble_seed5": {
+              "n": 621,
+              "mrr": 0.006679649018222372,
+              "hits10_count": 6,
+              "hits10": 0.00966183574879227,
+              "hits100_count": 49,
+              "hits100": 0.07890499194847021,
+              "median_rank": 891.0,
+              "mean_rank": 1704.829307568438
+            },
+            "ensemble_seed_summary": {
+              "mrr_mean": 0.006729037738946099,
+              "mrr_sd": 9.563621220571665e-05,
+              "hits10_mean": 0.007729468599033816,
+              "hits100_mean": 0.07890499194847021
+            }
+          },
+          "bootstrap": {
+            "biopathnet": {
+              "mrr_ci95": [
+                0.007359321627996879,
+                0.014980496175916527
+              ],
+              "hits10_ci95": [
+                0.00644122383252818,
+                0.027375201288244767
+              ]
+            },
+            "degree": {
+              "mrr_ci95": [
+                0.005761701925248879,
+                0.013589121489990289
+              ],
+              "hits10_ci95": [
+                0.008051529790660225,
+                0.027375201288244767
+              ]
+            },
+            "ppr": {
+              "mrr_ci95": [
+                0.0036112245545242582,
+                0.011278443247161672
+              ],
+              "hits10_ci95": [
+                0.004830917874396135,
+                0.02254428341384863
+              ]
+            },
+            "consensus": {
+              "mrr_ci95": [
+                0.005226656501832572,
+                0.012976262638441458
+              ],
+              "hits10_ci95": [
+                0.00644122383252818,
+                0.024154589371980676
+              ]
+            },
+            "counting": {
+              "mrr_ci95": [
+                0.0064699698460017685,
+                0.014135110678773169
+              ],
+              "hits10_ci95": [
+                0.00644122383252818,
+                0.02576489533011272
+              ]
+            },
+            "ensemble_mean_score": {
+              "mrr_ci95": [
+                0.00371491536206631,
+                0.011124292112584557
+              ],
+              "hits10_ci95": [
+                0.001610305958132045,
+                0.01610305958132045
+              ]
+            },
+            "biopathnet_minus_degree": {
+              "mrr_diff": 0.0015641365677703384,
+              "ci95": [
+                -0.0033206746202154654,
+                0.006736479850131193
+              ],
+              "prob_gt0": 0.736
+            },
+            "biopathnet_minus_ppr": {
+              "mrr_diff": 0.003747960066754592,
+              "ci95": [
+                -0.000988238379505437,
+                0.008913864898227526
+              ],
+              "prob_gt0": 0.9422
+            },
+            "biopathnet_minus_consensus": {
+              "mrr_diff": 0.0021200102869837773,
+              "ci95": [
+                -0.0025078447673649302,
+                0.007149318671655578
+              ],
+              "prob_gt0": 0.8124
+            },
+            "biopathnet_minus_counting": {
+              "mrr_diff": 0.0008658032709661593,
+              "ci95": [
+                -0.003136661010083801,
+                0.0052363564556720055
+              ],
+              "prob_gt0": 0.6492
+            },
+            "biopathnet_minus_ensemble_mean_score": {
+              "mrr_diff": 0.0038512394226440606,
+              "ci95": [
+                0.00034357557734679536,
+                0.008210997234393516
+              ],
+              "prob_gt0": 0.984
+            },
+            "degree_minus_ppr": {
+              "mrr_diff": 0.0021838234989842538,
+              "ci95": [
+                -0.00027069045082757734,
+                0.004602357221717109
+              ],
+              "prob_gt0": 0.9622
+            },
+            "degree_minus_consensus": {
+              "mrr_diff": 0.0005558737192134389,
+              "ci95": [
+                -0.0018158364949566895,
+                0.002920303788318373
+              ],
+              "prob_gt0": 0.6916
+            },
+            "degree_minus_counting": {
+              "mrr_diff": -0.0006983332968041791,
+              "ci95": [
+                -0.005400660316680932,
+                0.003941009561470403
+              ],
+              "prob_gt0": 0.3952
+            },
+            "degree_minus_ensemble_mean_score": {
+              "mrr_diff": 0.0022871028548737222,
+              "ci95": [
+                -0.0023953792815558685,
+                0.007147909000411556
+              ],
+              "prob_gt0": 0.8396
+            },
+            "ppr_minus_consensus": {
+              "mrr_diff": -0.0016279497797708148,
+              "ci95": [
+                -0.0021565335335318953,
+                -0.001118709016407535
+              ],
+              "prob_gt0": 0.0
+            },
+            "ppr_minus_counting": {
+              "mrr_diff": -0.002882156795788433,
+              "ci95": [
+                -0.008014177435358254,
+                0.0019326663474522404
+              ],
+              "prob_gt0": 0.1228
+            },
+            "ppr_minus_ensemble_mean_score": {
+              "mrr_diff": 0.00010327935588946846,
+              "ci95": [
+                -0.004525208251742649,
+                0.004244795649790716
+              ],
+              "prob_gt0": 0.5442
+            },
+            "consensus_minus_counting": {
+              "mrr_diff": -0.001254207016017618,
+              "ci95": [
+                -0.006145057085230502,
+                0.0034329281839351506
+              ],
+              "prob_gt0": 0.3084
+            },
+            "consensus_minus_ensemble_mean_score": {
+              "mrr_diff": 0.0017312291356602833,
+              "ci95": [
+                -0.002766403054254765,
+                0.005839208300744395
+              ],
+              "prob_gt0": 0.803
+            },
+            "counting_minus_ensemble_mean_score": {
+              "mrr_diff": 0.0029854361516779013,
+              "ci95": [
+                0.0008186061586769815,
+                0.0054720647523475606
+              ],
+              "prob_gt0": 0.9984
+            }
+          }
+        },
+        "temporal_clean_ge2020": {
+          "n_test": 239,
+          "test_genes": [
+            "ensembl:ENSG00000003756",
+            "ensembl:ENSG00000006704",
+            "ensembl:ENSG00000056487",
+            "ensembl:ENSG00000058453",
+            "ensembl:ENSG00000061492",
+            "ensembl:ENSG00000065923",
+            "ensembl:ENSG00000066827",
+            "ensembl:ENSG00000070371",
+            "ensembl:ENSG00000070778",
+            "ensembl:ENSG00000071564",
+            "ensembl:ENSG00000072080",
+            "ensembl:ENSG00000077327",
+            "ensembl:ENSG00000079134",
+            "ensembl:ENSG00000080345",
+            "ensembl:ENSG00000087448",
+            "ensembl:ENSG00000087903",
+            "ensembl:ENSG00000090975",
+            "ensembl:ENSG00000094880",
+            "ensembl:ENSG00000100154",
+            "ensembl:ENSG00000100209",
+            "ensembl:ENSG00000100867",
+            "ensembl:ENSG00000100918",
+            "ensembl:ENSG00000101236",
+            "ensembl:ENSG00000101331",
+            "ensembl:ENSG00000101695",
+            "ensembl:ENSG00000104941",
+            "ensembl:ENSG00000104970",
+            "ensembl:ENSG00000104974",
+            "ensembl:ENSG00000105605",
+            "ensembl:ENSG00000105717",
+            "ensembl:ENSG00000106178",
+            "ensembl:ENSG00000106526",
+            "ensembl:ENSG00000108506",
+            "ensembl:ENSG00000108510",
+            "ensembl:ENSG00000109736",
+            "ensembl:ENSG00000110066",
+            "ensembl:ENSG00000110367",
+            "ensembl:ENSG00000110844",
+            "ensembl:ENSG00000113396",
+            "ensembl:ENSG00000115053",
+            "ensembl:ENSG00000115194",
+            "ensembl:ENSG00000115526",
+            "ensembl:ENSG00000115896",
+            "ensembl:ENSG00000117139",
+            "ensembl:ENSG00000117481",
+            "ensembl:ENSG00000117593",
+            "ensembl:ENSG00000117682",
+            "ensembl:ENSG00000119004",
+            "ensembl:ENSG00000119522",
+            "ensembl:ENSG00000119723",
+            "ensembl:ENSG00000120029",
+            "ensembl:ENSG00000121289",
+            "ensembl:ENSG00000124228",
+            "ensembl:ENSG00000124459",
+            "ensembl:ENSG00000125319",
+            "ensembl:ENSG00000125386",
+            "ensembl:ENSG00000125450",
+            "ensembl:ENSG00000128284",
+            "ensembl:ENSG00000128607",
+            "ensembl:ENSG00000128891",
+            "ensembl:ENSG00000129910",
+            "ensembl:ENSG00000129933",
+            "ensembl:ENSG00000130449",
+            "ensembl:ENSG00000130600",
+            "ensembl:ENSG00000130669",
+            "ensembl:ENSG00000131746",
+            "ensembl:ENSG00000131864",
+            "ensembl:ENSG00000131931",
+            "ensembl:ENSG00000132359",
+            "ensembl:ENSG00000132570",
+            "ensembl:ENSG00000136213",
+            "ensembl:ENSG00000136830",
+            "ensembl:ENSG00000137075",
+            "ensembl:ENSG00000138101",
+            "ensembl:ENSG00000138303",
+            "ensembl:ENSG00000138347",
+            "ensembl:ENSG00000139323",
+            "ensembl:ENSG00000139800",
+            "ensembl:ENSG00000140481",
+            "ensembl:ENSG00000140577",
+            "ensembl:ENSG00000140598",
+            "ensembl:ENSG00000141002",
+            "ensembl:ENSG00000141013",
+            "ensembl:ENSG00000142192",
+            "ensembl:ENSG00000142230",
+            "ensembl:ENSG00000143954",
+            "ensembl:ENSG00000143994",
+            "ensembl:ENSG00000144231",
+            "ensembl:ENSG00000144331",
+            "ensembl:ENSG00000144451",
+            "ensembl:ENSG00000144554",
+            "ensembl:ENSG00000145439",
+            "ensembl:ENSG00000146540",
+            "ensembl:ENSG00000146830",
+            "ensembl:ENSG00000146839",
+            "ensembl:ENSG00000147457",
+            "ensembl:ENSG00000147649",
+            "ensembl:ENSG00000149179",
+            "ensembl:ENSG00000149182",
+            "ensembl:ENSG00000150967",
+            "ensembl:ENSG00000151553",
+            "ensembl:ENSG00000151715",
+            "ensembl:ENSG00000152484",
+            "ensembl:ENSG00000153107",
+            "ensembl:ENSG00000153404",
+            "ensembl:ENSG00000153707",
+            "ensembl:ENSG00000154217",
+            "ensembl:ENSG00000154493",
+            "ensembl:ENSG00000154743",
+            "ensembl:ENSG00000154997",
+            "ensembl:ENSG00000155093",
+            "ensembl:ENSG00000155254",
+            "ensembl:ENSG00000156831",
+            "ensembl:ENSG00000157368",
+            "ensembl:ENSG00000157680",
+            "ensembl:ENSG00000157927",
+            "ensembl:ENSG00000157985",
+            "ensembl:ENSG00000158467",
+            "ensembl:ENSG00000158796",
+            "ensembl:ENSG00000160539",
+            "ensembl:ENSG00000162419",
+            "ensembl:ENSG00000162494",
+            "ensembl:ENSG00000162813",
+            "ensembl:ENSG00000162878",
+            "ensembl:ENSG00000163596",
+            "ensembl:ENSG00000163958",
+            "ensembl:ENSG00000164099",
+            "ensembl:ENSG00000164162",
+            "ensembl:ENSG00000164304",
+            "ensembl:ENSG00000164318",
+            "ensembl:ENSG00000164744",
+            "ensembl:ENSG00000165660",
+            "ensembl:ENSG00000165714",
+            "ensembl:ENSG00000166471",
+            "ensembl:ENSG00000166478",
+            "ensembl:ENSG00000166529",
+            "ensembl:ENSG00000166960",
+            "ensembl:ENSG00000167081",
+            "ensembl:ENSG00000167671",
+            "ensembl:ENSG00000167680",
+            "ensembl:ENSG00000167703",
+            "ensembl:ENSG00000167769",
+            "ensembl:ENSG00000168172",
+            "ensembl:ENSG00000169876",
+            "ensembl:ENSG00000170473",
+            "ensembl:ENSG00000170549",
+            "ensembl:ENSG00000170832",
+            "ensembl:ENSG00000171119",
+            "ensembl:ENSG00000172037",
+            "ensembl:ENSG00000173068",
+            "ensembl:ENSG00000173264",
+            "ensembl:ENSG00000173540",
+            "ensembl:ENSG00000173542",
+            "ensembl:ENSG00000173660",
+            "ensembl:ENSG00000174915",
+            "ensembl:ENSG00000174938",
+            "ensembl:ENSG00000175294",
+            "ensembl:ENSG00000175352",
+            "ensembl:ENSG00000175764",
+            "ensembl:ENSG00000175894",
+            "ensembl:ENSG00000177058",
+            "ensembl:ENSG00000177234",
+            "ensembl:ENSG00000178175",
+            "ensembl:ENSG00000178585",
+            "ensembl:ENSG00000178896",
+            "ensembl:ENSG00000179088",
+            "ensembl:ENSG00000179774",
+            "ensembl:ENSG00000180596",
+            "ensembl:ENSG00000180611",
+            "ensembl:ENSG00000181031",
+            "ensembl:ENSG00000182196",
+            "ensembl:ENSG00000182836",
+            "ensembl:ENSG00000183682",
+            "ensembl:ENSG00000183760",
+            "ensembl:ENSG00000183826",
+            "ensembl:ENSG00000183955",
+            "ensembl:ENSG00000184497",
+            "ensembl:ENSG00000184792",
+            "ensembl:ENSG00000185467",
+            "ensembl:ENSG00000185989",
+            "ensembl:ENSG00000186314",
+            "ensembl:ENSG00000186665",
+            "ensembl:ENSG00000187021",
+            "ensembl:ENSG00000187595",
+            "ensembl:ENSG00000187609",
+            "ensembl:ENSG00000187616",
+            "ensembl:ENSG00000188070",
+            "ensembl:ENSG00000188735",
+            "ensembl:ENSG00000188770",
+            "ensembl:ENSG00000189134",
+            "ensembl:ENSG00000196821",
+            "ensembl:ENSG00000197119",
+            "ensembl:ENSG00000197562",
+            "ensembl:ENSG00000198033",
+            "ensembl:ENSG00000198225",
+            "ensembl:ENSG00000198252",
+            "ensembl:ENSG00000198270",
+            "ensembl:ENSG00000198862",
+            "ensembl:ENSG00000198898",
+            "ensembl:ENSG00000198911",
+            "ensembl:ENSG00000200170",
+            "ensembl:ENSG00000204390",
+            "ensembl:ENSG00000204952",
+            "ensembl:ENSG00000204956",
+            "ensembl:ENSG00000205054",
+            "ensembl:ENSG00000205413",
+            "ensembl:ENSG00000206066",
+            "ensembl:ENSG00000206561",
+            "ensembl:ENSG00000213672",
+            "ensembl:ENSG00000213973",
+            "ensembl:ENSG00000223784",
+            "ensembl:ENSG00000227124",
+            "ensembl:ENSG00000227674",
+            "ensembl:ENSG00000235040",
+            "ensembl:ENSG00000235173",
+            "ensembl:ENSG00000237330",
+            "ensembl:ENSG00000241286",
+            "ensembl:ENSG00000241553",
+            "ensembl:ENSG00000241721",
+            "ensembl:ENSG00000246228",
+            "ensembl:ENSG00000248405",
+            "ensembl:ENSG00000248871",
+            "ensembl:ENSG00000249375",
+            "ensembl:ENSG00000249915",
+            "ensembl:ENSG00000250151",
+            "ensembl:ENSG00000256053",
+            "ensembl:ENSG00000261008",
+            "ensembl:ENSG00000266200",
+            "ensembl:ENSG00000266978",
+            "ensembl:ENSG00000269964",
+            "ensembl:ENSG00000275572",
+            "ensembl:ENSG00000278318",
+            "ensembl:ENSG00000279141",
+            "ensembl:ENSG00000280623",
+            "ensembl:ENSG00000285094",
+            "ensembl:ENSG00000286027",
+            "ensembl:ENSG00000287151",
+            "ensembl:ENSG00000287288",
+            "ensembl:ENSG00000288602"
+          ],
+          "metrics": {
+            "biopathnet": {
+              "n": 239,
+              "mrr": 0.003001618067418749,
+              "hits10_count": 2,
+              "hits10": 0.008368200836820083,
+              "hits100_count": 6,
+              "hits100": 0.02510460251046025,
+              "median_rank": 2283.0,
+              "mean_rank": 2520.083682008368
+            },
+            "degree": {
+              "n": 239,
+              "mrr": 0.003530242661311431,
+              "hits10_count": 1,
+              "hits10": 0.0041841004184100415,
+              "hits100_count": 8,
+              "hits100": 0.03347280334728033,
+              "median_rank": 2285.0,
+              "mean_rank": 2483.246861924686
+            },
+            "ppr": {
+              "n": 239,
+              "mrr": 0.0059630901510566575,
+              "hits10_count": 2,
+              "hits10": 0.008368200836820083,
+              "hits100_count": 8,
+              "hits100": 0.03347280334728033,
+              "median_rank": 2263.0,
+              "mean_rank": 2485.6359832635985
+            },
+            "consensus": {
+              "n": 239,
+              "mrr": 0.005824678932799921,
+              "hits10_count": 1,
+              "hits10": 0.0041841004184100415,
+              "hits100_count": 8,
+              "hits100": 0.03347280334728033,
+              "median_rank": 2233.0,
+              "mean_rank": 2465.26359832636
+            },
+            "counting": {
+              "n": 239,
+              "mrr": 0.0024098527244600203,
+              "hits10_count": 1,
+              "hits10": 0.0041841004184100415,
+              "hits100_count": 10,
+              "hits100": 0.04184100418410042,
+              "median_rank": 2723.0,
+              "mean_rank": 2765.979079497908
+            },
+            "ensemble_mean_score": {
+              "n": 239,
+              "mrr": 0.0032864692074435955,
+              "hits10_count": 1,
+              "hits10": 0.0041841004184100415,
+              "hits100_count": 5,
+              "hits100": 0.02092050209205021,
+              "median_rank": 2439.0,
+              "mean_rank": 2511.4853556485355
+            },
+            "gbm_mean": {
+              "n": 239,
+              "mrr": 0.0035763003979274633,
+              "hits10_count": 1,
+              "hits10": 0.0041841004184100415,
+              "hits100_count": 7,
+              "hits100": 0.029288702928870293,
+              "median_rank": 2209.0,
+              "mean_rank": 2445.192468619247
+            },
+            "matrix_factorization": {
+              "n": 239,
+              "mrr": 0.005278604324124384,
+              "hits10_count": 1,
+              "hits10": 0.0041841004184100415,
+              "hits100_count": 4,
+              "hits100": 0.016736401673640166,
+              "median_rank": 2460.0,
+              "mean_rank": 2755.7322175732215
+            },
+            "donor_vote": {
+              "n": 239,
+              "mrr": 0.002326518468308408,
+              "hits10_count": 1,
+              "hits10": 0.0041841004184100415,
+              "hits100_count": 7,
+              "hits100": 0.029288702928870293,
+              "median_rank": 2541.0,
+              "mean_rank": 2880.418410041841
+            },
+            "ensemble_seed1": {
+              "n": 239,
+              "mrr": 0.0033949307841162285,
+              "hits10_count": 1,
+              "hits10": 0.0041841004184100415,
+              "hits100_count": 5,
+              "hits100": 0.02092050209205021,
+              "median_rank": 2396.0,
+              "mean_rank": 2495.246861924686
+            },
+            "ensemble_seed2": {
+              "n": 239,
+              "mrr": 0.0032719032125510753,
+              "hits10_count": 1,
+              "hits10": 0.0041841004184100415,
+              "hits100_count": 5,
+              "hits100": 0.02092050209205021,
+              "median_rank": 2442.0,
+              "mean_rank": 2513.4351464435144
+            },
+            "ensemble_seed3": {
+              "n": 239,
+              "mrr": 0.003215910354965207,
+              "hits10_count": 1,
+              "hits10": 0.0041841004184100415,
+              "hits100_count": 5,
+              "hits100": 0.02092050209205021,
+              "median_rank": 2414.0,
+              "mean_rank": 2527.313807531381
+            },
+            "ensemble_seed4": {
+              "n": 239,
+              "mrr": 0.0032707985981439186,
+              "hits10_count": 1,
+              "hits10": 0.0041841004184100415,
+              "hits100_count": 6,
+              "hits100": 0.02510460251046025,
+              "median_rank": 2494.0,
+              "mean_rank": 2512.9330543933056
+            },
+            "ensemble_seed5": {
+              "n": 239,
+              "mrr": 0.0033329300830110113,
+              "hits10_count": 1,
+              "hits10": 0.0041841004184100415,
+              "hits100_count": 5,
+              "hits100": 0.02092050209205021,
+              "median_rank": 2453.0,
+              "mean_rank": 2514.8200836820083
+            },
+            "ensemble_seed_summary": {
+              "mrr_mean": 0.0032972946065574884,
+              "mrr_sd": 6.850705822947736e-05,
+              "hits10_mean": 0.0041841004184100415,
+              "hits100_mean": 0.021757322175732216
+            }
+          },
+          "bootstrap": {
+            "biopathnet": {
+              "mrr_ci95": [
+                0.0009712945044949416,
+                0.006555512242696461
+              ],
+              "hits10_ci95": [
+                0.0,
+                0.02092050209205021
+              ]
+            },
+            "degree": {
+              "mrr_ci95": [
+                0.001106038672539722,
+                0.008072848847558094
+              ],
+              "hits10_ci95": [
+                0.0,
+                0.012552301255230125
+              ]
+            },
+            "ppr": {
+              "mrr_ci95": [
+                0.001071222906145028,
+                0.015261947098728374
+              ],
+              "hits10_ci95": [
+                0.0,
+                0.02092050209205021
+              ]
+            },
+            "consensus": {
+              "mrr_ci95": [
+                0.0011533232915445705,
+                0.014731939464365807
+              ],
+              "hits10_ci95": [
+                0.0,
+                0.012552301255230125
+              ]
+            },
+            "counting": {
+              "mrr_ci95": [
+                0.0010519882327020451,
+                0.0048270205419103165
+              ],
+              "hits10_ci95": [
+                0.0,
+                0.012552301255230125
+              ]
+            },
+            "ensemble_mean_score": {
+              "mrr_ci95": [
+                0.0009419215534336811,
+                0.007774353877231901
+              ],
+              "hits10_ci95": [
+                0.0,
+                0.012552301255230125
+              ]
+            },
+            "biopathnet_minus_degree": {
+              "mrr_diff": -0.0005286245938926817,
+              "ci95": [
+                -0.002441588915269251,
+                0.0011010370191362258
+              ],
+              "prob_gt0": 0.2784
+            },
+            "biopathnet_minus_ppr": {
+              "mrr_diff": -0.0029614720836379084,
+              "ci95": [
+                -0.009701764067251909,
+                0.0009467345008719908
+              ],
+              "prob_gt0": 0.1492
+            },
+            "biopathnet_minus_consensus": {
+              "mrr_diff": -0.002823060865381172,
+              "ci95": [
+                -0.009280766706668045,
+                0.0009393104976018057
+              ],
+              "prob_gt0": 0.1634
+            },
+            "biopathnet_minus_counting": {
+              "mrr_diff": 0.0005917653429587289,
+              "ci95": [
+                -0.00039904139807743483,
+                0.0020504301157862415
+              ],
+              "prob_gt0": 0.8236
+            },
+            "biopathnet_minus_ensemble_mean_score": {
+              "mrr_diff": -0.00028485114002484635,
+              "ci95": [
+                -0.002200093211403715,
+                0.0013230783112982505
+              ],
+              "prob_gt0": 0.3806
+            },
+            "degree_minus_ppr": {
+              "mrr_diff": -0.0024328474897452267,
+              "ci95": [
+                -0.00726762440310267,
+                0.0002157545117504965
+              ],
+              "prob_gt0": 0.0976
+            },
+            "degree_minus_consensus": {
+              "mrr_diff": -0.0022944362714884905,
+              "ci95": [
+                -0.006756038027538116,
+                -3.46710731644203e-06
+              ],
+              "prob_gt0": 0.0218
+            },
+            "degree_minus_counting": {
+              "mrr_diff": 0.0011203899368514105,
+              "ci95": [
+                -0.00028797934853480903,
+                0.0036177851571710185
+              ],
+              "prob_gt0": 0.8506
+            },
+            "degree_minus_ensemble_mean_score": {
+              "mrr_diff": 0.00024377345386783532,
+              "ci95": [
+                -0.00024589739762802726,
+                0.000781970393156458
+              ],
+              "prob_gt0": 0.8246
+            },
+            "ppr_minus_consensus": {
+              "mrr_diff": 0.0001384112182567362,
+              "ci95": [
+                -0.000323520613574534,
+                0.0007798066325610604
+              ],
+              "prob_gt0": 0.6442
+            },
+            "ppr_minus_counting": {
+              "mrr_diff": 0.0035532374265966372,
+              "ci95": [
+                -0.0003565162210661118,
+                0.010777876899226749
+              ],
+              "prob_gt0": 0.8992
+            },
+            "ppr_minus_ensemble_mean_score": {
+              "mrr_diff": 0.002676620943613062,
+              "ci95": [
+                -0.0001819326230341128,
+                0.007833347641270718
+              ],
+              "prob_gt0": 0.9402
+            },
+            "consensus_minus_counting": {
+              "mrr_diff": 0.003414826208339901,
+              "ci95": [
+                -0.00022965661134040875,
+                0.0102839183135992
+              ],
+              "prob_gt0": 0.9082
+            },
+            "consensus_minus_ensemble_mean_score": {
+              "mrr_diff": 0.002538209725356326,
+              "ci95": [
+                -6.609758415957933e-05,
+                0.0073078647441032
+              ],
+              "prob_gt0": 0.9622
+            },
+            "counting_minus_ensemble_mean_score": {
+              "mrr_diff": -0.0008766164829835752,
+              "ci95": [
+                -0.003173538133345117,
+                0.0003906186526606061
+              ],
+              "prob_gt0": 0.3304
+            }
+          }
+        },
+        "temporal_clean_gt2020": {
+          "n_test": 239,
+          "test_genes": [
+            "ensembl:ENSG00000003756",
+            "ensembl:ENSG00000006704",
+            "ensembl:ENSG00000056487",
+            "ensembl:ENSG00000058453",
+            "ensembl:ENSG00000061492",
+            "ensembl:ENSG00000065923",
+            "ensembl:ENSG00000066827",
+            "ensembl:ENSG00000070371",
+            "ensembl:ENSG00000070778",
+            "ensembl:ENSG00000071564",
+            "ensembl:ENSG00000072080",
+            "ensembl:ENSG00000077327",
+            "ensembl:ENSG00000079134",
+            "ensembl:ENSG00000080345",
+            "ensembl:ENSG00000087448",
+            "ensembl:ENSG00000087903",
+            "ensembl:ENSG00000090975",
+            "ensembl:ENSG00000094880",
+            "ensembl:ENSG00000100154",
+            "ensembl:ENSG00000100209",
+            "ensembl:ENSG00000100867",
+            "ensembl:ENSG00000100918",
+            "ensembl:ENSG00000101236",
+            "ensembl:ENSG00000101331",
+            "ensembl:ENSG00000101695",
+            "ensembl:ENSG00000104941",
+            "ensembl:ENSG00000104970",
+            "ensembl:ENSG00000104974",
+            "ensembl:ENSG00000105605",
+            "ensembl:ENSG00000105717",
+            "ensembl:ENSG00000106178",
+            "ensembl:ENSG00000106526",
+            "ensembl:ENSG00000108506",
+            "ensembl:ENSG00000108510",
+            "ensembl:ENSG00000109736",
+            "ensembl:ENSG00000110066",
+            "ensembl:ENSG00000110367",
+            "ensembl:ENSG00000110844",
+            "ensembl:ENSG00000113396",
+            "ensembl:ENSG00000115053",
+            "ensembl:ENSG00000115194",
+            "ensembl:ENSG00000115526",
+            "ensembl:ENSG00000115896",
+            "ensembl:ENSG00000117139",
+            "ensembl:ENSG00000117481",
+            "ensembl:ENSG00000117593",
+            "ensembl:ENSG00000117682",
+            "ensembl:ENSG00000119004",
+            "ensembl:ENSG00000119522",
+            "ensembl:ENSG00000119723",
+            "ensembl:ENSG00000120029",
+            "ensembl:ENSG00000121289",
+            "ensembl:ENSG00000124228",
+            "ensembl:ENSG00000124459",
+            "ensembl:ENSG00000125319",
+            "ensembl:ENSG00000125386",
+            "ensembl:ENSG00000125450",
+            "ensembl:ENSG00000128284",
+            "ensembl:ENSG00000128607",
+            "ensembl:ENSG00000128891",
+            "ensembl:ENSG00000129910",
+            "ensembl:ENSG00000129933",
+            "ensembl:ENSG00000130449",
+            "ensembl:ENSG00000130600",
+            "ensembl:ENSG00000130669",
+            "ensembl:ENSG00000131746",
+            "ensembl:ENSG00000131864",
+            "ensembl:ENSG00000131931",
+            "ensembl:ENSG00000132359",
+            "ensembl:ENSG00000132570",
+            "ensembl:ENSG00000136213",
+            "ensembl:ENSG00000136830",
+            "ensembl:ENSG00000137075",
+            "ensembl:ENSG00000138101",
+            "ensembl:ENSG00000138303",
+            "ensembl:ENSG00000138347",
+            "ensembl:ENSG00000139323",
+            "ensembl:ENSG00000139800",
+            "ensembl:ENSG00000140481",
+            "ensembl:ENSG00000140577",
+            "ensembl:ENSG00000140598",
+            "ensembl:ENSG00000141002",
+            "ensembl:ENSG00000141013",
+            "ensembl:ENSG00000142192",
+            "ensembl:ENSG00000142230",
+            "ensembl:ENSG00000143954",
+            "ensembl:ENSG00000143994",
+            "ensembl:ENSG00000144231",
+            "ensembl:ENSG00000144331",
+            "ensembl:ENSG00000144451",
+            "ensembl:ENSG00000144554",
+            "ensembl:ENSG00000145439",
+            "ensembl:ENSG00000146540",
+            "ensembl:ENSG00000146830",
+            "ensembl:ENSG00000146839",
+            "ensembl:ENSG00000147457",
+            "ensembl:ENSG00000147649",
+            "ensembl:ENSG00000149179",
+            "ensembl:ENSG00000149182",
+            "ensembl:ENSG00000150967",
+            "ensembl:ENSG00000151553",
+            "ensembl:ENSG00000151715",
+            "ensembl:ENSG00000152484",
+            "ensembl:ENSG00000153107",
+            "ensembl:ENSG00000153404",
+            "ensembl:ENSG00000153707",
+            "ensembl:ENSG00000154217",
+            "ensembl:ENSG00000154493",
+            "ensembl:ENSG00000154743",
+            "ensembl:ENSG00000154997",
+            "ensembl:ENSG00000155093",
+            "ensembl:ENSG00000155254",
+            "ensembl:ENSG00000156831",
+            "ensembl:ENSG00000157368",
+            "ensembl:ENSG00000157680",
+            "ensembl:ENSG00000157927",
+            "ensembl:ENSG00000157985",
+            "ensembl:ENSG00000158467",
+            "ensembl:ENSG00000158796",
+            "ensembl:ENSG00000160539",
+            "ensembl:ENSG00000162419",
+            "ensembl:ENSG00000162494",
+            "ensembl:ENSG00000162813",
+            "ensembl:ENSG00000162878",
+            "ensembl:ENSG00000163596",
+            "ensembl:ENSG00000163958",
+            "ensembl:ENSG00000164099",
+            "ensembl:ENSG00000164162",
+            "ensembl:ENSG00000164304",
+            "ensembl:ENSG00000164318",
+            "ensembl:ENSG00000164744",
+            "ensembl:ENSG00000165660",
+            "ensembl:ENSG00000165714",
+            "ensembl:ENSG00000166471",
+            "ensembl:ENSG00000166478",
+            "ensembl:ENSG00000166529",
+            "ensembl:ENSG00000166960",
+            "ensembl:ENSG00000167081",
+            "ensembl:ENSG00000167671",
+            "ensembl:ENSG00000167680",
+            "ensembl:ENSG00000167703",
+            "ensembl:ENSG00000167769",
+            "ensembl:ENSG00000168172",
+            "ensembl:ENSG00000169876",
+            "ensembl:ENSG00000170473",
+            "ensembl:ENSG00000170549",
+            "ensembl:ENSG00000170832",
+            "ensembl:ENSG00000171119",
+            "ensembl:ENSG00000172037",
+            "ensembl:ENSG00000173068",
+            "ensembl:ENSG00000173264",
+            "ensembl:ENSG00000173540",
+            "ensembl:ENSG00000173542",
+            "ensembl:ENSG00000173660",
+            "ensembl:ENSG00000174915",
+            "ensembl:ENSG00000174938",
+            "ensembl:ENSG00000175294",
+            "ensembl:ENSG00000175352",
+            "ensembl:ENSG00000175764",
+            "ensembl:ENSG00000175894",
+            "ensembl:ENSG00000177058",
+            "ensembl:ENSG00000177234",
+            "ensembl:ENSG00000178175",
+            "ensembl:ENSG00000178585",
+            "ensembl:ENSG00000178896",
+            "ensembl:ENSG00000179088",
+            "ensembl:ENSG00000179774",
+            "ensembl:ENSG00000180596",
+            "ensembl:ENSG00000180611",
+            "ensembl:ENSG00000181031",
+            "ensembl:ENSG00000182196",
+            "ensembl:ENSG00000182836",
+            "ensembl:ENSG00000183682",
+            "ensembl:ENSG00000183760",
+            "ensembl:ENSG00000183826",
+            "ensembl:ENSG00000183955",
+            "ensembl:ENSG00000184497",
+            "ensembl:ENSG00000184792",
+            "ensembl:ENSG00000185467",
+            "ensembl:ENSG00000185989",
+            "ensembl:ENSG00000186314",
+            "ensembl:ENSG00000186665",
+            "ensembl:ENSG00000187021",
+            "ensembl:ENSG00000187595",
+            "ensembl:ENSG00000187609",
+            "ensembl:ENSG00000187616",
+            "ensembl:ENSG00000188070",
+            "ensembl:ENSG00000188735",
+            "ensembl:ENSG00000188770",
+            "ensembl:ENSG00000189134",
+            "ensembl:ENSG00000196821",
+            "ensembl:ENSG00000197119",
+            "ensembl:ENSG00000197562",
+            "ensembl:ENSG00000198033",
+            "ensembl:ENSG00000198225",
+            "ensembl:ENSG00000198252",
+            "ensembl:ENSG00000198270",
+            "ensembl:ENSG00000198862",
+            "ensembl:ENSG00000198898",
+            "ensembl:ENSG00000198911",
+            "ensembl:ENSG00000200170",
+            "ensembl:ENSG00000204390",
+            "ensembl:ENSG00000204952",
+            "ensembl:ENSG00000204956",
+            "ensembl:ENSG00000205054",
+            "ensembl:ENSG00000205413",
+            "ensembl:ENSG00000206066",
+            "ensembl:ENSG00000206561",
+            "ensembl:ENSG00000213672",
+            "ensembl:ENSG00000213973",
+            "ensembl:ENSG00000223784",
+            "ensembl:ENSG00000227124",
+            "ensembl:ENSG00000227674",
+            "ensembl:ENSG00000235040",
+            "ensembl:ENSG00000235173",
+            "ensembl:ENSG00000237330",
+            "ensembl:ENSG00000241286",
+            "ensembl:ENSG00000241553",
+            "ensembl:ENSG00000241721",
+            "ensembl:ENSG00000246228",
+            "ensembl:ENSG00000248405",
+            "ensembl:ENSG00000248871",
+            "ensembl:ENSG00000249375",
+            "ensembl:ENSG00000249915",
+            "ensembl:ENSG00000250151",
+            "ensembl:ENSG00000256053",
+            "ensembl:ENSG00000261008",
+            "ensembl:ENSG00000266200",
+            "ensembl:ENSG00000266978",
+            "ensembl:ENSG00000269964",
+            "ensembl:ENSG00000275572",
+            "ensembl:ENSG00000278318",
+            "ensembl:ENSG00000279141",
+            "ensembl:ENSG00000280623",
+            "ensembl:ENSG00000285094",
+            "ensembl:ENSG00000286027",
+            "ensembl:ENSG00000287151",
+            "ensembl:ENSG00000287288",
+            "ensembl:ENSG00000288602"
+          ],
+          "metrics": {
+            "biopathnet": {
+              "n": 239,
+              "mrr": 0.003001618067418749,
+              "hits10_count": 2,
+              "hits10": 0.008368200836820083,
+              "hits100_count": 6,
+              "hits100": 0.02510460251046025,
+              "median_rank": 2283.0,
+              "mean_rank": 2520.083682008368
+            },
+            "degree": {
+              "n": 239,
+              "mrr": 0.003530242661311431,
+              "hits10_count": 1,
+              "hits10": 0.0041841004184100415,
+              "hits100_count": 8,
+              "hits100": 0.03347280334728033,
+              "median_rank": 2285.0,
+              "mean_rank": 2483.246861924686
+            },
+            "ppr": {
+              "n": 239,
+              "mrr": 0.0059630901510566575,
+              "hits10_count": 2,
+              "hits10": 0.008368200836820083,
+              "hits100_count": 8,
+              "hits100": 0.03347280334728033,
+              "median_rank": 2263.0,
+              "mean_rank": 2485.6359832635985
+            },
+            "consensus": {
+              "n": 239,
+              "mrr": 0.005824678932799921,
+              "hits10_count": 1,
+              "hits10": 0.0041841004184100415,
+              "hits100_count": 8,
+              "hits100": 0.03347280334728033,
+              "median_rank": 2233.0,
+              "mean_rank": 2465.26359832636
+            },
+            "counting": {
+              "n": 239,
+              "mrr": 0.0024098527244600203,
+              "hits10_count": 1,
+              "hits10": 0.0041841004184100415,
+              "hits100_count": 10,
+              "hits100": 0.04184100418410042,
+              "median_rank": 2723.0,
+              "mean_rank": 2765.979079497908
+            },
+            "ensemble_mean_score": {
+              "n": 239,
+              "mrr": 0.0032864692074435955,
+              "hits10_count": 1,
+              "hits10": 0.0041841004184100415,
+              "hits100_count": 5,
+              "hits100": 0.02092050209205021,
+              "median_rank": 2439.0,
+              "mean_rank": 2511.4853556485355
+            },
+            "gbm_mean": {
+              "n": 239,
+              "mrr": 0.0035763003979274633,
+              "hits10_count": 1,
+              "hits10": 0.0041841004184100415,
+              "hits100_count": 7,
+              "hits100": 0.029288702928870293,
+              "median_rank": 2209.0,
+              "mean_rank": 2445.192468619247
+            },
+            "matrix_factorization": {
+              "n": 239,
+              "mrr": 0.005278604324124384,
+              "hits10_count": 1,
+              "hits10": 0.0041841004184100415,
+              "hits100_count": 4,
+              "hits100": 0.016736401673640166,
+              "median_rank": 2460.0,
+              "mean_rank": 2755.7322175732215
+            },
+            "donor_vote": {
+              "n": 239,
+              "mrr": 0.002326518468308408,
+              "hits10_count": 1,
+              "hits10": 0.0041841004184100415,
+              "hits100_count": 7,
+              "hits100": 0.029288702928870293,
+              "median_rank": 2541.0,
+              "mean_rank": 2880.418410041841
+            },
+            "ensemble_seed1": {
+              "n": 239,
+              "mrr": 0.0033949307841162285,
+              "hits10_count": 1,
+              "hits10": 0.0041841004184100415,
+              "hits100_count": 5,
+              "hits100": 0.02092050209205021,
+              "median_rank": 2396.0,
+              "mean_rank": 2495.246861924686
+            },
+            "ensemble_seed2": {
+              "n": 239,
+              "mrr": 0.0032719032125510753,
+              "hits10_count": 1,
+              "hits10": 0.0041841004184100415,
+              "hits100_count": 5,
+              "hits100": 0.02092050209205021,
+              "median_rank": 2442.0,
+              "mean_rank": 2513.4351464435144
+            },
+            "ensemble_seed3": {
+              "n": 239,
+              "mrr": 0.003215910354965207,
+              "hits10_count": 1,
+              "hits10": 0.0041841004184100415,
+              "hits100_count": 5,
+              "hits100": 0.02092050209205021,
+              "median_rank": 2414.0,
+              "mean_rank": 2527.313807531381
+            },
+            "ensemble_seed4": {
+              "n": 239,
+              "mrr": 0.0032707985981439186,
+              "hits10_count": 1,
+              "hits10": 0.0041841004184100415,
+              "hits100_count": 6,
+              "hits100": 0.02510460251046025,
+              "median_rank": 2494.0,
+              "mean_rank": 2512.9330543933056
+            },
+            "ensemble_seed5": {
+              "n": 239,
+              "mrr": 0.0033329300830110113,
+              "hits10_count": 1,
+              "hits10": 0.0041841004184100415,
+              "hits100_count": 5,
+              "hits100": 0.02092050209205021,
+              "median_rank": 2453.0,
+              "mean_rank": 2514.8200836820083
+            },
+            "ensemble_seed_summary": {
+              "mrr_mean": 0.0032972946065574884,
+              "mrr_sd": 6.850705822947736e-05,
+              "hits10_mean": 0.0041841004184100415,
+              "hits100_mean": 0.021757322175732216
+            }
+          },
+          "bootstrap": {
+            "biopathnet": {
+              "mrr_ci95": [
+                0.0009712945044949416,
+                0.006555512242696461
+              ],
+              "hits10_ci95": [
+                0.0,
+                0.02092050209205021
+              ]
+            },
+            "degree": {
+              "mrr_ci95": [
+                0.001106038672539722,
+                0.008072848847558094
+              ],
+              "hits10_ci95": [
+                0.0,
+                0.012552301255230125
+              ]
+            },
+            "ppr": {
+              "mrr_ci95": [
+                0.001071222906145028,
+                0.015261947098728374
+              ],
+              "hits10_ci95": [
+                0.0,
+                0.02092050209205021
+              ]
+            },
+            "consensus": {
+              "mrr_ci95": [
+                0.0011533232915445705,
+                0.014731939464365807
+              ],
+              "hits10_ci95": [
+                0.0,
+                0.012552301255230125
+              ]
+            },
+            "counting": {
+              "mrr_ci95": [
+                0.0010519882327020451,
+                0.0048270205419103165
+              ],
+              "hits10_ci95": [
+                0.0,
+                0.012552301255230125
+              ]
+            },
+            "ensemble_mean_score": {
+              "mrr_ci95": [
+                0.0009419215534336811,
+                0.007774353877231901
+              ],
+              "hits10_ci95": [
+                0.0,
+                0.012552301255230125
+              ]
+            },
+            "biopathnet_minus_degree": {
+              "mrr_diff": -0.0005286245938926817,
+              "ci95": [
+                -0.002441588915269251,
+                0.0011010370191362258
+              ],
+              "prob_gt0": 0.2784
+            },
+            "biopathnet_minus_ppr": {
+              "mrr_diff": -0.0029614720836379084,
+              "ci95": [
+                -0.009701764067251909,
+                0.0009467345008719908
+              ],
+              "prob_gt0": 0.1492
+            },
+            "biopathnet_minus_consensus": {
+              "mrr_diff": -0.002823060865381172,
+              "ci95": [
+                -0.009280766706668045,
+                0.0009393104976018057
+              ],
+              "prob_gt0": 0.1634
+            },
+            "biopathnet_minus_counting": {
+              "mrr_diff": 0.0005917653429587289,
+              "ci95": [
+                -0.00039904139807743483,
+                0.0020504301157862415
+              ],
+              "prob_gt0": 0.8236
+            },
+            "biopathnet_minus_ensemble_mean_score": {
+              "mrr_diff": -0.00028485114002484635,
+              "ci95": [
+                -0.002200093211403715,
+                0.0013230783112982505
+              ],
+              "prob_gt0": 0.3806
+            },
+            "degree_minus_ppr": {
+              "mrr_diff": -0.0024328474897452267,
+              "ci95": [
+                -0.00726762440310267,
+                0.0002157545117504965
+              ],
+              "prob_gt0": 0.0976
+            },
+            "degree_minus_consensus": {
+              "mrr_diff": -0.0022944362714884905,
+              "ci95": [
+                -0.006756038027538116,
+                -3.46710731644203e-06
+              ],
+              "prob_gt0": 0.0218
+            },
+            "degree_minus_counting": {
+              "mrr_diff": 0.0011203899368514105,
+              "ci95": [
+                -0.00028797934853480903,
+                0.0036177851571710185
+              ],
+              "prob_gt0": 0.8506
+            },
+            "degree_minus_ensemble_mean_score": {
+              "mrr_diff": 0.00024377345386783532,
+              "ci95": [
+                -0.00024589739762802726,
+                0.000781970393156458
+              ],
+              "prob_gt0": 0.8246
+            },
+            "ppr_minus_consensus": {
+              "mrr_diff": 0.0001384112182567362,
+              "ci95": [
+                -0.000323520613574534,
+                0.0007798066325610604
+              ],
+              "prob_gt0": 0.6442
+            },
+            "ppr_minus_counting": {
+              "mrr_diff": 0.0035532374265966372,
+              "ci95": [
+                -0.0003565162210661118,
+                0.010777876899226749
+              ],
+              "prob_gt0": 0.8992
+            },
+            "ppr_minus_ensemble_mean_score": {
+              "mrr_diff": 0.002676620943613062,
+              "ci95": [
+                -0.0001819326230341128,
+                0.007833347641270718
+              ],
+              "prob_gt0": 0.9402
+            },
+            "consensus_minus_counting": {
+              "mrr_diff": 0.003414826208339901,
+              "ci95": [
+                -0.00022965661134040875,
+                0.0102839183135992
+              ],
+              "prob_gt0": 0.9082
+            },
+            "consensus_minus_ensemble_mean_score": {
+              "mrr_diff": 0.002538209725356326,
+              "ci95": [
+                -6.609758415957933e-05,
+                0.0073078647441032
+              ],
+              "prob_gt0": 0.9622
+            },
+            "counting_minus_ensemble_mean_score": {
+              "mrr_diff": -0.0008766164829835752,
+              "ci95": [
+                -0.003173538133345117,
+                0.0003906186526606061
+              ],
+              "prob_gt0": 0.3304
+            }
+          }
+        },
+        "temporal_direct_ge2020_clean": {
+          "n_test": 19,
+          "test_genes": [
+            "ensembl:ENSG00000065923",
+            "ensembl:ENSG00000101695",
+            "ensembl:ENSG00000104970",
+            "ensembl:ENSG00000113396",
+            "ensembl:ENSG00000128918",
+            "ensembl:ENSG00000142192",
+            "ensembl:ENSG00000157368",
+            "ensembl:ENSG00000158796",
+            "ensembl:ENSG00000158859",
+            "ensembl:ENSG00000163596",
+            "ensembl:ENSG00000174938",
+            "ensembl:ENSG00000175294",
+            "ensembl:ENSG00000178896",
+            "ensembl:ENSG00000184792",
+            "ensembl:ENSG00000189134",
+            "ensembl:ENSG00000200170",
+            "ensembl:ENSG00000235040",
+            "ensembl:ENSG00000248871",
+            "ensembl:ENSG00000273777"
+          ],
+          "metrics": {
+            "biopathnet": {
+              "n": 19,
+              "mrr": 0.01869419240595828,
+              "hits10_count": 1,
+              "hits10": 0.05263157894736842,
+              "hits100_count": 1,
+              "hits100": 0.05263157894736842,
+              "median_rank": 2115.0,
+              "mean_rank": 2233.4736842105262
+            },
+            "degree": {
+              "n": 19,
+              "mrr": 0.02717827920789917,
+              "hits10_count": 1,
+              "hits10": 0.05263157894736842,
+              "hits100_count": 1,
+              "hits100": 0.05263157894736842,
+              "median_rank": 2392.0,
+              "mean_rank": 2407.5789473684213
+            },
+            "ppr": {
+              "n": 19,
+              "mrr": 0.053499799265371045,
+              "hits10_count": 1,
+              "hits10": 0.05263157894736842,
+              "hits100_count": 1,
+              "hits100": 0.05263157894736842,
+              "median_rank": 2206.0,
+              "mean_rank": 2484.7368421052633
+            },
+            "consensus": {
+              "n": 19,
+              "mrr": 0.053466748943919395,
+              "hits10_count": 1,
+              "hits10": 0.05263157894736842,
+              "hits100_count": 1,
+              "hits100": 0.05263157894736842,
+              "median_rank": 2133.0,
+              "mean_rank": 2408.5263157894738
+            },
+            "counting": {
+              "n": 19,
+              "mrr": 0.013833239822348109,
+              "hits10_count": 1,
+              "hits10": 0.05263157894736842,
+              "hits100_count": 1,
+              "hits100": 0.05263157894736842,
+              "median_rank": 2398.0,
+              "mean_rank": 2572.842105263158
+            },
+            "ensemble_mean_score": {
+              "n": 19,
+              "mrr": 0.02684102718357582,
+              "hits10_count": 1,
+              "hits10": 0.05263157894736842,
+              "hits100_count": 1,
+              "hits100": 0.05263157894736842,
+              "median_rank": 2439.0,
+              "mean_rank": 2578.4210526315787
+            },
+            "gbm_mean": {
+              "n": 19,
+              "mrr": 0.027147083504917135,
+              "hits10_count": 1,
+              "hits10": 0.05263157894736842,
+              "hits100_count": 1,
+              "hits100": 0.05263157894736842,
+              "median_rank": 1917.0,
+              "mean_rank": 2284.3684210526317
+            },
+            "matrix_factorization": {
+              "n": 19,
+              "mrr": 0.05302515119720496,
+              "hits10_count": 1,
+              "hits10": 0.05263157894736842,
+              "hits100_count": 1,
+              "hits100": 0.05263157894736842,
+              "median_rank": 2665.0,
+              "mean_rank": 2872.157894736842
+            },
+            "donor_vote": {
+              "n": 19,
+              "mrr": 0.010906608557365303,
+              "hits10_count": 1,
+              "hits10": 0.05263157894736842,
+              "hits100_count": 1,
+              "hits100": 0.05263157894736842,
+              "median_rank": 3714.0,
+              "mean_rank": 3042.6315789473683
+            },
+            "ensemble_seed1": {
+              "n": 19,
+              "mrr": 0.026824411193794622,
+              "hits10_count": 1,
+              "hits10": 0.05263157894736842,
+              "hits100_count": 1,
+              "hits100": 0.05263157894736842,
+              "median_rank": 2427.0,
+              "mean_rank": 2606.7894736842104
+            },
+            "ensemble_seed2": {
+              "n": 19,
+              "mrr": 0.026853298650168465,
+              "hits10_count": 1,
+              "hits10": 0.05263157894736842,
+              "hits100_count": 1,
+              "hits100": 0.05263157894736842,
+              "median_rank": 2442.0,
+              "mean_rank": 2559.4210526315787
+            },
+            "ensemble_seed3": {
+              "n": 19,
+              "mrr": 0.026836672194354507,
+              "hits10_count": 1,
+              "hits10": 0.05263157894736842,
+              "hits100_count": 1,
+              "hits100": 0.05263157894736842,
+              "median_rank": 2375.0,
+              "mean_rank": 2604.4210526315787
+            },
+            "ensemble_seed4": {
+              "n": 19,
+              "mrr": 0.02684431139447608,
+              "hits10_count": 1,
+              "hits10": 0.05263157894736842,
+              "hits100_count": 1,
+              "hits100": 0.05263157894736842,
+              "median_rank": 2469.0,
+              "mean_rank": 2578.842105263158
+            },
+            "ensemble_seed5": {
+              "n": 19,
+              "mrr": 0.0268458856142503,
+              "hits10_count": 1,
+              "hits10": 0.05263157894736842,
+              "hits100_count": 1,
+              "hits100": 0.05263157894736842,
+              "median_rank": 2384.0,
+              "mean_rank": 2555.4210526315787
+            },
+            "ensemble_seed_summary": {
+              "mrr_mean": 0.026840915809408793,
+              "mrr_sd": 1.0954157985574949e-05,
+              "hits10_mean": 0.05263157894736842,
+              "hits100_mean": 0.05263157894736842
+            }
+          },
+          "bootstrap": {
+            "biopathnet": {
+              "mrr_ci95": [
+                0.0007177116274749084,
+                0.05392975777301016
+              ],
+              "hits10_ci95": [
+                0.0,
+                0.15789473684210525
+              ]
+            },
+            "degree": {
+              "mrr_ci95": [
+                0.0005985477359626861,
+                0.07988971903386685
+              ],
+              "hits10_ci95": [
+                0.0,
+                0.15789473684210525
+              ]
+            },
+            "ppr": {
+              "mrr_ci95": [
+                0.000516980351580319,
+                0.15889745320899812
+              ],
+              "hits10_ci95": [
+                0.0,
+                0.15789473684210525
+              ]
+            },
+            "consensus": {
+              "mrr_ci95": [
+                0.0005986284085299779,
+                0.15879475689483732
+              ],
+              "hits10_ci95": [
+                0.0,
+                0.15789473684210525
+              ]
+            },
+            "counting": {
+              "mrr_ci95": [
+                0.0004701991119636506,
+                0.04021620215114371
+              ],
+              "hits10_ci95": [
+                0.0,
+                0.15789473684210525
+              ]
+            },
+            "ensemble_mean_score": {
+              "mrr_ci95": [
+                0.0004318620390949592,
+                0.07948583024090546
+              ],
+              "hits10_ci95": [
+                0.0,
+                0.15789473684210525
+              ]
+            },
+            "biopathnet_minus_degree": {
+              "mrr_diff": -0.00848408680194089,
+              "ci95": [
+                -0.0263400494407932,
+                0.000800183171821138
+              ],
+              "prob_gt0": 0.2996
+            },
+            "biopathnet_minus_ppr": {
+              "mrr_diff": -0.034805606859412766,
+              "ci95": [
+                -0.10542990234628086,
+                0.000998446021581709
+              ],
+              "prob_gt0": 0.2644
+            },
+            "biopathnet_minus_consensus": {
+              "mrr_diff": -0.034772556537961116,
+              "ci95": [
+                -0.10528071520777989,
+                0.0008566660065974627
+              ],
+              "prob_gt0": 0.3012
+            },
+            "biopathnet_minus_counting": {
+              "mrr_diff": 0.004860952583610171,
+              "ci95": [
+                5.1156201770874595e-05,
+                0.013835193417308815
+              ],
+              "prob_gt0": 0.984
+            },
+            "biopathnet_minus_ensemble_mean_score": {
+              "mrr_diff": -0.008146834777617542,
+              "ci95": [
+                -0.026084477734982372,
+                0.0011779773697098836
+              ],
+              "prob_gt0": 0.3572
+            },
+            "degree_minus_ppr": {
+              "mrr_diff": -0.026321520057471876,
+              "ci95": [
+                -0.0791581268950536,
+                0.0003665429952067339
+              ],
+              "prob_gt0": 0.1866
+            },
+            "degree_minus_consensus": {
+              "mrr_diff": -0.026288469736020226,
+              "ci95": [
+                -0.07898061711686757,
+                0.00013595952415488985
+              ],
+              "prob_gt0": 0.231
+            },
+            "degree_minus_counting": {
+              "mrr_diff": 0.013345039385551061,
+              "ci95": [
+                -6.395031574898651e-05,
+                0.039789821478772615
+              ],
+              "prob_gt0": 0.9546
+            },
+            "degree_minus_ensemble_mean_score": {
+              "mrr_diff": 0.0003372520243233486,
+              "ci95": [
+                2.5723949561407647e-05,
+                0.0006643573400988011
+              ],
+              "prob_gt0": 0.9828
+            },
+            "ppr_minus_consensus": {
+              "mrr_diff": 3.305032145164977e-05,
+              "ci95": [
+                -0.0003001883847170464,
+                0.00046692300135601415
+              ],
+              "prob_gt0": 0.5362
+            },
+            "ppr_minus_counting": {
+              "mrr_diff": 0.039666559443022935,
+              "ci95": [
+                -0.0002821129556392073,
+                0.11889917543312896
+              ],
+              "prob_gt0": 0.8894
+            },
+            "ppr_minus_ensemble_mean_score": {
+              "mrr_diff": 0.026658772081795224,
+              "ci95": [
+                -6.115626075290982e-05,
+                0.07951075581504675
+              ],
+              "prob_gt0": 0.9564
+            },
+            "consensus_minus_counting": {
+              "mrr_diff": 0.039633509121571285,
+              "ci95": [
+                -0.00013008266989863443,
+                0.11874374394920441
+              ],
+              "prob_gt0": 0.9226
+            },
+            "consensus_minus_ensemble_mean_score": {
+              "mrr_diff": 0.026625721760343574,
+              "ci95": [
+                8.081487694697194e-05,
+                0.07937485471400053
+              ],
+              "prob_gt0": 0.9924
+            },
+            "counting_minus_ensemble_mean_score": {
+              "mrr_diff": -0.013007787361227712,
+              "ci95": [
+                -0.039453087214448304,
+                0.00037540965992214145
+              ],
+              "prob_gt0": 0.3184
+            }
+          }
+        }
+      },
+      "locked_filter_sensitivity": {
+        "completion": {
+          "biopathnet": {
+            "n": 621,
+            "mrr": 0.37087712126827665,
+            "hits10_count": 250,
+            "hits10": 0.4025764895330113,
+            "hits100_count": 325,
+            "hits100": 0.5233494363929146,
+            "median_rank": 85.0,
+            "mean_rank": 685.8276972624799
+          },
+          "degree": {
+            "n": 621,
+            "mrr": 0.03631834554790668,
+            "hits10_count": 28,
+            "hits10": 0.04508856682769726,
+            "hits100_count": 175,
+            "hits100": 0.28180354267310787,
+            "median_rank": 451.0,
+            "mean_rank": 1106.1739130434783
+          },
+          "ppr": {
+            "n": 621,
+            "mrr": 0.014651752759245887,
+            "hits10_count": 13,
+            "hits10": 0.020933977455716585,
+            "hits100_count": 53,
+            "hits100": 0.0853462157809984,
+            "median_rank": 851.0,
+            "mean_rank": 1311.9323671497584
+          },
+          "consensus": {
+            "n": 621,
+            "mrr": 0.023911633635436472,
+            "hits10_count": 19,
+            "hits10": 0.030595813204508857,
+            "hits100_count": 155,
+            "hits100": 0.249597423510467,
+            "median_rank": 487.0,
+            "mean_rank": 1125.805152979066
+          },
+          "counting": {
+            "n": 621,
+            "mrr": 0.08878758663768875,
+            "hits10_count": 88,
+            "hits10": 0.14170692431561996,
+            "hits100_count": 204,
+            "hits100": 0.3285024154589372,
+            "median_rank": 496.0,
+            "mean_rank": 1427.0531400966183
+          },
+          "ensemble_mean_score": {
+            "n": 621,
+            "mrr": 0.011885150517960888,
+            "hits10_count": 9,
+            "hits10": 0.014492753623188406,
+            "hits100_count": 123,
+            "hits100": 0.19806763285024154,
+            "median_rank": 556.0,
+            "mean_rank": 1380.4428341384862
+          }
+        },
+        "temporal_clean_ge2020": {
+          "biopathnet": {
+            "n": 239,
+            "mrr": 0.0031371824955508817,
+            "hits10_count": 2,
+            "hits10": 0.008368200836820083,
+            "hits100_count": 7,
+            "hits100": 0.029288702928870293,
+            "median_rank": 2164.0,
+            "mean_rank": 2401.0585774058577
+          },
+          "degree": {
+            "n": 239,
+            "mrr": 0.0036208702851012594,
+            "hits10_count": 1,
+            "hits10": 0.0041841004184100415,
+            "hits100_count": 8,
+            "hits100": 0.03347280334728033,
+            "median_rank": 2166.0,
+            "mean_rank": 2363.355648535565
+          },
+          "ppr": {
+            "n": 239,
+            "mrr": 0.006119252734932803,
+            "hits10_count": 2,
+            "hits10": 0.008368200836820083,
+            "hits100_count": 9,
+            "hits100": 0.03765690376569038,
+            "median_rank": 2144.0,
+            "mean_rank": 2366.610878661088
+          },
+          "consensus": {
+            "n": 239,
+            "mrr": 0.005941482145763956,
+            "hits10_count": 1,
+            "hits10": 0.0041841004184100415,
+            "hits100_count": 8,
+            "hits100": 0.03347280334728033,
+            "median_rank": 2114.0,
+            "mean_rank": 2346.2384937238494
+          },
+          "counting": {
+            "n": 239,
+            "mrr": 0.0024991944628678544,
+            "hits10_count": 1,
+            "hits10": 0.0041841004184100415,
+            "hits100_count": 11,
+            "hits100": 0.04602510460251046,
+            "median_rank": 2604.0,
+            "mean_rank": 2644.456066945607
+          },
+          "ensemble_mean_score": {
+            "n": 239,
+            "mrr": 0.003347784023834682,
+            "hits10_count": 1,
+            "hits10": 0.0041841004184100415,
+            "hits100_count": 5,
+            "hits100": 0.02092050209205021,
+            "median_rank": 2320.0,
+            "mean_rank": 2392.456066945607
+          }
+        },
+        "temporal_clean_gt2020": {
+          "biopathnet": {
+            "n": 239,
+            "mrr": 0.0031371824955508817,
+            "hits10_count": 2,
+            "hits10": 0.008368200836820083,
+            "hits100_count": 7,
+            "hits100": 0.029288702928870293,
+            "median_rank": 2164.0,
+            "mean_rank": 2401.0585774058577
+          },
+          "degree": {
+            "n": 239,
+            "mrr": 0.0036208702851012594,
+            "hits10_count": 1,
+            "hits10": 0.0041841004184100415,
+            "hits100_count": 8,
+            "hits100": 0.03347280334728033,
+            "median_rank": 2166.0,
+            "mean_rank": 2363.355648535565
+          },
+          "ppr": {
+            "n": 239,
+            "mrr": 0.006119252734932803,
+            "hits10_count": 2,
+            "hits10": 0.008368200836820083,
+            "hits100_count": 9,
+            "hits100": 0.03765690376569038,
+            "median_rank": 2144.0,
+            "mean_rank": 2366.610878661088
+          },
+          "consensus": {
+            "n": 239,
+            "mrr": 0.005941482145763956,
+            "hits10_count": 1,
+            "hits10": 0.0041841004184100415,
+            "hits100_count": 8,
+            "hits100": 0.03347280334728033,
+            "median_rank": 2114.0,
+            "mean_rank": 2346.2384937238494
+          },
+          "counting": {
+            "n": 239,
+            "mrr": 0.0024991944628678544,
+            "hits10_count": 1,
+            "hits10": 0.0041841004184100415,
+            "hits100_count": 11,
+            "hits100": 0.04602510460251046,
+            "median_rank": 2604.0,
+            "mean_rank": 2644.456066945607
+          },
+          "ensemble_mean_score": {
+            "n": 239,
+            "mrr": 0.003347784023834682,
+            "hits10_count": 1,
+            "hits10": 0.0041841004184100415,
+            "hits100_count": 5,
+            "hits100": 0.02092050209205021,
+            "median_rank": 2320.0,
+            "mean_rank": 2392.456066945607
+          }
+        },
+        "temporal_direct_ge2020_clean": {
+          "biopathnet": {
+            "n": 19,
+            "mrr": 0.01870242663507328,
+            "hits10_count": 1,
+            "hits10": 0.05263157894736842,
+            "hits100_count": 1,
+            "hits100": 0.05263157894736842,
+            "median_rank": 2106.0,
+            "mean_rank": 2224.4736842105262
+          },
+          "degree": {
+            "n": 19,
+            "mrr": 0.027183024641276626,
+            "hits10_count": 1,
+            "hits10": 0.05263157894736842,
+            "hits100_count": 1,
+            "hits100": 0.05263157894736842,
+            "median_rank": 2383.0,
+            "mean_rank": 2398.4736842105262
+          },
+          "ppr": {
+            "n": 19,
+            "mrr": 0.05350409511483127,
+            "hits10_count": 1,
+            "hits10": 0.05263157894736842,
+            "hits100_count": 1,
+            "hits100": 0.05263157894736842,
+            "median_rank": 2197.0,
+            "mean_rank": 2475.7368421052633
+          },
+          "consensus": {
+            "n": 19,
+            "mrr": 0.05347126288842344,
+            "hits10_count": 1,
+            "hits10": 0.05263157894736842,
+            "hits100_count": 1,
+            "hits100": 0.05263157894736842,
+            "median_rank": 2124.0,
+            "mean_rank": 2399.5263157894738
+          },
+          "counting": {
+            "n": 19,
+            "mrr": 0.013835772904086975,
+            "hits10_count": 1,
+            "hits10": 0.05263157894736842,
+            "hits100_count": 1,
+            "hits100": 0.05263157894736842,
+            "median_rank": 2389.0,
+            "mean_rank": 2563.7368421052633
+          },
+          "ensemble_mean_score": {
+            "n": 19,
+            "mrr": 0.026842707524365673,
+            "hits10_count": 1,
+            "hits10": 0.05263157894736842,
+            "hits100_count": 1,
+            "hits100": 0.05263157894736842,
+            "median_rank": 2430.0,
+            "mean_rank": 2569.4210526315787
+          }
+        }
+      }
+    }
+  },
+  "aggregate": {
+    "completion": {
+      "biopathnet": {
+        "macro_mrr": 0.014739754521014534,
+        "pooled_mrr": 0.013526598292296613,
+        "macro_hits10": 0.022800792327533383,
+        "pooled_hits10_count": 20,
+        "pooled_n": 960,
+        "macro_hits100": 0.2280079232753338,
+        "pooled_hits100_count": 200
+      },
+      "degree": {
+        "macro_mrr": 0.008662774187813999,
+        "pooled_mrr": 0.008775265815191198,
+        "macro_hits10": 0.013951234805409487,
+        "pooled_hits10_count": 14,
+        "pooled_n": 960,
+        "macro_hits100": 0.11133911903438645,
+        "pooled_hits100_count": 110
+      },
+      "ppr": {
+        "macro_mrr": 0.006708609425225078,
+        "pooled_mrr": 0.006753638798786149,
+        "macro_hits10": 0.010866002593590128,
+        "pooled_hits10_count": 11,
+        "pooled_n": 960,
+        "macro_hits100": 0.05942456500363388,
+        "pooled_hits100_count": 58
+      },
+      "consensus": {
+        "macro_mrr": 0.008267856137866831,
+        "pooled_mrr": 0.008333067037397064,
+        "macro_hits10": 0.013146081826343466,
+        "pooled_hits10_count": 13,
+        "pooled_n": 960,
+        "macro_hits100": 0.0983284169124877,
+        "pooled_hits100_count": 98
+      },
+      "counting": {
+        "macro_mrr": 0.01229113988629463,
+        "pooled_mrr": 0.011542934495679372,
+        "macro_hits10": 0.022800792327533383,
+        "pooled_hits10_count": 20,
+        "pooled_n": 960,
+        "macro_hits100": 0.1734285266413008,
+        "pooled_hits100_count": 158
+      },
+      "ensemble_mean_score": {
+        "macro_mrr": 0.009415242087864331,
+        "pooled_mrr": 0.00863485980598259,
+        "macro_hits10": 0.01877502743220327,
+        "pooled_hits10_count": 15,
+        "pooled_n": 960,
+        "macro_hits100": 0.08437005685947586,
+        "pooled_hits100_count": 79
+      }
+    },
+    "temporal_clean_ge2020": {
+      "biopathnet": {
+        "macro_mrr": 0.003363633584790325,
+        "pooled_mrr": 0.003079964709237971,
+        "macro_hits10": 0.0041841004184100415,
+        "pooled_hits10_count": 2,
+        "pooled_n": 268,
+        "macro_hits100": 0.02979368056557495,
+        "pooled_hits100_count": 7
+      },
+      "degree": {
+        "macro_mrr": 0.0020383584256547624,
+        "pooled_mrr": 0.0032073721924006596,
+        "macro_hits10": 0.0020920502092050207,
+        "pooled_hits10_count": 1,
+        "pooled_n": 268,
+        "macro_hits100": 0.016736401673640166,
+        "pooled_hits100_count": 8
+      },
+      "ppr": {
+        "macro_mrr": 0.003193894779878376,
+        "pooled_mrr": 0.005363786675204642,
+        "macro_hits10": 0.0041841004184100415,
+        "pooled_hits10_count": 2,
+        "pooled_n": 268,
+        "macro_hits100": 0.016736401673640166,
+        "pooled_hits100_count": 8
+      },
+      "consensus": {
+        "macro_mrr": 0.0031563206718991754,
+        "pooled_mrr": 0.00524719841364976,
+        "macro_hits10": 0.0020920502092050207,
+        "pooled_hits10_count": 1,
+        "pooled_n": 268,
+        "macro_hits100": 0.016736401673640166,
+        "pooled_hits100_count": 8
+      },
+      "counting": {
+        "macro_mrr": 0.002215822423722023,
+        "pooled_mrr": 0.0023678610922107522,
+        "macro_hits10": 0.0020920502092050207,
+        "pooled_hits10_count": 1,
+        "pooled_n": 268,
+        "macro_hits100": 0.05540326071273986,
+        "pooled_hits100_count": 12
+      },
+      "ensemble_mean_score": {
+        "macro_mrr": 0.002047468686068459,
+        "pooled_mrr": 0.0030183273035639018,
+        "macro_hits10": 0.0020920502092050207,
+        "pooled_hits10_count": 1,
+        "pooled_n": 268,
+        "macro_hits100": 0.010460251046025104,
+        "pooled_hits100_count": 5
+      }
+    },
+    "temporal_clean_gt2020": {
+      "biopathnet": {
+        "macro_mrr": 0.0034284367044607397,
+        "pooled_mrr": 0.003091138081180365,
+        "macro_hits10": 0.0041841004184100415,
+        "pooled_hits10_count": 2,
+        "pooled_n": 267,
+        "macro_hits100": 0.03040944411237298,
+        "pooled_hits100_count": 7
+      },
+      "degree": {
+        "macro_mrr": 0.0020465229325319838,
+        "pooled_mrr": 0.0032190505084588126,
+        "macro_hits10": 0.0020920502092050207,
+        "pooled_hits10_count": 1,
+        "pooled_n": 267,
+        "macro_hits100": 0.016736401673640166,
+        "pooled_hits100_count": 8
+      },
+      "ppr": {
+        "macro_mrr": 0.003199858267504567,
+        "pooled_mrr": 0.005383535898326631,
+        "macro_hits10": 0.0041841004184100415,
+        "pooled_hits10_count": 2,
+        "pooled_n": 267,
+        "macro_hits100": 0.016736401673640166,
+        "pooled_hits100_count": 8
+      },
+      "consensus": {
+        "macro_mrr": 0.003163415031497617,
+        "pooled_mrr": 0.005266511223163482,
+        "macro_hits10": 0.0020920502092050207,
+        "pooled_hits10_count": 1,
+        "pooled_n": 267,
+        "macro_hits100": 0.016736401673640166,
+        "pooled_hits100_count": 8
+      },
+      "counting": {
+        "macro_mrr": 0.0022500862394842234,
+        "pooled_mrr": 0.002376343648959479,
+        "macro_hits10": 0.0020920502092050207,
+        "pooled_hits10_count": 1,
+        "pooled_n": 267,
+        "macro_hits100": 0.05663478780633592,
+        "pooled_hits100_count": 12
+      },
+      "ensemble_mean_score": {
+        "macro_mrr": 0.002060087541541628,
+        "pooled_mrr": 0.003029250580887377,
+        "macro_hits10": 0.0020920502092050207,
+        "pooled_hits10_count": 1,
+        "pooled_n": 267,
+        "macro_hits100": 0.010460251046025104,
+        "pooled_hits100_count": 5
+      }
+    },
+    "temporal_direct_ge2020_clean": {
+      "biopathnet": {
+        "macro_mrr": 0.009812326357305081,
+        "pooled_mrr": 0.009812326357305081,
+        "macro_hits10": 0.02631578947368421,
+        "pooled_hits10_count": 1,
+        "pooled_n": 38,
+        "macro_hits100": 0.02631578947368421,
+        "pooled_hits100_count": 1
+      },
+      "degree": {
+        "macro_mrr": 0.013826354551230697,
+        "pooled_mrr": 0.013826354551230699,
+        "macro_hits10": 0.02631578947368421,
+        "pooled_hits10_count": 1,
+        "pooled_n": 38,
+        "macro_hits100": 0.02631578947368421,
+        "pooled_hits100_count": 1
+      },
+      "ppr": {
+        "macro_mrr": 0.02688953642972945,
+        "pooled_mrr": 0.02688953642972945,
+        "macro_hits10": 0.02631578947368421,
+        "pooled_hits10_count": 1,
+        "pooled_n": 38,
+        "macro_hits100": 0.02631578947368421,
+        "pooled_hits100_count": 1
+      },
+      "consensus": {
+        "macro_mrr": 0.02693462651934713,
+        "pooled_mrr": 0.026934626519347128,
+        "macro_hits10": 0.02631578947368421,
+        "pooled_hits10_count": 1,
+        "pooled_n": 38,
+        "macro_hits100": 0.02631578947368421,
+        "pooled_hits100_count": 1
+      },
+      "counting": {
+        "macro_mrr": 0.007667127013687185,
+        "pooled_mrr": 0.007667127013687184,
+        "macro_hits10": 0.02631578947368421,
+        "pooled_hits10_count": 1,
+        "pooled_n": 38,
+        "macro_hits100": 0.05263157894736842,
+        "pooled_hits100_count": 2
+      },
+      "ensemble_mean_score": {
+        "macro_mrr": 0.013844587335327457,
+        "pooled_mrr": 0.013844587335327457,
+        "macro_hits10": 0.02631578947368421,
+        "pooled_hits10_count": 1,
+        "pooled_n": 38,
+        "macro_hits100": 0.02631578947368421,
+        "pooled_hits100_count": 1
+      }
+    }
+  }
+}

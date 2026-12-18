@@ -1,0 +1,14 @@
+{
+  "export_dir": "mondo__0014527_keep_disphe",
+  "unit": "mondo:0014527",
+  "train_edges": 1570707,
+  "graph_nodes": 43076,
+  "export_genes": 17205,
+  "pinned_genes": 17448,
+  "ppr_iterations": 16,
+  "ppr_final_l1": 6.023766351821667e-07,
+  "wall_sec": 25.30727501306683,
+  "peak_rss_mb": 706.1796875,
+  "npz": "/path/to/regrade/outputs/baselines/mondo__0014527_keep_disphe.npz",
+  "npz_sha256": "ac51c4edfeee914edd57a76ee301eeec0db4a51642feb0e3d1c4c12adaecd8d2"
+}

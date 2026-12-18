@@ -1,0 +1,19 @@
+{
+  "unit": "mondo:0010196",
+  "export_dir": "/path/to/regrade/extract/persist/data_processed/m2/lodo_exports/mondo__0010196_keep_shuffle_across_disease",
+  "checkpoint": "/path/to/regrade/extract/persist/checkpoints_shuffle_controls/mondo__0010196_keep_shuffle_across_disease_pass1.pth",
+  "disease_idx": 7546,
+  "relation": "ASSOCIATED_WITH",
+  "relation_idx": 1,
+  "num_entity": 42825,
+  "num_relation": 25,
+  "n_export_genes": 16954,
+  "load_sec": 29.88120385701768,
+  "infer_sec": 49.68631106498651,
+  "wall_sec": 79.64693859498948,
+  "peak_rss_mb": 1068.49609375,
+  "torch_threads": 2,
+  "logits_min": -3.1702182292938232,
+  "logits_max": 1.816851019859314,
+  "logits_finite": true
+}

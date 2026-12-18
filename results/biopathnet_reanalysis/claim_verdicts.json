@@ -1,0 +1,116 @@
+{
+  "claims": [
+    {
+      "claim": "C1",
+      "evidence": "Cardio 5 of 5 seeds and 3 of 5 k values; adrenal 5 of 5 seeds and 2 of 5 k values",
+      "experiments": "E1, E2, E4",
+      "source": "Abstract, Results, Discussion",
+      "verdict": "WEAKENED"
+    },
+    {
+      "claim": "C2",
+      "evidence": "Mixed task-specific null outcomes",
+      "experiments": "E1, E4, E11",
+      "source": "Table 1",
+      "verdict": "STANDS"
+    },
+    {
+      "claim": "C3",
+      "evidence": "Uniform random is a weak comparator",
+      "experiments": "E1, E4",
+      "source": "Table 1 caption",
+      "verdict": "WEAKENED"
+    },
+    {
+      "claim": "C4",
+      "evidence": "Supervision leakage found: True",
+      "experiments": "E5",
+      "source": "Results drug repurposing",
+      "verdict": "FALSIFIED"
+    },
+    {
+      "claim": "C5",
+      "evidence": "TxGNN Results reproduce at 20.231956 percent; DREAMwalk 61 percent and Discussion 23.2 percent are not reproduced",
+      "experiments": "E6, E7",
+      "source": "Results, Discussion, Table 11",
+      "verdict": "WEAKENED"
+    },
+    {
+      "claim": "C6",
+      "evidence": "Best null Recall@20 0.5594 versus 0.6190",
+      "experiments": "E8",
+      "source": "Results drug repurposing",
+      "verdict": "WEAKENED"
+    },
+    {
+      "claim": "C7",
+      "evidence": "Best contraindication null MRR 0.6809 versus 0.56; seed wins 5 of 5 and k wins 3 of 5",
+      "experiments": "E1, E6",
+      "source": "Results and Discussion",
+      "verdict": "WEAKENED"
+    },
+    {
+      "claim": "C8",
+      "evidence": "BRG duplication found: False",
+      "experiments": "E10",
+      "source": "Results and Discussion",
+      "verdict": "WEAKENED"
+    },
+    {
+      "claim": "C9",
+      "evidence": "Sampling gains are smaller than some null gaps; no retraining",
+      "experiments": "E1, E6",
+      "source": "Results and Tables 6 to 9",
+      "verdict": "WEAKENED"
+    },
+    {
+      "claim": "C10",
+      "evidence": "Degree is material; inductive mismatch is disclosed",
+      "experiments": "E4, E6, E11",
+      "source": "Results and Tables 4, 5, 13, 14",
+      "verdict": "WEAKENED"
+    },
+    {
+      "claim": "C11",
+      "evidence": "Degree is material; DeepLGP uses another test set",
+      "experiments": "E4, E6",
+      "source": "Results and Extended Methods",
+      "verdict": "WEAKENED"
+    },
+    {
+      "claim": "C12",
+      "evidence": "Case highlights reproduced: {'ALL': False, 'gastric': True, 'AD': False, 'partial': ['gastric indications in top 5', 'gastric indications in top 5', 'gastric contraindications in top 6', 'gastric contraindications in top 6', 'AD known treatments in top 14', 'AD known treatments in top 14']}",
+      "experiments": "E9",
+      "source": "Results and Figure 6",
+      "verdict": "WEAKENED"
+    },
+    {
+      "claim": "C13",
+      "evidence": "Genes occur in null paths: True",
+      "experiments": "E12",
+      "source": "Results and Supplementary Figures 3 to 7",
+      "verdict": "WEAKENED"
+    },
+    {
+      "claim": "C14",
+      "evidence": "Connectivity admission is consistent with null measurements",
+      "experiments": "E12",
+      "source": "Discussion and Supplementary Figure 8",
+      "verdict": "STANDS"
+    },
+    {
+      "claim": "C15",
+      "evidence": "Conceded limitations are not treated as hidden flaws",
+      "experiments": "E6, E9",
+      "source": "Discussion limitations",
+      "verdict": "STANDS"
+    },
+    {
+      "claim": "C16",
+      "evidence": "Five seeds and split proportions verified",
+      "experiments": "E1, E6",
+      "source": "Methods and Extended Methods",
+      "verdict": "STANDS"
+    }
+  ]
+}
