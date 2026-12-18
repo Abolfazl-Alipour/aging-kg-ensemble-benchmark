@@ -3,5 +3,6 @@ scipy>=1.11
 pandas>=2.1
 matplotlib>=3.6
 scikit-learn>=1.3
-# PyTorch is required only for BioPathNet training/inference (Tier 3).
-# torch>=2.0
+# PyTorch/TorchDrug are required only for BioPathNet checkpoint loading,
+# training, and inference (Tier 3). TorchDrug 0.2.1 requires Python <3.11.
+# Use requirements-checkpoint.txt; do not install torchdrug on Python 3.12.

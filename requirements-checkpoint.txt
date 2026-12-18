@@ -1,0 +1,14 @@
+# Checkpoint-loading environment verified 2026-12-18 on CPU.
+# Python 3.10.22. TorchDrug 0.2.1 requires Python <3.11.
+# Install torch from the PyTorch CPU index and torch-scatter/torch-cluster/
+# torch-sparse/torch-spline-conv from the PyG torch-2.0.0+cpu wheel index;
+# see REPRODUCTION.md for exact commands.
+numpy==1.26.4
+scipy==1.15.3
+setuptools==80.9.0
+torch==2.0.1+cpu
+torch-cluster==1.6.3+pt20cpu
+torch-scatter==2.1.1+pt20cpu
+torch-sparse==0.6.18+pt20cpu
+torch-spline-conv==1.2.2+pt20cpu
+torchdrug==0.2.1

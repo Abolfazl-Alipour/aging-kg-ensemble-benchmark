@@ -28,7 +28,15 @@ Checkpoints from the original runs (62 files, about 5.3 GB) and exact exports (a
 
 ## Environment
 
-Python 3.12. Quick verification needs only the standard library plus numpy. Full analyses used numpy, scipy, scikit-learn, pandas, matplotlib, and PyTorch for BioPathNet inference/training. See `requirements.txt` and `environment.yml`. Exact original environment locks were not preserved beside every analysis script; this is a stated limit, not a hidden one.
+Quick verification needs only the standard library plus numpy and runs on Python 3.12. Checkpoint loading requires Python <3.11 because TorchDrug 0.2.1 requires it. Verified checkpoint-loading environment (2026-12-18, CPU): Python 3.10.22, torch 2.0.1+cpu, torchdrug 0.2.1, torch-scatter 2.1.1+pt20cpu, torch-cluster 1.6.3+pt20cpu, torch-sparse 0.6.18+pt20cpu, torch-spline-conv 1.2.2+pt20cpu, numpy 1.26.4, scipy 1.15.3, setuptools 80.9.0. See `requirements-checkpoint.txt`. Exact original environment locks were not preserved beside every analysis script; this is a stated limit, not a hidden one.
+
+```bash
+uv python install 3.10
+uv venv --python 3.10 .venv-ckpt310
+uv pip install --python .venv-ckpt310/bin/python --index-url https://download.pytorch.org/whl/cpu "torch==2.0.1+cpu"
+uv pip install --python .venv-ckpt310/bin/python --find-links https://data.pyg.org/whl/torch-2.0.0+cpu.html torch-scatter==2.1.1 torch-cluster torch-sparse torch-spline-conv
+uv pip install --python .venv-ckpt310/bin/python torchdrug==0.2.1 "numpy==1.26.4" "setuptools==80.9.0"
+```
 
 ## Checkpoints (no GPU, no retraining)
 
@@ -46,4 +54,4 @@ tar -xf checkpoints-shuffle.tar
 sha256sum -c manifests/checkpoint_sha256.txt
 ```
 
-Checkpoint format: PyTorch `.pth` state files, about 84 to 92 MB each. Loading code: `code/regrade/regrade_model.py` (CPU inference, `--threads` flag; original regrade ran 61 passes on CPU, about 45 seconds inference per primary unit). Score vectors from those checkpoints are already in `artifacts/score_vectors/`, so regrading needs no checkpoint loading at all. Checkpoint loading was not re-executed in the packaging environment (no PyTorch installed; `.pth` is pickle-based, load only from the verified release hashes).
+Checkpoint format: PyTorch `.pth` state files, about 84 to 92 MB each. Loading code: `code/regrade/regrade_model.py` (CPU inference, `--threads` flag; original regrade ran 61 passes on CPU, about 45 seconds inference per primary unit). Score vectors from those checkpoints are already in `artifacts/score_vectors/`, so regrading needs no checkpoint loading at all. Checkpoint loading was re-executed on CPU on 2026-12-18 in the verified Python 3.10.22 environment above: `mondo__0000828_keep_disphe_pass1.pth` (SHA-256 `1e90c8d20a7159886d48d5a5fea90d93d2cde16edf4139a1ebe65d5a91b8113e`, matching `manifests/checkpoint_sha256.txt`) loaded with `torch.load(..., map_location="cpu", weights_only=False)` after importing torchdrug. It contains `model` and `optimizer`; the model state dict has 43 entries, 41 float32 tensors, 403,073 parameters, all finite. CPU inference was not re-executed from the public repository alone because exact exports are not redistributed and upstream BioPathNet code must be fetched separately. `.pth` is pickle-based; load only hash-verified release files.

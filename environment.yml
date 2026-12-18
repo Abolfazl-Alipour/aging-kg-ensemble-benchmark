@@ -1,8 +1,11 @@
+# Analysis environment. Checkpoint loading needs Python <3.11 because
+# TorchDrug 0.2.1 requires it; see requirements-checkpoint.txt and
+# REPRODUCTION.md for the verified Python 3.10.22 checkpoint environment.
 name: aging-kg-ensemble-benchmark
 channels: [conda-forge, defaults]
 dependencies:
-  - python=3.12
-  - numpy>=1.26
+  - python=3.10
+  - numpy=1.26.4
   - scipy>=1.11
   - pandas>=2.1
   - matplotlib>=3.6
