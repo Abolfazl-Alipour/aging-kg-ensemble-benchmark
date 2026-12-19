@@ -151,10 +151,10 @@ for s in env download exports released; do
   run_stage "$s"
 done
 # Independent branches in parallel: ensemble (WORKERS processes) beside
-# baselines -> grade/consensus and temporal. Published is instant.
+# grade/consensus and temporal (ensemble needs regenerated baselines).
+run_stage baselines
 run_stage ensemble > "$WORK/logs/stage-ensemble.log" 2>&1 &
 ENS_PID=$!
-run_stage baselines
 run_stage grade
 run_stage consensus
 run_stage temporal
