@@ -21,7 +21,7 @@ Quick check of the released result files only, no downloads:
 ## Default stages
 
 Stages are resumable. Run one with `./reproduce.sh --stage NAME`.
-Set `WORKERS=N` for ensemble parallelism (default 4).
+Set `WORKERS=N` for ensemble parallelism (default 2).
 Downloads go to `downloads/`; rebuilt and regenerated material to `work/`.
 
 1. `env`: one Python 3.12 environment (`.venv-analysis`, pinned
@@ -73,5 +73,4 @@ similarity rule).
 ## Requirements and runtime
 
 Linux or macOS, `git`, `curl`, about 10 GB free disk, 8 GB RAM
-recommended. Runtime is dominated by the five-seed ensemble; the other
-branches run beside it.
+recommended. Runtime is dominated by the five-seed ensemble; grade/consensus run beside it.

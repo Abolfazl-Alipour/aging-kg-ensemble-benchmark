@@ -18,7 +18,7 @@ VENV="$ROOT/.venv-repro"
 PY="$VENV/bin/python"
 AVENV="$ROOT/.venv-analysis"
 APY="$AVENV/bin/python"
-WORKERS="${WORKERS:-4}"
+WORKERS="${WORKERS:-2}"  # 8 GB RAM: 4 ensemble workers OOM
 export BENCH_WORK="$WORK" BENCH_DOWNLOADS="$DOWNLOADS"
 export BENCH_CHECKPOINT_PYTHON="$PY"
 export OMP_NUM_THREADS="${OMP_NUM_THREADS:-2}" MKL_NUM_THREADS="${MKL_NUM_THREADS:-2}"
@@ -157,7 +157,6 @@ run_stage ensemble > "$WORK/logs/stage-ensemble.log" 2>&1 &
 ENS_PID=$!
 run_stage grade
 run_stage consensus
-run_stage temporal
 run_stage published
 if ! wait "$ENS_PID"; then
   cat "$WORK/logs/stage-ensemble.log"
@@ -165,5 +164,6 @@ if ! wait "$ENS_PID"; then
   exit 1
 fi
 tail -5 "$WORK/logs/stage-ensemble.log"
+run_stage temporal
 run_stage compare
 log "PAPER-NUMBERS REPRODUCTION DONE in $((SECONDS - T0))s"

@@ -17,13 +17,13 @@ That one command, on CPU, with no other setup, reproduces the paper numbers. The
 3. Rebuilds the 35 benchmark exports (29 disease-held-out units plus 6 shuffle controls) from OptimusKG and Mondo, and verifies every background graph file against its recorded SHA-256 and the per-unit inventory in `manifests/export_inventory.txt`.
 4. Copies the 61 released BioPathNet score vectors from `artifacts/` for grading. Checkpoint download and GNN inference are optional separate stages (`--stage checkpoints`, `--stage inference`), not part of the default path.
 5. Regenerates degree and personalized PageRank baseline vectors for all 35 exports.
-6. Grades every method under the common protocol, recomputes the degree-PageRank consensus, and reruns the five-seed target-label-free ensemble with its ablations, in parallel branches.
+6. Grades every method under the common protocol, recomputes the degree-PageRank consensus, and reruns the five-seed target-label-free ensemble with its ablations, beside grade/consensus.
 7. Reruns the seen-disease completion and retrospective temporal test (BioPathNet from its released completion vectors; ensemble refit), and aggregates the published-split reanalysis from released artifacts.
 8. Compares every paper number against the regenerated or released-artifact values and exits nonzero on any mismatch beyond rounding tolerance (2e-6; published-split values are released rounded to 4 decimals).
 
-Stages are resumable: rerunning `./reproduce.sh` skips completed work. Run one stage with `./reproduce.sh --stage NAME` where NAME is one of `env`, `download`, `exports`, `released`, `baselines`, `grade`, `consensus`, `ensemble`, `temporal`, `published`, `controls`, `compare`, plus optional `checkpoints`, `inference`, `published-regen`. Set `WORKERS=N` to parallelize the ensemble (default 4; units are independent).
+Stages are resumable: rerunning `./reproduce.sh` skips completed work. Run one stage with `./reproduce.sh --stage NAME` where NAME is one of `env`, `download`, `exports`, `released`, `baselines`, `grade`, `consensus`, `ensemble`, `temporal`, `published`, `controls`, `compare`, plus optional `checkpoints`, `inference`, `published-regen`. Set `WORKERS=N` to parallelize the ensemble (default 2; units are independent).
 
-Requirements: Linux or macOS, `git`, `curl`, about 10 GB free disk, and 8 GB RAM recommended. Runtime is dominated by the five-seed ensemble; other branches run beside it.
+Requirements: Linux or macOS, `git`, `curl`, about 10 GB free disk, and 8 GB RAM recommended. Runtime is dominated by the five-seed ensemble; grade/consensus run beside it.
 
 ## Quick verification (no downloads)
 
