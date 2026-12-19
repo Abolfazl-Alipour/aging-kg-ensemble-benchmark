@@ -83,3 +83,11 @@ similarity rule).
 
 Linux or macOS, `git`, `curl`, about 10 GB free disk, 8 GB RAM
 recommended. Runtime is dominated by the five-seed ensemble; grade/consensus run beside it.
+
+
+## Additional CPU analyses
+
+1. Published-split adapted methods: `code/published-split-ensemble/run.py`, output `results/published-split-ensemble/results.json`, expected cardiovascular similarity mean reciprocal rank 0.385 against published BioPathNet 0.230, no overall ensemble win.
+2. Disease-similarity variants: `code/similarity-consensus/run.py`, output `results/similarity-consensus/results.json`, expected top-10 vote primary 0.023151 and secondary 0.022291, cutoff requires new-disease confirmation.
+3. Completion similarity: `code/completion-similarity/run.py`, output `results/completion-similarity/results.json`, expected top-10 vote Parkinson 0.010692 and Alzheimer 0.006232.
+4. Rev71 unpruned and frozen secondary ensemble: `code/ensemble/rev71_run_unit.py`, `results/rev71/`, expected unpruned primary 0.022261 and frozen secondary 0.022665.

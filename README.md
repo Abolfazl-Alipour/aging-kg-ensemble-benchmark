@@ -1,6 +1,6 @@
 # Disease-held-out gene benchmark
 
-Code and data for: **A Phenotype-Guided Ensemble Beats a Six-Layer Graph Neural Network on Held-Out Aging Disease Genes** (Abolfazl Alipour, Kavox Labs).
+Code and data for: **Ensemble Learning Outperforms BioPathNet in Knowledge Graph-Based Gene Prediction for Progeroid Aging Models, Neurodegenerative, and Monogenic Metabolic Disorders** (Abolfazl Alipour).
 
 ## Reproduce everything
 
@@ -69,3 +69,20 @@ See `CITATION.cff`.
 ## Terminology note
 
 Public text uses **training disease** for a disease whose known gene associations remained in retained supervision, **phenotype-similarity voting** for similarity-weighted voting by those diseases, and **transfer from training diseases** for the mechanism. Some code paths, identifiers, and result filenames retain the legacy word `donor` (for example `code/donor/` and `results/donor/`) to preserve exact reproduction paths; they mean the same training-disease concepts.
+
+
+## Additional CPU analyses (appendix)
+
+All run on CPU. No GPU, no BioPathNet retraining.
+
+1. **Published-split adapted methods** (`code/published-split-ensemble/run.py`, `results/published-split-ensemble/`): counting, degree, PageRank, consensus, top-10 disease-similarity, and adapted ensembles on the five released BioPathNet drug-repurposing areas. Input: released PrimeKG splits, set `PRIMEKG_DIR` to their directory. Command: `PRIMEKG_DIR=/path/to/primekg python code/published-split-ensemble/run.py`. Expected: similarity rule wins cardiovascular mean reciprocal rank 0.385 against published 0.230, near-ties adrenal 0.829 against 0.830, adapted ensemble does not beat published BioPathNet overall. Limit: precision-recall area comparison is approximate because published supplementary values average indication and contraindication.
+2. **Disease-similarity variants** (`code/similarity-consensus/run.py`, `results/similarity-consensus/`): phenotype-similarity vote, top-10 phenotype vote, and vote plus degree plus PageRank on 13 primary and 16 secondary units. Inputs: rebuilt exports in `work/` from `./reproduce.sh --stage exports` and rev71 ensemble code. Expected: top-10 vote primary mean reciprocal rank 0.023151, secondary 0.022291. Limit: top-10 cutoff was suggested after primary results were known and requires confirmation on new diseases.
+3. **Completion similarity** (`code/completion-similarity/run.py`, `results/completion-similarity/`): phenotype vote and top-10 vote in Parkinson and Alzheimer seen-disease completion. Expected: top-10 vote 0.010692 Parkinson and 0.006232 Alzheimer, below BioPathNet and counting in both.
+
+## For coding agents
+
+1. Start with `./reproduce.sh --quick` and confirm `ALL CHECKS PASSED`.
+2. For full CPU reproduction run `./reproduce.sh`. It downloads pinned sources, rebuilds exports, grades released BioPathNet vectors, and compares every paper number.
+3. Do not retrain BioPathNet for the default path. Released score vectors in `artifacts/` are the BioPathNet input.
+4. Expected headline numbers are listed above and in `RESULTS.md`. A mismatch beyond 2e-6 is a failure.
+5. Limits: fresh-clone end-to-end runtime depends on download speed and ensemble workers. OptimusKG-derived exports are rebuilt locally and are not redistributed for licensing reasons.

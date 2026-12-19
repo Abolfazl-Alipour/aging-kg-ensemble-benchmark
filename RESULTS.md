@@ -47,3 +47,11 @@ Full report: `results/temporal_completion_clean/REPORT.md`. Protocol, code, per-
 1. Completion: BioPathNet best MRR and Hits@100 in both diseases (Parkinson MRR 0.018870, Alzheimer 0.010610). Counting tied Hits@10 in both (10/339, 10/621). Ensemble trailed BioPathNet and counting on MRR in both.
 2. Temporal clean queries first reported 2020 or later: Hits@10 near zero for every method. BioPathNet 0/29 Parkinson, 2/239 Alzheimer; ensemble, consensus, counting each 0/29 and 1/239.
 3. Limitations: modern background graph and supervision favor graph methods; temporal check is descriptive, not prospective. Completion BioPathNet used rank-loss objective, unlike held-out BCE training.
+
+
+## Additional CPU analyses
+
+1. Published-split adapted methods: `code/published-split-ensemble/run.py`, output `results/published-split-ensemble/results.json`, expected cardiovascular similarity mean reciprocal rank 0.385 against published BioPathNet 0.230, no overall ensemble win.
+2. Disease-similarity variants: `code/similarity-consensus/run.py`, output `results/similarity-consensus/results.json`, expected top-10 vote primary 0.023151 and secondary 0.022291, cutoff requires new-disease confirmation.
+3. Completion similarity: `code/completion-similarity/run.py`, output `results/completion-similarity/results.json`, expected top-10 vote Parkinson 0.010692 and Alzheimer 0.006232.
+4. Rev71 unpruned and frozen secondary ensemble: `code/ensemble/rev71_run_unit.py`, `results/rev71/`, expected unpruned primary 0.022261 and frozen secondary 0.022665.

@@ -1,0 +1,1476 @@
+{
+  "summary": {
+    "adrenal_gland": {
+      "counting": {
+        "mrr": 0.7886296094357226,
+        "hits10": 0.7878787878787878,
+        "auprc_disease_mean": 0.46870537781708743
+      },
+      "degree": {
+        "mrr": 0.0019533703232648613,
+        "hits10": 0.0,
+        "auprc_disease_mean": 0.0048572347660608434
+      },
+      "ppr": {
+        "mrr": 0.18786220242855925,
+        "hits10": 0.3939393939393939,
+        "auprc_disease_mean": 0.4004140303814518
+      },
+      "consensus": {
+        "mrr": 0.004835918200258595,
+        "hits10": 0.0,
+        "auprc_disease_mean": 0.010698194389283162
+      },
+      "similarity_top10": {
+        "mrr": 0.8287955050695708,
+        "hits10": 0.8484848484848484,
+        "auprc_disease_mean": 0.8105582326170563
+      },
+      "ensemble_sim_ppr_count": {
+        "mrr": 0.7069057777456043,
+        "hits10": 0.8787878787878787,
+        "auprc_disease_mean": 0.585777989573491
+      },
+      "ensemble_sim_ppr_count_mf": {
+        "mrr": 0.7855569923125557,
+        "hits10": 0.8787878787878787,
+        "auprc_disease_mean": 0.6907076474224519
+      }
+    },
+    "anemia": {
+      "counting": {
+        "mrr": 0.31047660970685176,
+        "hits10": 0.3090909090909091,
+        "auprc_disease_mean": 0.17634464975729902
+      },
+      "degree": {
+        "mrr": 0.0019170460971090811,
+        "hits10": 0.0,
+        "auprc_disease_mean": 0.006980664367015757
+      },
+      "ppr": {
+        "mrr": 0.2828176127526132,
+        "hits10": 0.4727272727272728,
+        "auprc_disease_mean": 0.30333573665983227
+      },
+      "consensus": {
+        "mrr": 0.002710420220667501,
+        "hits10": 0.0,
+        "auprc_disease_mean": 0.007646531776966811
+      },
+      "similarity_top10": {
+        "mrr": 0.2191833975430038,
+        "hits10": 0.5636363636363636,
+        "auprc_disease_mean": 0.27537845051054044
+      },
+      "ensemble_sim_ppr_count": {
+        "mrr": 0.29098443819310776,
+        "hits10": 0.41818181818181815,
+        "auprc_disease_mean": 0.2614380547844149
+      },
+      "ensemble_sim_ppr_count_mf": {
+        "mrr": 0.45222480490104655,
+        "hits10": 0.6727272727272727,
+        "auprc_disease_mean": 0.4178683043003283
+      }
+    },
+    "cardiovascular": {
+      "counting": {
+        "mrr": 0.03181798792482302,
+        "hits10": 0.029801324503311254,
+        "auprc_disease_mean": 0.02787575596807586
+      },
+      "degree": {
+        "mrr": 0.007134203013978853,
+        "hits10": 0.003311258278145696,
+        "auprc_disease_mean": 0.00913963666598246
+      },
+      "ppr": {
+        "mrr": 0.03844189741499466,
+        "hits10": 0.05629139072847682,
+        "auprc_disease_mean": 0.04428395991561822
+      },
+      "consensus": {
+        "mrr": 0.01044626307607158,
+        "hits10": 0.013245033112582783,
+        "auprc_disease_mean": 0.020903399015365143
+      },
+      "similarity_top10": {
+        "mrr": 0.38489348723704037,
+        "hits10": 0.43046357615894043,
+        "auprc_disease_mean": 0.1859887587976571
+      },
+      "ensemble_sim_ppr_count": {
+        "mrr": 0.05109768731461624,
+        "hits10": 0.0695364238410596,
+        "auprc_disease_mean": 0.07709289410303997
+      },
+      "ensemble_sim_ppr_count_mf": {
+        "mrr": 0.048323211076870244,
+        "hits10": 0.08278145695364239,
+        "auprc_disease_mean": 0.07938544554885389
+      }
+    },
+    "cell_proliferation": {
+      "counting": {
+        "mrr": 0.1080599548349778,
+        "hits10": 0.12941176470588237,
+        "auprc_disease_mean": 0.06083920954006696
+      },
+      "degree": {
+        "mrr": 0.0019393819202762831,
+        "hits10": 0.0,
+        "auprc_disease_mean": 0.004582735730260414
+      },
+      "ppr": {
+        "mrr": 0.13192920300365601,
+        "hits10": 0.26941176470588235,
+        "auprc_disease_mean": 0.23805568695141838
+      },
+      "consensus": {
+        "mrr": 0.008434400906778338,
+        "hits10": 0.007058823529411765,
+        "auprc_disease_mean": 0.03202015011217071
+      },
+      "similarity_top10": {
+        "mrr": 0.4618314674989762,
+        "hits10": 0.5929411764705882,
+        "auprc_disease_mean": 0.41796458908171485
+      },
+      "ensemble_sim_ppr_count": {
+        "mrr": 0.39957424838493033,
+        "hits10": 0.4988235294117647,
+        "auprc_disease_mean": 0.3312041405825893
+      },
+      "ensemble_sim_ppr_count_mf": {
+        "mrr": 0.4223074398316899,
+        "hits10": 0.5505882352941176,
+        "auprc_disease_mean": 0.35944604471393216
+      }
+    },
+    "mental_health": {
+      "counting": {
+        "mrr": 0.0013034726196957758,
+        "hits10": 0.0,
+        "auprc_disease_mean": 0.0030726697688571837
+      },
+      "degree": {
+        "mrr": 0.02850313898296446,
+        "hits10": 0.07142857142857142,
+        "auprc_disease_mean": 0.042699205961497434
+      },
+      "ppr": {
+        "mrr": 0.0787814463282507,
+        "hits10": 0.14285714285714285,
+        "auprc_disease_mean": 0.11666828815662475
+      },
+      "consensus": {
+        "mrr": 0.04602438544976787,
+        "hits10": 0.10476190476190476,
+        "auprc_disease_mean": 0.07152742814265144
+      },
+      "similarity_top10": {
+        "mrr": 0.13439087572328498,
+        "hits10": 0.20476190476190476,
+        "auprc_disease_mean": 0.18985818670235244
+      },
+      "ensemble_sim_ppr_count": {
+        "mrr": 0.041820215627085794,
+        "hits10": 0.09047619047619047,
+        "auprc_disease_mean": 0.07257958948608348
+      },
+      "ensemble_sim_ppr_count_mf": {
+        "mrr": 0.05911359134711512,
+        "hits10": 0.10476190476190476,
+        "auprc_disease_mean": 0.09160091323245477
+      }
+    }
+  },
+  "by_seed": {
+    "adrenal_gland": {
+      "42": {
+        "counting": {
+          "mrr": 0.7886296094357226,
+          "hits10": 0.7878787878787878,
+          "auprc_disease_mean": 0.4687053778170874,
+          "n_test": 33,
+          "n_diseases": 6
+        },
+        "degree": {
+          "mrr": 0.0019533703232648613,
+          "hits10": 0.0,
+          "auprc_disease_mean": 0.0048572347660608434,
+          "n_test": 33,
+          "n_diseases": 6
+        },
+        "ppr": {
+          "mrr": 0.18786220242855925,
+          "hits10": 0.3939393939393939,
+          "auprc_disease_mean": 0.4004140303814518,
+          "n_test": 33,
+          "n_diseases": 6
+        },
+        "consensus": {
+          "mrr": 0.004835918200258595,
+          "hits10": 0.0,
+          "auprc_disease_mean": 0.010698194389283162,
+          "n_test": 33,
+          "n_diseases": 6
+        },
+        "similarity_top10": {
+          "mrr": 0.8287955050695708,
+          "hits10": 0.8484848484848485,
+          "auprc_disease_mean": 0.8105582326170562,
+          "n_test": 33,
+          "n_diseases": 6
+        },
+        "ensemble_sim_ppr_count": {
+          "mrr": 0.7069057777456043,
+          "hits10": 0.8787878787878788,
+          "auprc_disease_mean": 0.585777989573491,
+          "n_test": 33,
+          "n_diseases": 6
+        },
+        "ensemble_sim_ppr_count_mf": {
+          "mrr": 0.7855569923125557,
+          "hits10": 0.8787878787878788,
+          "auprc_disease_mean": 0.6907076474224519,
+          "n_test": 33,
+          "n_diseases": 6
+        }
+      },
+      "2011": {
+        "counting": {
+          "mrr": 0.7886296094357226,
+          "hits10": 0.7878787878787878,
+          "auprc_disease_mean": 0.4687053778170874,
+          "n_test": 33,
+          "n_diseases": 6
+        },
+        "degree": {
+          "mrr": 0.0019533703232648613,
+          "hits10": 0.0,
+          "auprc_disease_mean": 0.0048572347660608434,
+          "n_test": 33,
+          "n_diseases": 6
+        },
+        "ppr": {
+          "mrr": 0.18786220242855925,
+          "hits10": 0.3939393939393939,
+          "auprc_disease_mean": 0.4004140303814518,
+          "n_test": 33,
+          "n_diseases": 6
+        },
+        "consensus": {
+          "mrr": 0.004835918200258595,
+          "hits10": 0.0,
+          "auprc_disease_mean": 0.010698194389283162,
+          "n_test": 33,
+          "n_diseases": 6
+        },
+        "similarity_top10": {
+          "mrr": 0.8287955050695708,
+          "hits10": 0.8484848484848485,
+          "auprc_disease_mean": 0.8105582326170562,
+          "n_test": 33,
+          "n_diseases": 6
+        },
+        "ensemble_sim_ppr_count": {
+          "mrr": 0.7069057777456043,
+          "hits10": 0.8787878787878788,
+          "auprc_disease_mean": 0.585777989573491,
+          "n_test": 33,
+          "n_diseases": 6
+        },
+        "ensemble_sim_ppr_count_mf": {
+          "mrr": 0.7855569923125557,
+          "hits10": 0.8787878787878788,
+          "auprc_disease_mean": 0.6907076474224519,
+          "n_test": 33,
+          "n_diseases": 6
+        }
+      },
+      "14": {
+        "counting": {
+          "mrr": 0.7886296094357226,
+          "hits10": 0.7878787878787878,
+          "auprc_disease_mean": 0.4687053778170874,
+          "n_test": 33,
+          "n_diseases": 6
+        },
+        "degree": {
+          "mrr": 0.0019533703232648613,
+          "hits10": 0.0,
+          "auprc_disease_mean": 0.0048572347660608434,
+          "n_test": 33,
+          "n_diseases": 6
+        },
+        "ppr": {
+          "mrr": 0.18786220242855925,
+          "hits10": 0.3939393939393939,
+          "auprc_disease_mean": 0.4004140303814518,
+          "n_test": 33,
+          "n_diseases": 6
+        },
+        "consensus": {
+          "mrr": 0.004835918200258595,
+          "hits10": 0.0,
+          "auprc_disease_mean": 0.010698194389283162,
+          "n_test": 33,
+          "n_diseases": 6
+        },
+        "similarity_top10": {
+          "mrr": 0.8287955050695708,
+          "hits10": 0.8484848484848485,
+          "auprc_disease_mean": 0.8105582326170562,
+          "n_test": 33,
+          "n_diseases": 6
+        },
+        "ensemble_sim_ppr_count": {
+          "mrr": 0.7069057777456043,
+          "hits10": 0.8787878787878788,
+          "auprc_disease_mean": 0.585777989573491,
+          "n_test": 33,
+          "n_diseases": 6
+        },
+        "ensemble_sim_ppr_count_mf": {
+          "mrr": 0.7855569923125557,
+          "hits10": 0.8787878787878788,
+          "auprc_disease_mean": 0.6907076474224519,
+          "n_test": 33,
+          "n_diseases": 6
+        }
+      },
+      "88": {
+        "counting": {
+          "mrr": 0.7886296094357226,
+          "hits10": 0.7878787878787878,
+          "auprc_disease_mean": 0.4687053778170874,
+          "n_test": 33,
+          "n_diseases": 6
+        },
+        "degree": {
+          "mrr": 0.0019533703232648613,
+          "hits10": 0.0,
+          "auprc_disease_mean": 0.0048572347660608434,
+          "n_test": 33,
+          "n_diseases": 6
+        },
+        "ppr": {
+          "mrr": 0.18786220242855925,
+          "hits10": 0.3939393939393939,
+          "auprc_disease_mean": 0.4004140303814518,
+          "n_test": 33,
+          "n_diseases": 6
+        },
+        "consensus": {
+          "mrr": 0.004835918200258595,
+          "hits10": 0.0,
+          "auprc_disease_mean": 0.010698194389283162,
+          "n_test": 33,
+          "n_diseases": 6
+        },
+        "similarity_top10": {
+          "mrr": 0.8287955050695708,
+          "hits10": 0.8484848484848485,
+          "auprc_disease_mean": 0.8105582326170562,
+          "n_test": 33,
+          "n_diseases": 6
+        },
+        "ensemble_sim_ppr_count": {
+          "mrr": 0.7069057777456043,
+          "hits10": 0.8787878787878788,
+          "auprc_disease_mean": 0.585777989573491,
+          "n_test": 33,
+          "n_diseases": 6
+        },
+        "ensemble_sim_ppr_count_mf": {
+          "mrr": 0.7855569923125557,
+          "hits10": 0.8787878787878788,
+          "auprc_disease_mean": 0.6907076474224519,
+          "n_test": 33,
+          "n_diseases": 6
+        }
+      },
+      "314": {
+        "counting": {
+          "mrr": 0.7886296094357226,
+          "hits10": 0.7878787878787878,
+          "auprc_disease_mean": 0.4687053778170874,
+          "n_test": 33,
+          "n_diseases": 6
+        },
+        "degree": {
+          "mrr": 0.0019533703232648613,
+          "hits10": 0.0,
+          "auprc_disease_mean": 0.0048572347660608434,
+          "n_test": 33,
+          "n_diseases": 6
+        },
+        "ppr": {
+          "mrr": 0.18786220242855925,
+          "hits10": 0.3939393939393939,
+          "auprc_disease_mean": 0.4004140303814518,
+          "n_test": 33,
+          "n_diseases": 6
+        },
+        "consensus": {
+          "mrr": 0.004835918200258595,
+          "hits10": 0.0,
+          "auprc_disease_mean": 0.010698194389283162,
+          "n_test": 33,
+          "n_diseases": 6
+        },
+        "similarity_top10": {
+          "mrr": 0.8287955050695708,
+          "hits10": 0.8484848484848485,
+          "auprc_disease_mean": 0.8105582326170562,
+          "n_test": 33,
+          "n_diseases": 6
+        },
+        "ensemble_sim_ppr_count": {
+          "mrr": 0.7069057777456043,
+          "hits10": 0.8787878787878788,
+          "auprc_disease_mean": 0.585777989573491,
+          "n_test": 33,
+          "n_diseases": 6
+        },
+        "ensemble_sim_ppr_count_mf": {
+          "mrr": 0.7855569923125557,
+          "hits10": 0.8787878787878788,
+          "auprc_disease_mean": 0.6907076474224519,
+          "n_test": 33,
+          "n_diseases": 6
+        }
+      }
+    },
+    "anemia": {
+      "42": {
+        "counting": {
+          "mrr": 0.31047660970685176,
+          "hits10": 0.3090909090909091,
+          "auprc_disease_mean": 0.17634464975729902,
+          "n_test": 55,
+          "n_diseases": 11
+        },
+        "degree": {
+          "mrr": 0.0019170460971090811,
+          "hits10": 0.0,
+          "auprc_disease_mean": 0.006980664367015757,
+          "n_test": 55,
+          "n_diseases": 11
+        },
+        "ppr": {
+          "mrr": 0.2828176127526132,
+          "hits10": 0.4727272727272727,
+          "auprc_disease_mean": 0.30333573665983227,
+          "n_test": 55,
+          "n_diseases": 11
+        },
+        "consensus": {
+          "mrr": 0.002710420220667501,
+          "hits10": 0.0,
+          "auprc_disease_mean": 0.007646531776966811,
+          "n_test": 55,
+          "n_diseases": 11
+        },
+        "similarity_top10": {
+          "mrr": 0.21918339754300378,
+          "hits10": 0.5636363636363636,
+          "auprc_disease_mean": 0.27537845051054044,
+          "n_test": 55,
+          "n_diseases": 11
+        },
+        "ensemble_sim_ppr_count": {
+          "mrr": 0.29098443819310776,
+          "hits10": 0.41818181818181815,
+          "auprc_disease_mean": 0.2614380547844149,
+          "n_test": 55,
+          "n_diseases": 11
+        },
+        "ensemble_sim_ppr_count_mf": {
+          "mrr": 0.45222480490104655,
+          "hits10": 0.6727272727272727,
+          "auprc_disease_mean": 0.41786830430032834,
+          "n_test": 55,
+          "n_diseases": 11
+        }
+      },
+      "2011": {
+        "counting": {
+          "mrr": 0.31047660970685176,
+          "hits10": 0.3090909090909091,
+          "auprc_disease_mean": 0.17634464975729902,
+          "n_test": 55,
+          "n_diseases": 11
+        },
+        "degree": {
+          "mrr": 0.0019170460971090811,
+          "hits10": 0.0,
+          "auprc_disease_mean": 0.006980664367015757,
+          "n_test": 55,
+          "n_diseases": 11
+        },
+        "ppr": {
+          "mrr": 0.2828176127526132,
+          "hits10": 0.4727272727272727,
+          "auprc_disease_mean": 0.30333573665983227,
+          "n_test": 55,
+          "n_diseases": 11
+        },
+        "consensus": {
+          "mrr": 0.002710420220667501,
+          "hits10": 0.0,
+          "auprc_disease_mean": 0.007646531776966811,
+          "n_test": 55,
+          "n_diseases": 11
+        },
+        "similarity_top10": {
+          "mrr": 0.21918339754300378,
+          "hits10": 0.5636363636363636,
+          "auprc_disease_mean": 0.27537845051054044,
+          "n_test": 55,
+          "n_diseases": 11
+        },
+        "ensemble_sim_ppr_count": {
+          "mrr": 0.29098443819310776,
+          "hits10": 0.41818181818181815,
+          "auprc_disease_mean": 0.2614380547844149,
+          "n_test": 55,
+          "n_diseases": 11
+        },
+        "ensemble_sim_ppr_count_mf": {
+          "mrr": 0.45222480490104655,
+          "hits10": 0.6727272727272727,
+          "auprc_disease_mean": 0.41786830430032834,
+          "n_test": 55,
+          "n_diseases": 11
+        }
+      },
+      "14": {
+        "counting": {
+          "mrr": 0.31047660970685176,
+          "hits10": 0.3090909090909091,
+          "auprc_disease_mean": 0.17634464975729902,
+          "n_test": 55,
+          "n_diseases": 11
+        },
+        "degree": {
+          "mrr": 0.0019170460971090811,
+          "hits10": 0.0,
+          "auprc_disease_mean": 0.006980664367015757,
+          "n_test": 55,
+          "n_diseases": 11
+        },
+        "ppr": {
+          "mrr": 0.2828176127526132,
+          "hits10": 0.4727272727272727,
+          "auprc_disease_mean": 0.30333573665983227,
+          "n_test": 55,
+          "n_diseases": 11
+        },
+        "consensus": {
+          "mrr": 0.002710420220667501,
+          "hits10": 0.0,
+          "auprc_disease_mean": 0.007646531776966811,
+          "n_test": 55,
+          "n_diseases": 11
+        },
+        "similarity_top10": {
+          "mrr": 0.21918339754300378,
+          "hits10": 0.5636363636363636,
+          "auprc_disease_mean": 0.27537845051054044,
+          "n_test": 55,
+          "n_diseases": 11
+        },
+        "ensemble_sim_ppr_count": {
+          "mrr": 0.29098443819310776,
+          "hits10": 0.41818181818181815,
+          "auprc_disease_mean": 0.2614380547844149,
+          "n_test": 55,
+          "n_diseases": 11
+        },
+        "ensemble_sim_ppr_count_mf": {
+          "mrr": 0.45222480490104655,
+          "hits10": 0.6727272727272727,
+          "auprc_disease_mean": 0.41786830430032834,
+          "n_test": 55,
+          "n_diseases": 11
+        }
+      },
+      "88": {
+        "counting": {
+          "mrr": 0.31047660970685176,
+          "hits10": 0.3090909090909091,
+          "auprc_disease_mean": 0.17634464975729902,
+          "n_test": 55,
+          "n_diseases": 11
+        },
+        "degree": {
+          "mrr": 0.0019170460971090811,
+          "hits10": 0.0,
+          "auprc_disease_mean": 0.006980664367015757,
+          "n_test": 55,
+          "n_diseases": 11
+        },
+        "ppr": {
+          "mrr": 0.2828176127526132,
+          "hits10": 0.4727272727272727,
+          "auprc_disease_mean": 0.30333573665983227,
+          "n_test": 55,
+          "n_diseases": 11
+        },
+        "consensus": {
+          "mrr": 0.002710420220667501,
+          "hits10": 0.0,
+          "auprc_disease_mean": 0.007646531776966811,
+          "n_test": 55,
+          "n_diseases": 11
+        },
+        "similarity_top10": {
+          "mrr": 0.21918339754300378,
+          "hits10": 0.5636363636363636,
+          "auprc_disease_mean": 0.27537845051054044,
+          "n_test": 55,
+          "n_diseases": 11
+        },
+        "ensemble_sim_ppr_count": {
+          "mrr": 0.29098443819310776,
+          "hits10": 0.41818181818181815,
+          "auprc_disease_mean": 0.2614380547844149,
+          "n_test": 55,
+          "n_diseases": 11
+        },
+        "ensemble_sim_ppr_count_mf": {
+          "mrr": 0.45222480490104655,
+          "hits10": 0.6727272727272727,
+          "auprc_disease_mean": 0.41786830430032834,
+          "n_test": 55,
+          "n_diseases": 11
+        }
+      },
+      "314": {
+        "counting": {
+          "mrr": 0.31047660970685176,
+          "hits10": 0.3090909090909091,
+          "auprc_disease_mean": 0.17634464975729902,
+          "n_test": 55,
+          "n_diseases": 11
+        },
+        "degree": {
+          "mrr": 0.0019170460971090811,
+          "hits10": 0.0,
+          "auprc_disease_mean": 0.006980664367015757,
+          "n_test": 55,
+          "n_diseases": 11
+        },
+        "ppr": {
+          "mrr": 0.2828176127526132,
+          "hits10": 0.4727272727272727,
+          "auprc_disease_mean": 0.30333573665983227,
+          "n_test": 55,
+          "n_diseases": 11
+        },
+        "consensus": {
+          "mrr": 0.002710420220667501,
+          "hits10": 0.0,
+          "auprc_disease_mean": 0.007646531776966811,
+          "n_test": 55,
+          "n_diseases": 11
+        },
+        "similarity_top10": {
+          "mrr": 0.21918339754300378,
+          "hits10": 0.5636363636363636,
+          "auprc_disease_mean": 0.27537845051054044,
+          "n_test": 55,
+          "n_diseases": 11
+        },
+        "ensemble_sim_ppr_count": {
+          "mrr": 0.29098443819310776,
+          "hits10": 0.41818181818181815,
+          "auprc_disease_mean": 0.2614380547844149,
+          "n_test": 55,
+          "n_diseases": 11
+        },
+        "ensemble_sim_ppr_count_mf": {
+          "mrr": 0.45222480490104655,
+          "hits10": 0.6727272727272727,
+          "auprc_disease_mean": 0.41786830430032834,
+          "n_test": 55,
+          "n_diseases": 11
+        }
+      }
+    },
+    "cardiovascular": {
+      "42": {
+        "counting": {
+          "mrr": 0.03181798792482302,
+          "hits10": 0.029801324503311258,
+          "auprc_disease_mean": 0.02787575596807586,
+          "n_test": 302,
+          "n_diseases": 43
+        },
+        "degree": {
+          "mrr": 0.007134203013978852,
+          "hits10": 0.0033112582781456954,
+          "auprc_disease_mean": 0.00913963666598246,
+          "n_test": 302,
+          "n_diseases": 43
+        },
+        "ppr": {
+          "mrr": 0.03844189741499466,
+          "hits10": 0.056291390728476824,
+          "auprc_disease_mean": 0.04428395991561822,
+          "n_test": 302,
+          "n_diseases": 43
+        },
+        "consensus": {
+          "mrr": 0.01044626307607158,
+          "hits10": 0.013245033112582781,
+          "auprc_disease_mean": 0.020903399015365143,
+          "n_test": 302,
+          "n_diseases": 43
+        },
+        "similarity_top10": {
+          "mrr": 0.38489348723704037,
+          "hits10": 0.4304635761589404,
+          "auprc_disease_mean": 0.1859887587976571,
+          "n_test": 302,
+          "n_diseases": 43
+        },
+        "ensemble_sim_ppr_count": {
+          "mrr": 0.05109768731461624,
+          "hits10": 0.0695364238410596,
+          "auprc_disease_mean": 0.07709289410303997,
+          "n_test": 302,
+          "n_diseases": 43
+        },
+        "ensemble_sim_ppr_count_mf": {
+          "mrr": 0.048323211076870244,
+          "hits10": 0.08278145695364239,
+          "auprc_disease_mean": 0.07938544554885389,
+          "n_test": 302,
+          "n_diseases": 43
+        }
+      },
+      "2011": {
+        "counting": {
+          "mrr": 0.03181798792482302,
+          "hits10": 0.029801324503311258,
+          "auprc_disease_mean": 0.02787575596807586,
+          "n_test": 302,
+          "n_diseases": 43
+        },
+        "degree": {
+          "mrr": 0.007134203013978852,
+          "hits10": 0.0033112582781456954,
+          "auprc_disease_mean": 0.00913963666598246,
+          "n_test": 302,
+          "n_diseases": 43
+        },
+        "ppr": {
+          "mrr": 0.03844189741499466,
+          "hits10": 0.056291390728476824,
+          "auprc_disease_mean": 0.04428395991561822,
+          "n_test": 302,
+          "n_diseases": 43
+        },
+        "consensus": {
+          "mrr": 0.01044626307607158,
+          "hits10": 0.013245033112582781,
+          "auprc_disease_mean": 0.020903399015365143,
+          "n_test": 302,
+          "n_diseases": 43
+        },
+        "similarity_top10": {
+          "mrr": 0.38489348723704037,
+          "hits10": 0.4304635761589404,
+          "auprc_disease_mean": 0.1859887587976571,
+          "n_test": 302,
+          "n_diseases": 43
+        },
+        "ensemble_sim_ppr_count": {
+          "mrr": 0.05109768731461624,
+          "hits10": 0.0695364238410596,
+          "auprc_disease_mean": 0.07709289410303997,
+          "n_test": 302,
+          "n_diseases": 43
+        },
+        "ensemble_sim_ppr_count_mf": {
+          "mrr": 0.048323211076870244,
+          "hits10": 0.08278145695364239,
+          "auprc_disease_mean": 0.07938544554885389,
+          "n_test": 302,
+          "n_diseases": 43
+        }
+      },
+      "14": {
+        "counting": {
+          "mrr": 0.03181798792482302,
+          "hits10": 0.029801324503311258,
+          "auprc_disease_mean": 0.02787575596807586,
+          "n_test": 302,
+          "n_diseases": 43
+        },
+        "degree": {
+          "mrr": 0.007134203013978852,
+          "hits10": 0.0033112582781456954,
+          "auprc_disease_mean": 0.00913963666598246,
+          "n_test": 302,
+          "n_diseases": 43
+        },
+        "ppr": {
+          "mrr": 0.03844189741499466,
+          "hits10": 0.056291390728476824,
+          "auprc_disease_mean": 0.04428395991561822,
+          "n_test": 302,
+          "n_diseases": 43
+        },
+        "consensus": {
+          "mrr": 0.01044626307607158,
+          "hits10": 0.013245033112582781,
+          "auprc_disease_mean": 0.020903399015365143,
+          "n_test": 302,
+          "n_diseases": 43
+        },
+        "similarity_top10": {
+          "mrr": 0.38489348723704037,
+          "hits10": 0.4304635761589404,
+          "auprc_disease_mean": 0.1859887587976571,
+          "n_test": 302,
+          "n_diseases": 43
+        },
+        "ensemble_sim_ppr_count": {
+          "mrr": 0.05109768731461624,
+          "hits10": 0.0695364238410596,
+          "auprc_disease_mean": 0.07709289410303997,
+          "n_test": 302,
+          "n_diseases": 43
+        },
+        "ensemble_sim_ppr_count_mf": {
+          "mrr": 0.048323211076870244,
+          "hits10": 0.08278145695364239,
+          "auprc_disease_mean": 0.07938544554885389,
+          "n_test": 302,
+          "n_diseases": 43
+        }
+      },
+      "88": {
+        "counting": {
+          "mrr": 0.03181798792482302,
+          "hits10": 0.029801324503311258,
+          "auprc_disease_mean": 0.02787575596807586,
+          "n_test": 302,
+          "n_diseases": 43
+        },
+        "degree": {
+          "mrr": 0.007134203013978852,
+          "hits10": 0.0033112582781456954,
+          "auprc_disease_mean": 0.00913963666598246,
+          "n_test": 302,
+          "n_diseases": 43
+        },
+        "ppr": {
+          "mrr": 0.03844189741499466,
+          "hits10": 0.056291390728476824,
+          "auprc_disease_mean": 0.04428395991561822,
+          "n_test": 302,
+          "n_diseases": 43
+        },
+        "consensus": {
+          "mrr": 0.01044626307607158,
+          "hits10": 0.013245033112582781,
+          "auprc_disease_mean": 0.020903399015365143,
+          "n_test": 302,
+          "n_diseases": 43
+        },
+        "similarity_top10": {
+          "mrr": 0.38489348723704037,
+          "hits10": 0.4304635761589404,
+          "auprc_disease_mean": 0.1859887587976571,
+          "n_test": 302,
+          "n_diseases": 43
+        },
+        "ensemble_sim_ppr_count": {
+          "mrr": 0.05109768731461624,
+          "hits10": 0.0695364238410596,
+          "auprc_disease_mean": 0.07709289410303997,
+          "n_test": 302,
+          "n_diseases": 43
+        },
+        "ensemble_sim_ppr_count_mf": {
+          "mrr": 0.048323211076870244,
+          "hits10": 0.08278145695364239,
+          "auprc_disease_mean": 0.07938544554885389,
+          "n_test": 302,
+          "n_diseases": 43
+        }
+      },
+      "314": {
+        "counting": {
+          "mrr": 0.03181798792482302,
+          "hits10": 0.029801324503311258,
+          "auprc_disease_mean": 0.02787575596807586,
+          "n_test": 302,
+          "n_diseases": 43
+        },
+        "degree": {
+          "mrr": 0.007134203013978852,
+          "hits10": 0.0033112582781456954,
+          "auprc_disease_mean": 0.00913963666598246,
+          "n_test": 302,
+          "n_diseases": 43
+        },
+        "ppr": {
+          "mrr": 0.03844189741499466,
+          "hits10": 0.056291390728476824,
+          "auprc_disease_mean": 0.04428395991561822,
+          "n_test": 302,
+          "n_diseases": 43
+        },
+        "consensus": {
+          "mrr": 0.01044626307607158,
+          "hits10": 0.013245033112582781,
+          "auprc_disease_mean": 0.020903399015365143,
+          "n_test": 302,
+          "n_diseases": 43
+        },
+        "similarity_top10": {
+          "mrr": 0.38489348723704037,
+          "hits10": 0.4304635761589404,
+          "auprc_disease_mean": 0.1859887587976571,
+          "n_test": 302,
+          "n_diseases": 43
+        },
+        "ensemble_sim_ppr_count": {
+          "mrr": 0.05109768731461624,
+          "hits10": 0.0695364238410596,
+          "auprc_disease_mean": 0.07709289410303997,
+          "n_test": 302,
+          "n_diseases": 43
+        },
+        "ensemble_sim_ppr_count_mf": {
+          "mrr": 0.048323211076870244,
+          "hits10": 0.08278145695364239,
+          "auprc_disease_mean": 0.07938544554885389,
+          "n_test": 302,
+          "n_diseases": 43
+        }
+      }
+    },
+    "cell_proliferation": {
+      "42": {
+        "counting": {
+          "mrr": 0.1080599548349778,
+          "hits10": 0.12941176470588237,
+          "auprc_disease_mean": 0.06083920954006697,
+          "n_test": 850,
+          "n_diseases": 156
+        },
+        "degree": {
+          "mrr": 0.0019393819202762831,
+          "hits10": 0.0,
+          "auprc_disease_mean": 0.004582735730260414,
+          "n_test": 850,
+          "n_diseases": 156
+        },
+        "ppr": {
+          "mrr": 0.13192920300365601,
+          "hits10": 0.26941176470588235,
+          "auprc_disease_mean": 0.23805568695141835,
+          "n_test": 850,
+          "n_diseases": 156
+        },
+        "consensus": {
+          "mrr": 0.008434400906778338,
+          "hits10": 0.007058823529411765,
+          "auprc_disease_mean": 0.03202015011217071,
+          "n_test": 850,
+          "n_diseases": 156
+        },
+        "similarity_top10": {
+          "mrr": 0.46183146749897613,
+          "hits10": 0.5929411764705882,
+          "auprc_disease_mean": 0.4179645890817149,
+          "n_test": 850,
+          "n_diseases": 156
+        },
+        "ensemble_sim_ppr_count": {
+          "mrr": 0.39957424838493033,
+          "hits10": 0.4988235294117647,
+          "auprc_disease_mean": 0.3312041405825893,
+          "n_test": 850,
+          "n_diseases": 156
+        },
+        "ensemble_sim_ppr_count_mf": {
+          "mrr": 0.4223074398316899,
+          "hits10": 0.5505882352941176,
+          "auprc_disease_mean": 0.35944604471393216,
+          "n_test": 850,
+          "n_diseases": 156
+        }
+      },
+      "2011": {
+        "counting": {
+          "mrr": 0.1080599548349778,
+          "hits10": 0.12941176470588237,
+          "auprc_disease_mean": 0.06083920954006697,
+          "n_test": 850,
+          "n_diseases": 156
+        },
+        "degree": {
+          "mrr": 0.0019393819202762831,
+          "hits10": 0.0,
+          "auprc_disease_mean": 0.004582735730260414,
+          "n_test": 850,
+          "n_diseases": 156
+        },
+        "ppr": {
+          "mrr": 0.13192920300365601,
+          "hits10": 0.26941176470588235,
+          "auprc_disease_mean": 0.23805568695141835,
+          "n_test": 850,
+          "n_diseases": 156
+        },
+        "consensus": {
+          "mrr": 0.008434400906778338,
+          "hits10": 0.007058823529411765,
+          "auprc_disease_mean": 0.03202015011217071,
+          "n_test": 850,
+          "n_diseases": 156
+        },
+        "similarity_top10": {
+          "mrr": 0.46183146749897613,
+          "hits10": 0.5929411764705882,
+          "auprc_disease_mean": 0.4179645890817149,
+          "n_test": 850,
+          "n_diseases": 156
+        },
+        "ensemble_sim_ppr_count": {
+          "mrr": 0.39957424838493033,
+          "hits10": 0.4988235294117647,
+          "auprc_disease_mean": 0.3312041405825893,
+          "n_test": 850,
+          "n_diseases": 156
+        },
+        "ensemble_sim_ppr_count_mf": {
+          "mrr": 0.4223074398316899,
+          "hits10": 0.5505882352941176,
+          "auprc_disease_mean": 0.35944604471393216,
+          "n_test": 850,
+          "n_diseases": 156
+        }
+      },
+      "14": {
+        "counting": {
+          "mrr": 0.1080599548349778,
+          "hits10": 0.12941176470588237,
+          "auprc_disease_mean": 0.06083920954006697,
+          "n_test": 850,
+          "n_diseases": 156
+        },
+        "degree": {
+          "mrr": 0.0019393819202762831,
+          "hits10": 0.0,
+          "auprc_disease_mean": 0.004582735730260414,
+          "n_test": 850,
+          "n_diseases": 156
+        },
+        "ppr": {
+          "mrr": 0.13192920300365601,
+          "hits10": 0.26941176470588235,
+          "auprc_disease_mean": 0.23805568695141835,
+          "n_test": 850,
+          "n_diseases": 156
+        },
+        "consensus": {
+          "mrr": 0.008434400906778338,
+          "hits10": 0.007058823529411765,
+          "auprc_disease_mean": 0.03202015011217071,
+          "n_test": 850,
+          "n_diseases": 156
+        },
+        "similarity_top10": {
+          "mrr": 0.46183146749897613,
+          "hits10": 0.5929411764705882,
+          "auprc_disease_mean": 0.4179645890817149,
+          "n_test": 850,
+          "n_diseases": 156
+        },
+        "ensemble_sim_ppr_count": {
+          "mrr": 0.39957424838493033,
+          "hits10": 0.4988235294117647,
+          "auprc_disease_mean": 0.3312041405825893,
+          "n_test": 850,
+          "n_diseases": 156
+        },
+        "ensemble_sim_ppr_count_mf": {
+          "mrr": 0.4223074398316899,
+          "hits10": 0.5505882352941176,
+          "auprc_disease_mean": 0.35944604471393216,
+          "n_test": 850,
+          "n_diseases": 156
+        }
+      },
+      "88": {
+        "counting": {
+          "mrr": 0.1080599548349778,
+          "hits10": 0.12941176470588237,
+          "auprc_disease_mean": 0.06083920954006697,
+          "n_test": 850,
+          "n_diseases": 156
+        },
+        "degree": {
+          "mrr": 0.0019393819202762831,
+          "hits10": 0.0,
+          "auprc_disease_mean": 0.004582735730260414,
+          "n_test": 850,
+          "n_diseases": 156
+        },
+        "ppr": {
+          "mrr": 0.13192920300365601,
+          "hits10": 0.26941176470588235,
+          "auprc_disease_mean": 0.23805568695141835,
+          "n_test": 850,
+          "n_diseases": 156
+        },
+        "consensus": {
+          "mrr": 0.008434400906778338,
+          "hits10": 0.007058823529411765,
+          "auprc_disease_mean": 0.03202015011217071,
+          "n_test": 850,
+          "n_diseases": 156
+        },
+        "similarity_top10": {
+          "mrr": 0.46183146749897613,
+          "hits10": 0.5929411764705882,
+          "auprc_disease_mean": 0.4179645890817149,
+          "n_test": 850,
+          "n_diseases": 156
+        },
+        "ensemble_sim_ppr_count": {
+          "mrr": 0.39957424838493033,
+          "hits10": 0.4988235294117647,
+          "auprc_disease_mean": 0.3312041405825893,
+          "n_test": 850,
+          "n_diseases": 156
+        },
+        "ensemble_sim_ppr_count_mf": {
+          "mrr": 0.4223074398316899,
+          "hits10": 0.5505882352941176,
+          "auprc_disease_mean": 0.35944604471393216,
+          "n_test": 850,
+          "n_diseases": 156
+        }
+      },
+      "314": {
+        "counting": {
+          "mrr": 0.1080599548349778,
+          "hits10": 0.12941176470588237,
+          "auprc_disease_mean": 0.06083920954006697,
+          "n_test": 850,
+          "n_diseases": 156
+        },
+        "degree": {
+          "mrr": 0.0019393819202762831,
+          "hits10": 0.0,
+          "auprc_disease_mean": 0.004582735730260414,
+          "n_test": 850,
+          "n_diseases": 156
+        },
+        "ppr": {
+          "mrr": 0.13192920300365601,
+          "hits10": 0.26941176470588235,
+          "auprc_disease_mean": 0.23805568695141835,
+          "n_test": 850,
+          "n_diseases": 156
+        },
+        "consensus": {
+          "mrr": 0.008434400906778338,
+          "hits10": 0.007058823529411765,
+          "auprc_disease_mean": 0.03202015011217071,
+          "n_test": 850,
+          "n_diseases": 156
+        },
+        "similarity_top10": {
+          "mrr": 0.46183146749897613,
+          "hits10": 0.5929411764705882,
+          "auprc_disease_mean": 0.4179645890817149,
+          "n_test": 850,
+          "n_diseases": 156
+        },
+        "ensemble_sim_ppr_count": {
+          "mrr": 0.39957424838493033,
+          "hits10": 0.4988235294117647,
+          "auprc_disease_mean": 0.3312041405825893,
+          "n_test": 850,
+          "n_diseases": 156
+        },
+        "ensemble_sim_ppr_count_mf": {
+          "mrr": 0.4223074398316899,
+          "hits10": 0.5505882352941176,
+          "auprc_disease_mean": 0.35944604471393216,
+          "n_test": 850,
+          "n_diseases": 156
+        }
+      }
+    },
+    "mental_health": {
+      "42": {
+        "counting": {
+          "mrr": 0.0013034726196957758,
+          "hits10": 0.0,
+          "auprc_disease_mean": 0.0030726697688571837,
+          "n_test": 210,
+          "n_diseases": 33
+        },
+        "degree": {
+          "mrr": 0.028503138982964457,
+          "hits10": 0.07142857142857142,
+          "auprc_disease_mean": 0.042699205961497434,
+          "n_test": 210,
+          "n_diseases": 33
+        },
+        "ppr": {
+          "mrr": 0.0787814463282507,
+          "hits10": 0.14285714285714285,
+          "auprc_disease_mean": 0.11666828815662476,
+          "n_test": 210,
+          "n_diseases": 33
+        },
+        "consensus": {
+          "mrr": 0.04602438544976787,
+          "hits10": 0.10476190476190476,
+          "auprc_disease_mean": 0.07152742814265144,
+          "n_test": 210,
+          "n_diseases": 33
+        },
+        "similarity_top10": {
+          "mrr": 0.13439087572328498,
+          "hits10": 0.20476190476190476,
+          "auprc_disease_mean": 0.18985818670235244,
+          "n_test": 210,
+          "n_diseases": 33
+        },
+        "ensemble_sim_ppr_count": {
+          "mrr": 0.041820215627085794,
+          "hits10": 0.09047619047619047,
+          "auprc_disease_mean": 0.07257958948608348,
+          "n_test": 210,
+          "n_diseases": 33
+        },
+        "ensemble_sim_ppr_count_mf": {
+          "mrr": 0.05911359134711512,
+          "hits10": 0.10476190476190476,
+          "auprc_disease_mean": 0.09160091323245477,
+          "n_test": 210,
+          "n_diseases": 33
+        }
+      },
+      "2011": {
+        "counting": {
+          "mrr": 0.0013034726196957758,
+          "hits10": 0.0,
+          "auprc_disease_mean": 0.0030726697688571837,
+          "n_test": 210,
+          "n_diseases": 33
+        },
+        "degree": {
+          "mrr": 0.028503138982964457,
+          "hits10": 0.07142857142857142,
+          "auprc_disease_mean": 0.042699205961497434,
+          "n_test": 210,
+          "n_diseases": 33
+        },
+        "ppr": {
+          "mrr": 0.0787814463282507,
+          "hits10": 0.14285714285714285,
+          "auprc_disease_mean": 0.11666828815662476,
+          "n_test": 210,
+          "n_diseases": 33
+        },
+        "consensus": {
+          "mrr": 0.04602438544976787,
+          "hits10": 0.10476190476190476,
+          "auprc_disease_mean": 0.07152742814265144,
+          "n_test": 210,
+          "n_diseases": 33
+        },
+        "similarity_top10": {
+          "mrr": 0.13439087572328498,
+          "hits10": 0.20476190476190476,
+          "auprc_disease_mean": 0.18985818670235244,
+          "n_test": 210,
+          "n_diseases": 33
+        },
+        "ensemble_sim_ppr_count": {
+          "mrr": 0.041820215627085794,
+          "hits10": 0.09047619047619047,
+          "auprc_disease_mean": 0.07257958948608348,
+          "n_test": 210,
+          "n_diseases": 33
+        },
+        "ensemble_sim_ppr_count_mf": {
+          "mrr": 0.05911359134711512,
+          "hits10": 0.10476190476190476,
+          "auprc_disease_mean": 0.09160091323245477,
+          "n_test": 210,
+          "n_diseases": 33
+        }
+      },
+      "14": {
+        "counting": {
+          "mrr": 0.0013034726196957758,
+          "hits10": 0.0,
+          "auprc_disease_mean": 0.0030726697688571837,
+          "n_test": 210,
+          "n_diseases": 33
+        },
+        "degree": {
+          "mrr": 0.028503138982964457,
+          "hits10": 0.07142857142857142,
+          "auprc_disease_mean": 0.042699205961497434,
+          "n_test": 210,
+          "n_diseases": 33
+        },
+        "ppr": {
+          "mrr": 0.0787814463282507,
+          "hits10": 0.14285714285714285,
+          "auprc_disease_mean": 0.11666828815662476,
+          "n_test": 210,
+          "n_diseases": 33
+        },
+        "consensus": {
+          "mrr": 0.04602438544976787,
+          "hits10": 0.10476190476190476,
+          "auprc_disease_mean": 0.07152742814265144,
+          "n_test": 210,
+          "n_diseases": 33
+        },
+        "similarity_top10": {
+          "mrr": 0.13439087572328498,
+          "hits10": 0.20476190476190476,
+          "auprc_disease_mean": 0.18985818670235244,
+          "n_test": 210,
+          "n_diseases": 33
+        },
+        "ensemble_sim_ppr_count": {
+          "mrr": 0.041820215627085794,
+          "hits10": 0.09047619047619047,
+          "auprc_disease_mean": 0.07257958948608348,
+          "n_test": 210,
+          "n_diseases": 33
+        },
+        "ensemble_sim_ppr_count_mf": {
+          "mrr": 0.05911359134711512,
+          "hits10": 0.10476190476190476,
+          "auprc_disease_mean": 0.09160091323245477,
+          "n_test": 210,
+          "n_diseases": 33
+        }
+      },
+      "88": {
+        "counting": {
+          "mrr": 0.0013034726196957758,
+          "hits10": 0.0,
+          "auprc_disease_mean": 0.0030726697688571837,
+          "n_test": 210,
+          "n_diseases": 33
+        },
+        "degree": {
+          "mrr": 0.028503138982964457,
+          "hits10": 0.07142857142857142,
+          "auprc_disease_mean": 0.042699205961497434,
+          "n_test": 210,
+          "n_diseases": 33
+        },
+        "ppr": {
+          "mrr": 0.0787814463282507,
+          "hits10": 0.14285714285714285,
+          "auprc_disease_mean": 0.11666828815662476,
+          "n_test": 210,
+          "n_diseases": 33
+        },
+        "consensus": {
+          "mrr": 0.04602438544976787,
+          "hits10": 0.10476190476190476,
+          "auprc_disease_mean": 0.07152742814265144,
+          "n_test": 210,
+          "n_diseases": 33
+        },
+        "similarity_top10": {
+          "mrr": 0.13439087572328498,
+          "hits10": 0.20476190476190476,
+          "auprc_disease_mean": 0.18985818670235244,
+          "n_test": 210,
+          "n_diseases": 33
+        },
+        "ensemble_sim_ppr_count": {
+          "mrr": 0.041820215627085794,
+          "hits10": 0.09047619047619047,
+          "auprc_disease_mean": 0.07257958948608348,
+          "n_test": 210,
+          "n_diseases": 33
+        },
+        "ensemble_sim_ppr_count_mf": {
+          "mrr": 0.05911359134711512,
+          "hits10": 0.10476190476190476,
+          "auprc_disease_mean": 0.09160091323245477,
+          "n_test": 210,
+          "n_diseases": 33
+        }
+      },
+      "314": {
+        "counting": {
+          "mrr": 0.0013034726196957758,
+          "hits10": 0.0,
+          "auprc_disease_mean": 0.0030726697688571837,
+          "n_test": 210,
+          "n_diseases": 33
+        },
+        "degree": {
+          "mrr": 0.028503138982964457,
+          "hits10": 0.07142857142857142,
+          "auprc_disease_mean": 0.042699205961497434,
+          "n_test": 210,
+          "n_diseases": 33
+        },
+        "ppr": {
+          "mrr": 0.0787814463282507,
+          "hits10": 0.14285714285714285,
+          "auprc_disease_mean": 0.11666828815662476,
+          "n_test": 210,
+          "n_diseases": 33
+        },
+        "consensus": {
+          "mrr": 0.04602438544976787,
+          "hits10": 0.10476190476190476,
+          "auprc_disease_mean": 0.07152742814265144,
+          "n_test": 210,
+          "n_diseases": 33
+        },
+        "similarity_top10": {
+          "mrr": 0.13439087572328498,
+          "hits10": 0.20476190476190476,
+          "auprc_disease_mean": 0.18985818670235244,
+          "n_test": 210,
+          "n_diseases": 33
+        },
+        "ensemble_sim_ppr_count": {
+          "mrr": 0.041820215627085794,
+          "hits10": 0.09047619047619047,
+          "auprc_disease_mean": 0.07257958948608348,
+          "n_test": 210,
+          "n_diseases": 33
+        },
+        "ensemble_sim_ppr_count_mf": {
+          "mrr": 0.05911359134711512,
+          "hits10": 0.10476190476190476,
+          "auprc_disease_mean": 0.09160091323245477,
+          "n_test": 210,
+          "n_diseases": 33
+        }
+      }
+    }
+  }
+}
