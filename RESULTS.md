@@ -18,6 +18,14 @@ Verification command for all headline rows: `python3 scripts/verify_headline.py`
 | Supplementary Table S2 | 30 withheld cluster members, 29 evaluated | benchmark construction | Mondo IDs | `results/inputs/inputs_groups.csv` |
 | Methods | Multi-epoch: epoch 1 best (0.0195), epochs 2 to 4 lower; second pass mixed | `code/training/` | checkpoints (release archive) | `results/regrade/REGRADE_REPORT.md` |
 
+## Rev71: unpruned primary ensemble and frozen secondary ensemble
+
+Full report: `results/rev71/REPORT.md`. Code: `code/ensemble/rev71_run_unit.py`, `code/ensemble/rev71_aggregate.py`, and the `prune_excluded` flag in `code/ensemble/robust_method.py` (default True is the published construction). Outputs: `results/rev71/rev71_results.json`, per-seed and per-unit CSVs, `units/*.json`.
+
+1. Unpruned ensemble (13 primary units, full 1,431,945-edge background graph in feature construction, five seeds): macro13 MRR 0.022261 +/- 0.002223, micro 0.015024 +/- 0.000591, group6 0.027564 +/- 0.003972, macro Hits@10 0.039608, Hits@100 0.150138, mean rank 3860.6. Published pruned ensemble: macro13 0.022720 +/- 0.001873, micro 0.014626, group6 0.027989. Paired by seed, unpruned minus pruned macro MRR is -0.000459 +/- 0.001929. Unpruned wins 9 of 13 units and 4 of 6 groups against BioPathNet (0.012229), and 8 of 13 units against consensus (0.012066). The realized pruning effect was narrow: excluded diseases have no direct gene edges in the background graph, so only phenotype IDF counts changed for every unit, plus two Gene Ontology ancestor terms and 93 gene-degree subtractions for the three c1_progeria units.
+2. Frozen ensemble (16 secondary units, published construction unchanged): macro MRR 0.022665 +/- 0.001548, micro 0.009294 +/- 0.001033, group 0.017951 +/- 0.001223, macro Hits@10 0.053372, Hits@100 0.185730, mean rank 2947.2. BioPathNet secondary macro 0.015980, micro 0.015961, group 0.022797; consensus macro 0.012872, micro 0.010739, group 0.013236. Ensemble wins 10 of 16 units against each comparator on seed-mean MRR; micro and group favor BioPathNet, driven by small-test-set units in the macro average and by mondo:0018911 in micro/group.
+3. Cluster overlap: all 16 secondary units sit in co-withholding clusters that also contain primary units (see `results/rev71/cluster_overlap.csv`), so the cluster-disjoint secondary subset is empty.
+
 ## Known limits, stated plainly
 
 1. Quick verification recomputes aggregates from released per-unit/per-seed files and validates score vectors. It does not retrain BioPathNet.

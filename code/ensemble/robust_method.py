@@ -271,10 +271,20 @@ def read_pairs(path):
 
 # ---------------------------------------------------------------- features
 class UnitData:
-    def __init__(self, bg, unit, drop_disclosed=False, no_gene_hp=False):
+    def __init__(self, bg, unit, drop_disclosed=False, no_gene_hp=False,
+                 prune_excluded=True):
         self.unit = unit
         self.drop_disclosed = drop_disclosed
         self.no_gene_hp = no_gene_hp
+        # prune_excluded=True is the published construction: background
+        # feature construction drops nodes in the exclusion list (cluster
+        # mates, stripped ancestors, stripped siblings) from term matrices,
+        # gene-degree subtraction, and phenotype IDF counts. The rev71
+        # unpruned arm sets it False so feature construction reads the
+        # exact same background graph as BioPathNet/PageRank; supervision
+        # (train2 eligible diseases), candidate universe, and grading are
+        # unchanged either way.
+        self.prune_excluded = prune_excluded
         en = unit.replace(":", "__") + "_keep_disphe"
         self.export_name = en
         d = EXPORTS / en
@@ -286,7 +296,7 @@ class UnitData:
         excl |= {x["curie"] for x in self.strip["siblings_stripped"]}
         self.exclusions = excl
         self.disclosed = {x["curie"] for x in self.strip["disclosed_band"]}
-        self.drop_nodes = set(excl)
+        self.drop_nodes = set(excl) if prune_excluded else set()
         if drop_disclosed:
             self.drop_nodes |= self.disclosed
         self.drop_nodes.discard(unit)
@@ -435,6 +445,7 @@ class UnitData:
             for h in phes:
                 if h in hp_idx:
                     df[h] += 1
+        self.hp_idf_n_bg = n_bg
         self.hp_idf = np.array(
             [math.log((n_bg + 1.0) / (df.get(t, 0) + 1.0)) + 1.0
              for t in self.hp_terms], dtype=np.float32)

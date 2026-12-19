@@ -1,0 +1,865 @@
+panel,unit,name,cluster,n_test,method,metric,seed_mean,seed_sd,seed_min,seed_max
+unpruned_primary,mondo:0010196,Werner syndrome,c1_progeria,730,ensemble,mrr,0.0048549692007590186,0.000884131005133168,0.003580429723329508,0.005863550759963889
+unpruned_primary,mondo:0010196,Werner syndrome,c1_progeria,730,ensemble,hits10,0.011780821917808219,0.0015618841439714213,0.009589041095890411,0.0136986301369863
+unpruned_primary,mondo:0010196,Werner syndrome,c1_progeria,730,ensemble,hits100,0.04465753424657534,0.0039465370659966924,0.03972602739726028,0.049315068493150684
+unpruned_primary,mondo:0010196,Werner syndrome,c1_progeria,730,ensemble,mean_rank,3629.511506849315,37.03498886543246,3589.519178082192,3677.512328767123
+unpruned_primary,mondo:0010196,Werner syndrome,c1_progeria,730,gbm,mrr,0.008154223298941304,0.002280986442550519,0.005265883646051883,0.011166261135699811
+unpruned_primary,mondo:0010196,Werner syndrome,c1_progeria,730,gbm,hits10,0.00958904109589041,0.003993802667702261,0.00410958904109589,0.0136986301369863
+unpruned_primary,mondo:0010196,Werner syndrome,c1_progeria,730,gbm,hits100,0.09397260273972603,0.015241842241864244,0.0684931506849315,0.1095890410958904
+unpruned_primary,mondo:0010196,Werner syndrome,c1_progeria,730,gbm,mean_rank,2746.335890410959,18.197446881274537,2723.428767123288,2769.0849315068494
+unpruned_primary,mondo:0010196,Werner syndrome,c1_progeria,730,mf_pheno,mrr,0.0018342821362565165,5.618743990372627e-05,0.001771588358097072,0.0019160447069342
+unpruned_primary,mondo:0010196,Werner syndrome,c1_progeria,730,mf_pheno,hits10,0.002465753424657534,0.0006126213636985725,0.0013698630136986301,0.0027397260273972603
+unpruned_primary,mondo:0010196,Werner syndrome,c1_progeria,730,mf_pheno,hits100,0.04191780821917808,0.0020775001216579575,0.03972602739726028,0.043835616438356165
+unpruned_primary,mondo:0010196,Werner syndrome,c1_progeria,730,mf_pheno,mean_rank,6971.31808219178,289.49492279984895,6673.595890410959,7349.5191780821915
+unpruned_primary,mondo:0010196,Werner syndrome,c1_progeria,730,vote_cosine,mrr,0.00274595707022262,0.0,0.00274595707022262,0.00274595707022262
+unpruned_primary,mondo:0010196,Werner syndrome,c1_progeria,730,vote_cosine,hits10,0.0013698630136986301,0.0,0.0013698630136986301,0.0013698630136986301
+unpruned_primary,mondo:0010196,Werner syndrome,c1_progeria,730,vote_cosine,hits100,0.031506849315068496,0.0,0.031506849315068496,0.031506849315068496
+unpruned_primary,mondo:0010196,Werner syndrome,c1_progeria,730,vote_cosine,mean_rank,7122.536986301371,0.0,7122.53698630137,7122.53698630137
+unpruned_primary,mondo:0010196,Werner syndrome,c1_progeria,730,vote_jaccard,mrr,0.001201553306186973,0.0,0.001201553306186973,0.001201553306186973
+unpruned_primary,mondo:0010196,Werner syndrome,c1_progeria,730,vote_jaccard,hits10,0.0,0.0,0.0,0.0
+unpruned_primary,mondo:0010196,Werner syndrome,c1_progeria,730,vote_jaccard,hits100,0.021917808219178082,0.0,0.021917808219178082,0.021917808219178082
+unpruned_primary,mondo:0010196,Werner syndrome,c1_progeria,730,vote_jaccard,mean_rank,7092.101369863014,0.0,7092.101369863014,7092.101369863014
+unpruned_primary,mondo:0010196,Werner syndrome,c1_progeria,730,biopathnet,mrr,0.009060887531681262,0.0,0.009060887531681262,0.009060887531681262
+unpruned_primary,mondo:0010196,Werner syndrome,c1_progeria,730,biopathnet,hits10,0.01141552511415525,0.0,0.01141552511415525,0.01141552511415525
+unpruned_primary,mondo:0010196,Werner syndrome,c1_progeria,730,biopathnet,hits100,0.1,0.0,0.1,0.1
+unpruned_primary,mondo:0010196,Werner syndrome,c1_progeria,730,biopathnet,mean_rank,2590.5374429223743,0.0,2590.5374429223743,2590.5374429223743
+unpruned_primary,mondo:0010196,Werner syndrome,c1_progeria,730,consensus,mrr,0.01598437972070886,0.0,0.01598437972070886,0.01598437972070886
+unpruned_primary,mondo:0010196,Werner syndrome,c1_progeria,730,consensus,hits10,0.03013698630136986,0.0,0.030136986301369864,0.030136986301369864
+unpruned_primary,mondo:0010196,Werner syndrome,c1_progeria,730,consensus,hits100,0.15616438356164383,0.0,0.15616438356164383,0.15616438356164383
+unpruned_primary,mondo:0010196,Werner syndrome,c1_progeria,730,consensus,mean_rank,2337.3931506849317,0.0,2337.3931506849317,2337.3931506849317
+unpruned_primary,mondo:0010196,Werner syndrome,c1_progeria,730,pruned_ensemble,mrr,0.004537192474099916,0.0,0.004537192474099916,0.004537192474099916
+unpruned_primary,mondo:0010196,Werner syndrome,c1_progeria,730,pruned_ensemble,hits10,0.010136986301369864,0.0,0.010136986301369864,0.010136986301369864
+unpruned_primary,mondo:0010196,Werner syndrome,c1_progeria,730,pruned_ensemble,hits100,0.04575342465753425,0.0,0.04575342465753425,0.04575342465753425
+unpruned_primary,mondo:0010196,Werner syndrome,c1_progeria,730,pruned_ensemble,mean_rank,3619.3046575342464,0.0,3619.3046575342464,3619.3046575342464
+unpruned_primary,mondo:0008310,Hutchinson-Gilford progeria syndrome,c1_progeria,394,ensemble,mrr,0.009617012679513053,0.0016234257161013628,0.006716584173377169,0.01046994297800611
+unpruned_primary,mondo:0008310,Hutchinson-Gilford progeria syndrome,c1_progeria,394,ensemble,hits10,0.008629441624365481,0.0013901587753938221,0.007614213197969543,0.01015228426395939
+unpruned_primary,mondo:0008310,Hutchinson-Gilford progeria syndrome,c1_progeria,394,ensemble,hits100,0.0715736040609137,0.004170476326181468,0.06598984771573604,0.07614213197969544
+unpruned_primary,mondo:0008310,Hutchinson-Gilford progeria syndrome,c1_progeria,394,ensemble,mean_rank,3598.584263959391,131.95438794113971,3420.3832487309646,3715.3730964467004
+unpruned_primary,mondo:0008310,Hutchinson-Gilford progeria syndrome,c1_progeria,394,gbm,mrr,0.012610770121293895,0.002544566425687483,0.008974593411291922,0.016000090635516905
+unpruned_primary,mondo:0008310,Hutchinson-Gilford progeria syndrome,c1_progeria,394,gbm,hits10,0.013705583756345178,0.003849175352310433,0.01015228426395939,0.017766497461928935
+unpruned_primary,mondo:0008310,Hutchinson-Gilford progeria syndrome,c1_progeria,394,gbm,hits100,0.10862944162436547,0.009044938924469776,0.09390862944162437,0.116751269035533
+unpruned_primary,mondo:0008310,Hutchinson-Gilford progeria syndrome,c1_progeria,394,gbm,mean_rank,2802.1015228426395,22.470590116551058,2768.5177664974617,2830.6015228426395
+unpruned_primary,mondo:0008310,Hutchinson-Gilford progeria syndrome,c1_progeria,394,mf_pheno,mrr,0.002353508272916283,0.00015146463786984134,0.0021136773557339505,0.002477540956173009
+unpruned_primary,mondo:0008310,Hutchinson-Gilford progeria syndrome,c1_progeria,394,mf_pheno,hits10,0.005583756345177665,0.0021235026054164355,0.0025380710659898475,0.007614213197969543
+unpruned_primary,mondo:0008310,Hutchinson-Gilford progeria syndrome,c1_progeria,394,mf_pheno,hits100,0.03756345177664975,0.003309239799595251,0.03299492385786802,0.04060913705583756
+unpruned_primary,mondo:0008310,Hutchinson-Gilford progeria syndrome,c1_progeria,394,mf_pheno,mean_rank,6679.152791878172,428.32181308034853,6192.916243654822,7082.697969543147
+unpruned_primary,mondo:0008310,Hutchinson-Gilford progeria syndrome,c1_progeria,394,vote_cosine,mrr,0.0016039427367792098,0.0,0.0016039427367792096,0.0016039427367792096
+unpruned_primary,mondo:0008310,Hutchinson-Gilford progeria syndrome,c1_progeria,394,vote_cosine,hits10,0.0025380710659898475,0.0,0.0025380710659898475,0.0025380710659898475
+unpruned_primary,mondo:0008310,Hutchinson-Gilford progeria syndrome,c1_progeria,394,vote_cosine,hits100,0.02030456852791878,0.0,0.02030456852791878,0.02030456852791878
+unpruned_primary,mondo:0008310,Hutchinson-Gilford progeria syndrome,c1_progeria,394,vote_cosine,mean_rank,5771.215736040609,0.0,5771.215736040609,5771.215736040609
+unpruned_primary,mondo:0008310,Hutchinson-Gilford progeria syndrome,c1_progeria,394,vote_jaccard,mrr,0.00126995711893027,0.0,0.00126995711893027,0.00126995711893027
+unpruned_primary,mondo:0008310,Hutchinson-Gilford progeria syndrome,c1_progeria,394,vote_jaccard,hits10,0.0,0.0,0.0,0.0
+unpruned_primary,mondo:0008310,Hutchinson-Gilford progeria syndrome,c1_progeria,394,vote_jaccard,hits100,0.015228426395939087,0.0,0.015228426395939087,0.015228426395939087
+unpruned_primary,mondo:0008310,Hutchinson-Gilford progeria syndrome,c1_progeria,394,vote_jaccard,mean_rank,5824.875634517766,0.0,5824.875634517766,5824.875634517766
+unpruned_primary,mondo:0008310,Hutchinson-Gilford progeria syndrome,c1_progeria,394,biopathnet,mrr,0.017664590989427263,0.0,0.017664590989427263,0.017664590989427263
+unpruned_primary,mondo:0008310,Hutchinson-Gilford progeria syndrome,c1_progeria,394,biopathnet,hits10,0.024534686971235193,0.0,0.024534686971235193,0.024534686971235193
+unpruned_primary,mondo:0008310,Hutchinson-Gilford progeria syndrome,c1_progeria,394,biopathnet,hits100,0.08629441624365483,0.0,0.08629441624365483,0.08629441624365483
+unpruned_primary,mondo:0008310,Hutchinson-Gilford progeria syndrome,c1_progeria,394,biopathnet,mean_rank,2644.195431472081,0.0,2644.195431472081,2644.195431472081
+unpruned_primary,mondo:0008310,Hutchinson-Gilford progeria syndrome,c1_progeria,394,consensus,mrr,0.020005933267583483,0.0,0.020005933267583483,0.020005933267583483
+unpruned_primary,mondo:0008310,Hutchinson-Gilford progeria syndrome,c1_progeria,394,consensus,hits10,0.030456852791878174,0.0,0.030456852791878174,0.030456852791878174
+unpruned_primary,mondo:0008310,Hutchinson-Gilford progeria syndrome,c1_progeria,394,consensus,hits100,0.11928934010152284,0.0,0.11928934010152284,0.11928934010152284
+unpruned_primary,mondo:0008310,Hutchinson-Gilford progeria syndrome,c1_progeria,394,consensus,mean_rank,2094.56345177665,0.0,2094.56345177665,2094.56345177665
+unpruned_primary,mondo:0008310,Hutchinson-Gilford progeria syndrome,c1_progeria,394,pruned_ensemble,mrr,0.009290028944099752,0.0,0.009290028944099752,0.009290028944099752
+unpruned_primary,mondo:0008310,Hutchinson-Gilford progeria syndrome,c1_progeria,394,pruned_ensemble,hits10,0.008629441624365481,0.0,0.008629441624365481,0.008629441624365481
+unpruned_primary,mondo:0008310,Hutchinson-Gilford progeria syndrome,c1_progeria,394,pruned_ensemble,hits100,0.07208121827411168,0.0,0.07208121827411168,0.07208121827411168
+unpruned_primary,mondo:0008310,Hutchinson-Gilford progeria syndrome,c1_progeria,394,pruned_ensemble,mean_rank,3605.7654822335026,0.0,3605.7654822335026,3605.7654822335026
+unpruned_primary,mondo:0011913,Alzheimer disease 3,c2_ad_familial,68,ensemble,mrr,0.0651249056707561,0.016415459971379536,0.05110371760266439,0.09173933804710621
+unpruned_primary,mondo:0011913,Alzheimer disease 3,c2_ad_familial,68,ensemble,hits10,0.10294117647058823,0.014705882352941173,0.08823529411764706,0.11764705882352941
+unpruned_primary,mondo:0011913,Alzheimer disease 3,c2_ad_familial,68,ensemble,hits100,0.36764705882352944,0.014705882352941152,0.35294117647058826,0.38235294117647056
+unpruned_primary,mondo:0011913,Alzheimer disease 3,c2_ad_familial,68,ensemble,mean_rank,1693.6558823529413,48.425166110223834,1638.0294117647059,1763.8823529411766
+unpruned_primary,mondo:0011913,Alzheimer disease 3,c2_ad_familial,68,gbm,mrr,0.03343585027653448,0.008081539565201964,0.023567505494044946,0.04387582253485482
+unpruned_primary,mondo:0011913,Alzheimer disease 3,c2_ad_familial,68,gbm,hits10,0.0823529411764706,0.022302574835445736,0.04411764705882353,0.10294117647058823
+unpruned_primary,mondo:0011913,Alzheimer disease 3,c2_ad_familial,68,gbm,hits100,0.3294117647058824,0.030494766696070184,0.29411764705882354,0.36764705882352944
+unpruned_primary,mondo:0011913,Alzheimer disease 3,c2_ad_familial,68,gbm,mean_rank,1460.820588235294,65.77770411113093,1401.1617647058824,1567.3823529411766
+unpruned_primary,mondo:0011913,Alzheimer disease 3,c2_ad_familial,68,mf_pheno,mrr,0.038950014241573634,0.005511125969078329,0.03560532208431076,0.04868280264983464
+unpruned_primary,mondo:0011913,Alzheimer disease 3,c2_ad_familial,68,mf_pheno,hits10,0.1088235294117647,0.008054743492723032,0.10294117647058823,0.11764705882352941
+unpruned_primary,mondo:0011913,Alzheimer disease 3,c2_ad_familial,68,mf_pheno,hits100,0.3852941176470588,0.01230382391961874,0.36764705882352944,0.39705882352941174
+unpruned_primary,mondo:0011913,Alzheimer disease 3,c2_ad_familial,68,mf_pheno,mean_rank,3695.041176470588,143.23321746290227,3530.1617647058824,3884.235294117647
+unpruned_primary,mondo:0011913,Alzheimer disease 3,c2_ad_familial,68,vote_cosine,mrr,0.061039456724199394,0.0,0.06103945672419939,0.06103945672419939
+unpruned_primary,mondo:0011913,Alzheimer disease 3,c2_ad_familial,68,vote_cosine,hits10,0.10294117647058823,0.0,0.10294117647058823,0.10294117647058823
+unpruned_primary,mondo:0011913,Alzheimer disease 3,c2_ad_familial,68,vote_cosine,hits100,0.29411764705882354,0.0,0.29411764705882354,0.29411764705882354
+unpruned_primary,mondo:0011913,Alzheimer disease 3,c2_ad_familial,68,vote_cosine,mean_rank,2338.205882352941,0.0,2338.205882352941,2338.205882352941
+unpruned_primary,mondo:0011913,Alzheimer disease 3,c2_ad_familial,68,vote_jaccard,mrr,0.059555802797005244,0.0,0.05955580279700524,0.05955580279700524
+unpruned_primary,mondo:0011913,Alzheimer disease 3,c2_ad_familial,68,vote_jaccard,hits10,0.10294117647058823,0.0,0.10294117647058823,0.10294117647058823
+unpruned_primary,mondo:0011913,Alzheimer disease 3,c2_ad_familial,68,vote_jaccard,hits100,0.2647058823529412,0.0,0.2647058823529412,0.2647058823529412
+unpruned_primary,mondo:0011913,Alzheimer disease 3,c2_ad_familial,68,vote_jaccard,mean_rank,2338.9411764705883,0.0,2338.9411764705883,2338.9411764705883
+unpruned_primary,mondo:0011913,Alzheimer disease 3,c2_ad_familial,68,biopathnet,mrr,0.02228414673155156,0.0,0.02228414673155156,0.02228414673155156
+unpruned_primary,mondo:0011913,Alzheimer disease 3,c2_ad_familial,68,biopathnet,hits10,0.04411764705882353,0.0,0.04411764705882353,0.04411764705882353
+unpruned_primary,mondo:0011913,Alzheimer disease 3,c2_ad_familial,68,biopathnet,hits100,0.25,0.0,0.25,0.25
+unpruned_primary,mondo:0011913,Alzheimer disease 3,c2_ad_familial,68,biopathnet,mean_rank,2206.9558823529414,0.0,2206.9558823529414,2206.9558823529414
+unpruned_primary,mondo:0011913,Alzheimer disease 3,c2_ad_familial,68,consensus,mrr,0.023987931829802592,0.0,0.023987931829802592,0.023987931829802592
+unpruned_primary,mondo:0011913,Alzheimer disease 3,c2_ad_familial,68,consensus,hits10,0.08823529411764706,0.0,0.08823529411764706,0.08823529411764706
+unpruned_primary,mondo:0011913,Alzheimer disease 3,c2_ad_familial,68,consensus,hits100,0.25,0.0,0.25,0.25
+unpruned_primary,mondo:0011913,Alzheimer disease 3,c2_ad_familial,68,consensus,mean_rank,1637.2058823529412,0.0,1637.2058823529412,1637.2058823529412
+unpruned_primary,mondo:0011913,Alzheimer disease 3,c2_ad_familial,68,pruned_ensemble,mrr,0.06367283503995011,0.0,0.06367283503995011,0.06367283503995011
+unpruned_primary,mondo:0011913,Alzheimer disease 3,c2_ad_familial,68,pruned_ensemble,hits10,0.09705882352941177,0.0,0.09705882352941177,0.09705882352941177
+unpruned_primary,mondo:0011913,Alzheimer disease 3,c2_ad_familial,68,pruned_ensemble,hits100,0.3764705882352941,0.0,0.3764705882352941,0.3764705882352941
+unpruned_primary,mondo:0011913,Alzheimer disease 3,c2_ad_familial,68,pruned_ensemble,mean_rank,1694.420588235294,0.0,1694.420588235294,1694.420588235294
+unpruned_primary,mondo:0012853,Fontaine progeroid syndrome,c1_progeria,201,ensemble,mrr,0.011312974821566398,0.0017093045032025964,0.009604133022373262,0.013157369268130872
+unpruned_primary,mondo:0012853,Fontaine progeroid syndrome,c1_progeria,201,ensemble,hits10,0.010945273631840797,0.0022249432611938205,0.009950248756218905,0.014925373134328358
+unpruned_primary,mondo:0012853,Fontaine progeroid syndrome,c1_progeria,201,ensemble,hits100,0.08656716417910448,0.007545149695573683,0.07960199004975124,0.0945273631840796
+unpruned_primary,mondo:0012853,Fontaine progeroid syndrome,c1_progeria,201,ensemble,mean_rank,3269.565174129353,226.25501605225196,2924.686567164179,3466.8258706467664
+unpruned_primary,mondo:0012853,Fontaine progeroid syndrome,c1_progeria,201,gbm,mrr,0.010139891189879591,0.0023317547046054193,0.0060926864793006555,0.011967621057611818
+unpruned_primary,mondo:0012853,Fontaine progeroid syndrome,c1_progeria,201,gbm,hits10,0.014925373134328356,0.003517944185007699,0.009950248756218905,0.01990049751243781
+unpruned_primary,mondo:0012853,Fontaine progeroid syndrome,c1_progeria,201,gbm,hits100,0.10547263681592041,0.02641973740766518,0.07462686567164178,0.13432835820895522
+unpruned_primary,mondo:0012853,Fontaine progeroid syndrome,c1_progeria,201,gbm,mean_rank,2159.5990049751244,37.03476749108508,2113.681592039801,2215.0199004975125
+unpruned_primary,mondo:0012853,Fontaine progeroid syndrome,c1_progeria,201,mf_pheno,mrr,0.00565529495300136,0.00011818791970651304,0.0054500704998240845,0.005738012491416394
+unpruned_primary,mondo:0012853,Fontaine progeroid syndrome,c1_progeria,201,mf_pheno,hits10,0.023880597014925377,0.0022249432611938214,0.01990049751243781,0.024875621890547265
+unpruned_primary,mondo:0012853,Fontaine progeroid syndrome,c1_progeria,201,mf_pheno,hits100,0.10248756218905472,0.0027249878482844036,0.09950248756218906,0.1044776119402985
+unpruned_primary,mondo:0012853,Fontaine progeroid syndrome,c1_progeria,201,mf_pheno,mean_rank,8077.309452736318,671.8650568970972,7009.79104477612,8638.487562189055
+unpruned_primary,mondo:0012853,Fontaine progeroid syndrome,c1_progeria,201,vote_cosine,mrr,0.005545156469950589,0.0,0.005545156469950589,0.005545156469950589
+unpruned_primary,mondo:0012853,Fontaine progeroid syndrome,c1_progeria,201,vote_cosine,hits10,0.014925373134328356,0.0,0.014925373134328358,0.014925373134328358
+unpruned_primary,mondo:0012853,Fontaine progeroid syndrome,c1_progeria,201,vote_cosine,hits100,0.03482587064676617,0.0,0.03482587064676617,0.03482587064676617
+unpruned_primary,mondo:0012853,Fontaine progeroid syndrome,c1_progeria,201,vote_cosine,mean_rank,5410.9900497512435,0.0,5410.9900497512435,5410.9900497512435
+unpruned_primary,mondo:0012853,Fontaine progeroid syndrome,c1_progeria,201,vote_jaccard,mrr,0.006255224061699876,0.0,0.006255224061699877,0.006255224061699877
+unpruned_primary,mondo:0012853,Fontaine progeroid syndrome,c1_progeria,201,vote_jaccard,hits10,0.014925373134328356,0.0,0.014925373134328358,0.014925373134328358
+unpruned_primary,mondo:0012853,Fontaine progeroid syndrome,c1_progeria,201,vote_jaccard,hits100,0.03980099502487562,0.0,0.03980099502487562,0.03980099502487562
+unpruned_primary,mondo:0012853,Fontaine progeroid syndrome,c1_progeria,201,vote_jaccard,mean_rank,5352.980099502488,0.0,5352.980099502488,5352.980099502488
+unpruned_primary,mondo:0012853,Fontaine progeroid syndrome,c1_progeria,201,biopathnet,mrr,0.00898843025751948,0.0,0.00898843025751948,0.00898843025751948
+unpruned_primary,mondo:0012853,Fontaine progeroid syndrome,c1_progeria,201,biopathnet,hits10,0.01658374792703151,0.0,0.01658374792703151,0.01658374792703151
+unpruned_primary,mondo:0012853,Fontaine progeroid syndrome,c1_progeria,201,biopathnet,hits100,0.09618573797678276,0.0,0.09618573797678276,0.09618573797678276
+unpruned_primary,mondo:0012853,Fontaine progeroid syndrome,c1_progeria,201,biopathnet,mean_rank,2141.009950248756,0.0,2141.009950248756,2141.009950248756
+unpruned_primary,mondo:0012853,Fontaine progeroid syndrome,c1_progeria,201,consensus,mrr,0.02133521848946908,0.0,0.02133521848946908,0.02133521848946908
+unpruned_primary,mondo:0012853,Fontaine progeroid syndrome,c1_progeria,201,consensus,hits10,0.03482587064676617,0.0,0.03482587064676617,0.03482587064676617
+unpruned_primary,mondo:0012853,Fontaine progeroid syndrome,c1_progeria,201,consensus,hits100,0.15422885572139303,0.0,0.15422885572139303,0.15422885572139303
+unpruned_primary,mondo:0012853,Fontaine progeroid syndrome,c1_progeria,201,consensus,mean_rank,1857.5572139303483,0.0,1857.5572139303483,1857.5572139303483
+unpruned_primary,mondo:0012853,Fontaine progeroid syndrome,c1_progeria,201,pruned_ensemble,mrr,0.00917112369655013,0.0,0.00917112369655013,0.00917112369655013
+unpruned_primary,mondo:0012853,Fontaine progeroid syndrome,c1_progeria,201,pruned_ensemble,hits10,0.012935323383084577,0.0,0.012935323383084577,0.012935323383084577
+unpruned_primary,mondo:0012853,Fontaine progeroid syndrome,c1_progeria,201,pruned_ensemble,hits100,0.08557213930348259,0.0,0.08557213930348259,0.08557213930348259
+unpruned_primary,mondo:0012853,Fontaine progeroid syndrome,c1_progeria,201,pruned_ensemble,mean_rank,3264.1820895522387,0.0,3264.1820895522387,3264.1820895522387
+unpruned_primary,mondo:0014157,mandibular hypoplasia-deafness-progeroid syndrome,c6_singletons,52,ensemble,mrr,0.012328899548871558,0.0026551168459280333,0.009274186028907987,0.014701909910040603
+unpruned_primary,mondo:0014157,mandibular hypoplasia-deafness-progeroid syndrome,c6_singletons,52,ensemble,hits10,0.04230769230769231,0.02106625221173716,0.019230769230769232,0.057692307692307696
+unpruned_primary,mondo:0014157,mandibular hypoplasia-deafness-progeroid syndrome,c6_singletons,52,ensemble,hits100,0.15384615384615385,0.0,0.15384615384615385,0.15384615384615385
+unpruned_primary,mondo:0014157,mandibular hypoplasia-deafness-progeroid syndrome,c6_singletons,52,ensemble,mean_rank,3052.457692307692,82.38773448990267,2924.596153846154,3148.1923076923076
+unpruned_primary,mondo:0014157,mandibular hypoplasia-deafness-progeroid syndrome,c6_singletons,52,gbm,mrr,0.02334049310269361,0.009673716435774209,0.009328544009365312,0.03418968130658041
+unpruned_primary,mondo:0014157,mandibular hypoplasia-deafness-progeroid syndrome,c6_singletons,52,gbm,hits10,0.046153846153846156,0.01053312610586858,0.038461538461538464,0.057692307692307696
+unpruned_primary,mondo:0014157,mandibular hypoplasia-deafness-progeroid syndrome,c6_singletons,52,gbm,hits100,0.12692307692307692,0.029164905554044426,0.09615384615384616,0.15384615384615385
+unpruned_primary,mondo:0014157,mandibular hypoplasia-deafness-progeroid syndrome,c6_singletons,52,gbm,mean_rank,2395.957692307692,83.35354298827517,2295.2884615384614,2461.076923076923
+unpruned_primary,mondo:0014157,mandibular hypoplasia-deafness-progeroid syndrome,c6_singletons,52,mf_pheno,mrr,0.0050055411858334325,0.0010943680323881409,0.003878884130680604,0.006746825841159165
+unpruned_primary,mondo:0014157,mandibular hypoplasia-deafness-progeroid syndrome,c6_singletons,52,mf_pheno,hits10,0.0,0.0,0.0,0.0
+unpruned_primary,mondo:0014157,mandibular hypoplasia-deafness-progeroid syndrome,c6_singletons,52,mf_pheno,hits100,0.15,0.008600261451922275,0.1346153846153846,0.15384615384615385
+unpruned_primary,mondo:0014157,mandibular hypoplasia-deafness-progeroid syndrome,c6_singletons,52,mf_pheno,mean_rank,5144.865384615385,283.4234063956247,4855.0192307692305,5572.7692307692305
+unpruned_primary,mondo:0014157,mandibular hypoplasia-deafness-progeroid syndrome,c6_singletons,52,vote_cosine,mrr,0.0015855215079012379,0.0,0.0015855215079012379,0.0015855215079012379
+unpruned_primary,mondo:0014157,mandibular hypoplasia-deafness-progeroid syndrome,c6_singletons,52,vote_cosine,hits10,0.0,0.0,0.0,0.0
+unpruned_primary,mondo:0014157,mandibular hypoplasia-deafness-progeroid syndrome,c6_singletons,52,vote_cosine,hits100,0.019230769230769232,0.0,0.019230769230769232,0.019230769230769232
+unpruned_primary,mondo:0014157,mandibular hypoplasia-deafness-progeroid syndrome,c6_singletons,52,vote_cosine,mean_rank,4772.903846153846,0.0,4772.903846153846,4772.903846153846
+unpruned_primary,mondo:0014157,mandibular hypoplasia-deafness-progeroid syndrome,c6_singletons,52,vote_jaccard,mrr,0.0011980601586462395,0.0,0.0011980601586462395,0.0011980601586462395
+unpruned_primary,mondo:0014157,mandibular hypoplasia-deafness-progeroid syndrome,c6_singletons,52,vote_jaccard,hits10,0.0,0.0,0.0,0.0
+unpruned_primary,mondo:0014157,mandibular hypoplasia-deafness-progeroid syndrome,c6_singletons,52,vote_jaccard,hits100,0.0,0.0,0.0,0.0
+unpruned_primary,mondo:0014157,mandibular hypoplasia-deafness-progeroid syndrome,c6_singletons,52,vote_jaccard,mean_rank,4820.634615384615,0.0,4820.634615384615,4820.634615384615
+unpruned_primary,mondo:0014157,mandibular hypoplasia-deafness-progeroid syndrome,c6_singletons,52,biopathnet,mrr,0.003563571501619877,0.0,0.003563571501619877,0.003563571501619877
+unpruned_primary,mondo:0014157,mandibular hypoplasia-deafness-progeroid syndrome,c6_singletons,52,biopathnet,hits10,0.012820512820512822,0.0,0.012820512820512822,0.012820512820512822
+unpruned_primary,mondo:0014157,mandibular hypoplasia-deafness-progeroid syndrome,c6_singletons,52,biopathnet,hits100,0.07051282051282051,0.0,0.07051282051282051,0.07051282051282051
+unpruned_primary,mondo:0014157,mandibular hypoplasia-deafness-progeroid syndrome,c6_singletons,52,biopathnet,mean_rank,2986.1025641025644,0.0,2986.1025641025644,2986.1025641025644
+unpruned_primary,mondo:0014157,mandibular hypoplasia-deafness-progeroid syndrome,c6_singletons,52,consensus,mrr,0.012129570815991345,0.0,0.012129570815991345,0.012129570815991345
+unpruned_primary,mondo:0014157,mandibular hypoplasia-deafness-progeroid syndrome,c6_singletons,52,consensus,hits10,0.019230769230769232,0.0,0.019230769230769232,0.019230769230769232
+unpruned_primary,mondo:0014157,mandibular hypoplasia-deafness-progeroid syndrome,c6_singletons,52,consensus,hits100,0.07692307692307693,0.0,0.07692307692307693,0.07692307692307693
+unpruned_primary,mondo:0014157,mandibular hypoplasia-deafness-progeroid syndrome,c6_singletons,52,consensus,mean_rank,3287.653846153846,0.0,3287.653846153846,3287.653846153846
+unpruned_primary,mondo:0014157,mandibular hypoplasia-deafness-progeroid syndrome,c6_singletons,52,pruned_ensemble,mrr,0.011563451445397253,0.0,0.011563451445397253,0.011563451445397253
+unpruned_primary,mondo:0014157,mandibular hypoplasia-deafness-progeroid syndrome,c6_singletons,52,pruned_ensemble,hits10,0.04230769230769231,0.0,0.04230769230769231,0.04230769230769231
+unpruned_primary,mondo:0014157,mandibular hypoplasia-deafness-progeroid syndrome,c6_singletons,52,pruned_ensemble,hits100,0.15384615384615385,0.0,0.15384615384615385,0.15384615384615385
+unpruned_primary,mondo:0014157,mandibular hypoplasia-deafness-progeroid syndrome,c6_singletons,52,pruned_ensemble,mean_rank,3059.6807692307693,0.0,3059.6807692307693,3059.6807692307693
+unpruned_primary,mondo:0957576,parkinson disease 25 autosomal recessive,c3_pd,127,ensemble,mrr,0.035287366247876525,0.00795337673213162,0.026989304023522457,0.04589271973165383
+unpruned_primary,mondo:0957576,parkinson disease 25 autosomal recessive,c3_pd,127,ensemble,hits10,0.05196850393700787,0.0043127760433477645,0.047244094488188976,0.05511811023622047
+unpruned_primary,mondo:0957576,parkinson disease 25 autosomal recessive,c3_pd,127,ensemble,hits100,0.17480314960629922,0.012938328130043295,0.16535433070866143,0.1968503937007874
+unpruned_primary,mondo:0957576,parkinson disease 25 autosomal recessive,c3_pd,127,ensemble,mean_rank,4125.35748031496,178.015363925532,3980.779527559055,4359.149606299213
+unpruned_primary,mondo:0957576,parkinson disease 25 autosomal recessive,c3_pd,127,gbm,mrr,0.012404178510878267,0.004493014310489444,0.006223205048006336,0.017897835581511597
+unpruned_primary,mondo:0957576,parkinson disease 25 autosomal recessive,c3_pd,127,gbm,hits10,0.01732283464566929,0.012938328130043295,0.0,0.031496062992125984
+unpruned_primary,mondo:0957576,parkinson disease 25 autosomal recessive,c3_pd,127,gbm,hits100,0.17480314960629922,0.03265581315484681,0.14173228346456693,0.2283464566929134
+unpruned_primary,mondo:0957576,parkinson disease 25 autosomal recessive,c3_pd,127,gbm,mean_rank,4042.612598425197,85.28522702402736,3934.6220472440946,4146.842519685039
+unpruned_primary,mondo:0957576,parkinson disease 25 autosomal recessive,c3_pd,127,mf_pheno,mrr,0.01916929207404327,0.0018681377541150226,0.016379521989074938,0.02149227214230096
+unpruned_primary,mondo:0957576,parkinson disease 25 autosomal recessive,c3_pd,127,mf_pheno,hits10,0.048818897637795275,0.010266460480634093,0.03937007874015748,0.06299212598425197
+unpruned_primary,mondo:0957576,parkinson disease 25 autosomal recessive,c3_pd,127,mf_pheno,hits100,0.17165354330708663,0.008625552086695533,0.15748031496062992,0.18110236220472442
+unpruned_primary,mondo:0957576,parkinson disease 25 autosomal recessive,c3_pd,127,mf_pheno,mean_rank,6179.56062992126,337.58117742033943,5752.047244094489,6631.055118110236
+unpruned_primary,mondo:0957576,parkinson disease 25 autosomal recessive,c3_pd,127,vote_cosine,mrr,0.03564741790702705,0.0,0.03564741790702705,0.03564741790702705
+unpruned_primary,mondo:0957576,parkinson disease 25 autosomal recessive,c3_pd,127,vote_cosine,hits10,0.047244094488188976,0.0,0.047244094488188976,0.047244094488188976
+unpruned_primary,mondo:0957576,parkinson disease 25 autosomal recessive,c3_pd,127,vote_cosine,hits100,0.2204724409448819,0.0,0.2204724409448819,0.2204724409448819
+unpruned_primary,mondo:0957576,parkinson disease 25 autosomal recessive,c3_pd,127,vote_cosine,mean_rank,5295.96062992126,0.0,5295.96062992126,5295.96062992126
+unpruned_primary,mondo:0957576,parkinson disease 25 autosomal recessive,c3_pd,127,vote_jaccard,mrr,0.02910121323202532,0.0,0.02910121323202532,0.02910121323202532
+unpruned_primary,mondo:0957576,parkinson disease 25 autosomal recessive,c3_pd,127,vote_jaccard,hits10,0.05511811023622047,0.0,0.05511811023622047,0.05511811023622047
+unpruned_primary,mondo:0957576,parkinson disease 25 autosomal recessive,c3_pd,127,vote_jaccard,hits100,0.2204724409448819,0.0,0.2204724409448819,0.2204724409448819
+unpruned_primary,mondo:0957576,parkinson disease 25 autosomal recessive,c3_pd,127,vote_jaccard,mean_rank,5281.165354330708,0.0,5281.165354330708,5281.165354330708
+unpruned_primary,mondo:0957576,parkinson disease 25 autosomal recessive,c3_pd,127,biopathnet,mrr,0.00243183623418646,0.0,0.00243183623418646,0.00243183623418646
+unpruned_primary,mondo:0957576,parkinson disease 25 autosomal recessive,c3_pd,127,biopathnet,hits10,0.005249343832020997,0.0,0.005249343832020997,0.005249343832020997
+unpruned_primary,mondo:0957576,parkinson disease 25 autosomal recessive,c3_pd,127,biopathnet,hits100,0.05249343832020997,0.0,0.05249343832020997,0.05249343832020997
+unpruned_primary,mondo:0957576,parkinson disease 25 autosomal recessive,c3_pd,127,biopathnet,mean_rank,4900.128608923885,0.0,4900.128608923885,4900.128608923885
+unpruned_primary,mondo:0957576,parkinson disease 25 autosomal recessive,c3_pd,127,consensus,mrr,0.0030142329657416272,0.0,0.0030142329657416272,0.0030142329657416272
+unpruned_primary,mondo:0957576,parkinson disease 25 autosomal recessive,c3_pd,127,consensus,hits10,0.007874015748031496,0.0,0.007874015748031496,0.007874015748031496
+unpruned_primary,mondo:0957576,parkinson disease 25 autosomal recessive,c3_pd,127,consensus,hits100,0.05511811023622047,0.0,0.05511811023622047,0.05511811023622047
+unpruned_primary,mondo:0957576,parkinson disease 25 autosomal recessive,c3_pd,127,consensus,mean_rank,5011.212598425197,0.0,5011.212598425197,5011.212598425197
+unpruned_primary,mondo:0957576,parkinson disease 25 autosomal recessive,c3_pd,127,pruned_ensemble,mrr,0.03135023425588539,0.0,0.03135023425588539,0.03135023425588539
+unpruned_primary,mondo:0957576,parkinson disease 25 autosomal recessive,c3_pd,127,pruned_ensemble,hits10,0.05196850393700787,0.0,0.05196850393700787,0.05196850393700787
+unpruned_primary,mondo:0957576,parkinson disease 25 autosomal recessive,c3_pd,127,pruned_ensemble,hits100,0.16692913385826774,0.0,0.16692913385826774,0.16692913385826774
+unpruned_primary,mondo:0957576,parkinson disease 25 autosomal recessive,c3_pd,127,pruned_ensemble,mean_rank,4194.114960629921,0.0,4194.114960629921,4194.114960629921
+unpruned_primary,mondo:0008199,late-onset Parkinson disease,c3_pd,57,ensemble,mrr,0.06478200814683835,0.014398827844800656,0.052621195775228,0.08764863828859897
+unpruned_primary,mondo:0008199,late-onset Parkinson disease,c3_pd,57,ensemble,hits10,0.15789473684210525,0.021486752129677,0.12280701754385964,0.17543859649122806
+unpruned_primary,mondo:0008199,late-onset Parkinson disease,c3_pd,57,ensemble,hits100,0.4912280701754386,0.027739277720775266,0.45614035087719296,0.5263157894736842
+unpruned_primary,mondo:0008199,late-onset Parkinson disease,c3_pd,57,ensemble,mean_rank,2005.8736842105263,63.7381765932509,1911.561403508772,2091.1929824561403
+unpruned_primary,mondo:0008199,late-onset Parkinson disease,c3_pd,57,gbm,mrr,0.05529905715463808,0.008896897333741478,0.04526009233925666,0.06973433636994758
+unpruned_primary,mondo:0008199,late-onset Parkinson disease,c3_pd,57,gbm,hits10,0.13333333333333333,0.020003077633318208,0.10526315789473684,0.15789473684210525
+unpruned_primary,mondo:0008199,late-onset Parkinson disease,c3_pd,57,gbm,hits100,0.4631578947368421,0.040388998011302954,0.42105263157894735,0.5087719298245614
+unpruned_primary,mondo:0008199,late-onset Parkinson disease,c3_pd,57,gbm,mean_rank,1565.856140350877,35.19254167046556,1519.4736842105262,1609.877192982456
+unpruned_primary,mondo:0008199,late-onset Parkinson disease,c3_pd,57,mf_pheno,mrr,0.04071394455799867,0.0008880365654186944,0.03985599394302321,0.041933270352550234
+unpruned_primary,mondo:0008199,late-onset Parkinson disease,c3_pd,57,mf_pheno,hits10,0.1508771929824561,0.00960916767552923,0.14035087719298245,0.15789473684210525
+unpruned_primary,mondo:0008199,late-onset Parkinson disease,c3_pd,57,mf_pheno,hits100,0.4491228070175438,0.03637972167250477,0.38596491228070173,0.47368421052631576
+unpruned_primary,mondo:0008199,late-onset Parkinson disease,c3_pd,57,mf_pheno,mean_rank,3156.694736842105,140.8899377032091,3016.7017543859647,3329.2631578947367
+unpruned_primary,mondo:0008199,late-onset Parkinson disease,c3_pd,57,vote_cosine,mrr,0.038966920060061194,0.0,0.038966920060061194,0.038966920060061194
+unpruned_primary,mondo:0008199,late-onset Parkinson disease,c3_pd,57,vote_cosine,hits10,0.07017543859649122,0.0,0.07017543859649122,0.07017543859649122
+unpruned_primary,mondo:0008199,late-onset Parkinson disease,c3_pd,57,vote_cosine,hits100,0.2631578947368421,0.0,0.2631578947368421,0.2631578947368421
+unpruned_primary,mondo:0008199,late-onset Parkinson disease,c3_pd,57,vote_cosine,mean_rank,3399.526315789474,0.0,3399.5263157894738,3399.5263157894738
+unpruned_primary,mondo:0008199,late-onset Parkinson disease,c3_pd,57,vote_jaccard,mrr,0.03235386209195329,0.0,0.03235386209195329,0.03235386209195329
+unpruned_primary,mondo:0008199,late-onset Parkinson disease,c3_pd,57,vote_jaccard,hits10,0.05263157894736842,0.0,0.05263157894736842,0.05263157894736842
+unpruned_primary,mondo:0008199,late-onset Parkinson disease,c3_pd,57,vote_jaccard,hits100,0.2631578947368421,0.0,0.2631578947368421,0.2631578947368421
+unpruned_primary,mondo:0008199,late-onset Parkinson disease,c3_pd,57,vote_jaccard,mean_rank,3383.98245614035,0.0,3383.9824561403507,3383.9824561403507
+unpruned_primary,mondo:0008199,late-onset Parkinson disease,c3_pd,57,biopathnet,mrr,0.03020675254312451,0.0,0.03020675254312451,0.03020675254312451
+unpruned_primary,mondo:0008199,late-onset Parkinson disease,c3_pd,57,biopathnet,hits10,0.05263157894736842,0.0,0.05263157894736842,0.05263157894736842
+unpruned_primary,mondo:0008199,late-onset Parkinson disease,c3_pd,57,biopathnet,hits100,0.19883040935672514,0.0,0.19883040935672514,0.19883040935672514
+unpruned_primary,mondo:0008199,late-onset Parkinson disease,c3_pd,57,biopathnet,mean_rank,2163.0175438596493,0.0,2163.0175438596493,2163.0175438596493
+unpruned_primary,mondo:0008199,late-onset Parkinson disease,c3_pd,57,consensus,mrr,0.016802340401675157,0.0,0.016802340401675157,0.016802340401675157
+unpruned_primary,mondo:0008199,late-onset Parkinson disease,c3_pd,57,consensus,hits10,0.05263157894736842,0.0,0.05263157894736842,0.05263157894736842
+unpruned_primary,mondo:0008199,late-onset Parkinson disease,c3_pd,57,consensus,hits100,0.19298245614035087,0.0,0.19298245614035087,0.19298245614035087
+unpruned_primary,mondo:0008199,late-onset Parkinson disease,c3_pd,57,consensus,mean_rank,2184.3859649122805,0.0,2184.3859649122805,2184.3859649122805
+unpruned_primary,mondo:0008199,late-onset Parkinson disease,c3_pd,57,pruned_ensemble,mrr,0.08177610250885237,0.0,0.08177610250885237,0.08177610250885237
+unpruned_primary,mondo:0008199,late-onset Parkinson disease,c3_pd,57,pruned_ensemble,hits10,0.16842105263157894,0.0,0.16842105263157894,0.16842105263157894
+unpruned_primary,mondo:0008199,late-onset Parkinson disease,c3_pd,57,pruned_ensemble,hits100,0.4947368421052632,0.0,0.4947368421052632,0.4947368421052632
+unpruned_primary,mondo:0008199,late-onset Parkinson disease,c3_pd,57,pruned_ensemble,mean_rank,1977.2596491228069,0.0,1977.2596491228069,1977.2596491228069
+unpruned_primary,mondo:0007669,renal cysts and diabetes syndrome,c4_mody,258,ensemble,mrr,0.012370847502860794,0.001890430225084868,0.010364151518088999,0.015304643737171296
+unpruned_primary,mondo:0007669,renal cysts and diabetes syndrome,c4_mody,258,ensemble,hits10,0.04263565891472868,0.0047470731449286395,0.03488372093023256,0.046511627906976744
+unpruned_primary,mondo:0007669,renal cysts and diabetes syndrome,c4_mody,258,ensemble,hits100,0.12403100775193798,0.006128445077845701,0.11627906976744186,0.13178294573643412
+unpruned_primary,mondo:0007669,renal cysts and diabetes syndrome,c4_mody,258,ensemble,mean_rank,3841.593023255814,121.49719725643641,3724.6356589147285,3985.4263565891474
+unpruned_primary,mondo:0007669,renal cysts and diabetes syndrome,c4_mody,258,gbm,mrr,0.007922590532197382,0.00308853634970367,0.005645557059193495,0.013119574234892318
+unpruned_primary,mondo:0007669,renal cysts and diabetes syndrome,c4_mody,258,gbm,hits10,0.017829457364341085,0.0064857366397990356,0.011627906976744186,0.027131782945736434
+unpruned_primary,mondo:0007669,renal cysts and diabetes syndrome,c4_mody,258,gbm,hits100,0.08062015503875969,0.012971473279598073,0.05813953488372093,0.08914728682170543
+unpruned_primary,mondo:0007669,renal cysts and diabetes syndrome,c4_mody,258,gbm,mean_rank,3367.9395348837206,33.32296898091496,3333.5581395348836,3408.8565891472867
+unpruned_primary,mondo:0007669,renal cysts and diabetes syndrome,c4_mody,258,mf_pheno,mrr,0.016843725560474653,0.0011685258162095382,0.01585475408279938,0.018535998286363715
+unpruned_primary,mondo:0007669,renal cysts and diabetes syndrome,c4_mody,258,mf_pheno,hits10,0.031007751937984496,0.006128445077845697,0.023255813953488372,0.03875968992248062
+unpruned_primary,mondo:0007669,renal cysts and diabetes syndrome,c4_mody,258,mf_pheno,hits100,0.11705426356589148,0.008838569186815023,0.10465116279069768,0.12790697674418605
+unpruned_primary,mondo:0007669,renal cysts and diabetes syndrome,c4_mody,258,mf_pheno,mean_rank,6917.93488372093,286.5208722925771,6626.430232558139,7253.15503875969
+unpruned_primary,mondo:0007669,renal cysts and diabetes syndrome,c4_mody,258,vote_cosine,mrr,0.012937701260150864,0.0,0.012937701260150862,0.012937701260150862
+unpruned_primary,mondo:0007669,renal cysts and diabetes syndrome,c4_mody,258,vote_cosine,hits10,0.01937984496124031,0.0,0.01937984496124031,0.01937984496124031
+unpruned_primary,mondo:0007669,renal cysts and diabetes syndrome,c4_mody,258,vote_cosine,hits100,0.046511627906976744,0.0,0.046511627906976744,0.046511627906976744
+unpruned_primary,mondo:0007669,renal cysts and diabetes syndrome,c4_mody,258,vote_cosine,mean_rank,5796.220930232558,0.0,5796.220930232558,5796.220930232558
+unpruned_primary,mondo:0007669,renal cysts and diabetes syndrome,c4_mody,258,vote_jaccard,mrr,0.004250197515088444,0.0,0.004250197515088444,0.004250197515088444
+unpruned_primary,mondo:0007669,renal cysts and diabetes syndrome,c4_mody,258,vote_jaccard,hits10,0.007751937984496124,0.0,0.007751937984496124,0.007751937984496124
+unpruned_primary,mondo:0007669,renal cysts and diabetes syndrome,c4_mody,258,vote_jaccard,hits100,0.015503875968992248,0.0,0.015503875968992248,0.015503875968992248
+unpruned_primary,mondo:0007669,renal cysts and diabetes syndrome,c4_mody,258,vote_jaccard,mean_rank,5990.531007751938,0.0,5990.531007751938,5990.531007751938
+unpruned_primary,mondo:0007669,renal cysts and diabetes syndrome,c4_mody,258,biopathnet,mrr,0.01592182793519074,0.0,0.01592182793519074,0.01592182793519074
+unpruned_primary,mondo:0007669,renal cysts and diabetes syndrome,c4_mody,258,biopathnet,hits10,0.02842377260981912,0.0,0.028423772609819122,0.028423772609819122
+unpruned_primary,mondo:0007669,renal cysts and diabetes syndrome,c4_mody,258,biopathnet,hits100,0.10077519379844961,0.0,0.10077519379844961,0.10077519379844961
+unpruned_primary,mondo:0007669,renal cysts and diabetes syndrome,c4_mody,258,biopathnet,mean_rank,3704.1795865633076,0.0,3704.1795865633076,3704.1795865633076
+unpruned_primary,mondo:0007669,renal cysts and diabetes syndrome,c4_mody,258,consensus,mrr,0.0074902730892193545,0.0,0.0074902730892193545,0.0074902730892193545
+unpruned_primary,mondo:0007669,renal cysts and diabetes syndrome,c4_mody,258,consensus,hits10,0.015503875968992248,0.0,0.015503875968992248,0.015503875968992248
+unpruned_primary,mondo:0007669,renal cysts and diabetes syndrome,c4_mody,258,consensus,hits100,0.07751937984496124,0.0,0.07751937984496124,0.07751937984496124
+unpruned_primary,mondo:0007669,renal cysts and diabetes syndrome,c4_mody,258,consensus,mean_rank,3650.3875968992243,0.0,3650.3875968992247,3650.3875968992247
+unpruned_primary,mondo:0007669,renal cysts and diabetes syndrome,c4_mody,258,pruned_ensemble,mrr,0.01149842208433895,0.0,0.01149842208433895,0.01149842208433895
+unpruned_primary,mondo:0007669,renal cysts and diabetes syndrome,c4_mody,258,pruned_ensemble,hits10,0.043410852713178294,0.0,0.043410852713178294,0.043410852713178294
+unpruned_primary,mondo:0007669,renal cysts and diabetes syndrome,c4_mody,258,pruned_ensemble,hits100,0.1263565891472868,0.0,0.1263565891472868,0.1263565891472868
+unpruned_primary,mondo:0007669,renal cysts and diabetes syndrome,c4_mody,258,pruned_ensemble,mean_rank,3842.9426356589147,0.0,3842.9426356589147,3842.9426356589147
+unpruned_primary,mondo:0010785,maternally-inherited diabetes and deafness,c6_singletons,96,ensemble,mrr,0.018666475406940282,0.0006803309761430773,0.017502810460766186,0.01923167986010978
+unpruned_primary,mondo:0010785,maternally-inherited diabetes and deafness,c6_singletons,96,ensemble,hits10,0.02708333333333333,0.005705443307345481,0.020833333333333332,0.03125
+unpruned_primary,mondo:0010785,maternally-inherited diabetes and deafness,c6_singletons,96,ensemble,hits100,0.18541666666666667,0.008715208609729946,0.17708333333333334,0.19791666666666666
+unpruned_primary,mondo:0010785,maternally-inherited diabetes and deafness,c6_singletons,96,ensemble,mean_rank,3360.9,113.59516099345278,3260.2083333333335,3484.6354166666665
+unpruned_primary,mondo:0010785,maternally-inherited diabetes and deafness,c6_singletons,96,gbm,mrr,0.013651504687900298,0.002165446840708597,0.01126945924863524,0.015518873550242215
+unpruned_primary,mondo:0010785,maternally-inherited diabetes and deafness,c6_singletons,96,gbm,hits10,0.035416666666666666,0.009316949906249122,0.020833333333333332,0.041666666666666664
+unpruned_primary,mondo:0010785,maternally-inherited diabetes and deafness,c6_singletons,96,gbm,hits100,0.1375,0.02890507692814918,0.09375,0.16666666666666666
+unpruned_primary,mondo:0010785,maternally-inherited diabetes and deafness,c6_singletons,96,gbm,mean_rank,2414.83125,38.64934943012023,2376.8229166666665,2476.4270833333335
+unpruned_primary,mondo:0010785,maternally-inherited diabetes and deafness,c6_singletons,96,mf_pheno,mrr,0.019377295788478778,0.0017465250612047065,0.016487529329330484,0.02081355653770095
+unpruned_primary,mondo:0010785,maternally-inherited diabetes and deafness,c6_singletons,96,mf_pheno,hits10,0.04791666666666666,0.013975424859373687,0.03125,0.0625
+unpruned_primary,mondo:0010785,maternally-inherited diabetes and deafness,c6_singletons,96,mf_pheno,hits100,0.20208333333333334,0.00570544330734549,0.19791666666666666,0.20833333333333334
+unpruned_primary,mondo:0010785,maternally-inherited diabetes and deafness,c6_singletons,96,mf_pheno,mean_rank,6014.5,239.25666735837086,5733.677083333333,6288.604166666667
+unpruned_primary,mondo:0010785,maternally-inherited diabetes and deafness,c6_singletons,96,vote_cosine,mrr,0.0022519046758840027,0.0,0.0022519046758840027,0.0022519046758840027
+unpruned_primary,mondo:0010785,maternally-inherited diabetes and deafness,c6_singletons,96,vote_cosine,hits10,0.010416666666666666,0.0,0.010416666666666666,0.010416666666666666
+unpruned_primary,mondo:0010785,maternally-inherited diabetes and deafness,c6_singletons,96,vote_cosine,hits100,0.010416666666666666,0.0,0.010416666666666666,0.010416666666666666
+unpruned_primary,mondo:0010785,maternally-inherited diabetes and deafness,c6_singletons,96,vote_cosine,mean_rank,5846.635416666667,0.0,5846.635416666667,5846.635416666667
+unpruned_primary,mondo:0010785,maternally-inherited diabetes and deafness,c6_singletons,96,vote_jaccard,mrr,0.0010670582158378765,0.0,0.0010670582158378765,0.0010670582158378765
+unpruned_primary,mondo:0010785,maternally-inherited diabetes and deafness,c6_singletons,96,vote_jaccard,hits10,0.0,0.0,0.0,0.0
+unpruned_primary,mondo:0010785,maternally-inherited diabetes and deafness,c6_singletons,96,vote_jaccard,hits100,0.010416666666666666,0.0,0.010416666666666666,0.010416666666666666
+unpruned_primary,mondo:0010785,maternally-inherited diabetes and deafness,c6_singletons,96,vote_jaccard,mean_rank,5843.802083333333,0.0,5843.802083333333,5843.802083333333
+unpruned_primary,mondo:0010785,maternally-inherited diabetes and deafness,c6_singletons,96,biopathnet,mrr,0.004326833778932951,0.0,0.004326833778932951,0.004326833778932951
+unpruned_primary,mondo:0010785,maternally-inherited diabetes and deafness,c6_singletons,96,biopathnet,hits10,0.006944444444444445,0.0,0.006944444444444444,0.006944444444444444
+unpruned_primary,mondo:0010785,maternally-inherited diabetes and deafness,c6_singletons,96,biopathnet,hits100,0.04513888888888889,0.0,0.04513888888888889,0.04513888888888889
+unpruned_primary,mondo:0010785,maternally-inherited diabetes and deafness,c6_singletons,96,biopathnet,mean_rank,2686.434027777778,0.0,2686.434027777778,2686.434027777778
+unpruned_primary,mondo:0010785,maternally-inherited diabetes and deafness,c6_singletons,96,consensus,mrr,0.014835473914048037,0.0,0.014835473914048035,0.014835473914048035
+unpruned_primary,mondo:0010785,maternally-inherited diabetes and deafness,c6_singletons,96,consensus,hits10,0.020833333333333332,0.0,0.020833333333333332,0.020833333333333332
+unpruned_primary,mondo:0010785,maternally-inherited diabetes and deafness,c6_singletons,96,consensus,hits100,0.07291666666666667,0.0,0.07291666666666667,0.07291666666666667
+unpruned_primary,mondo:0010785,maternally-inherited diabetes and deafness,c6_singletons,96,consensus,mean_rank,2626.71875,0.0,2626.71875,2626.71875
+unpruned_primary,mondo:0010785,maternally-inherited diabetes and deafness,c6_singletons,96,pruned_ensemble,mrr,0.01851593089842895,0.0,0.01851593089842895,0.01851593089842895
+unpruned_primary,mondo:0010785,maternally-inherited diabetes and deafness,c6_singletons,96,pruned_ensemble,hits10,0.02708333333333333,0.0,0.02708333333333333,0.02708333333333333
+unpruned_primary,mondo:0010785,maternally-inherited diabetes and deafness,c6_singletons,96,pruned_ensemble,hits100,0.17708333333333331,0.0,0.17708333333333331,0.17708333333333331
+unpruned_primary,mondo:0010785,maternally-inherited diabetes and deafness,c6_singletons,96,pruned_ensemble,mean_rank,3358.3166666666666,0.0,3358.3166666666666,3358.3166666666666
+unpruned_primary,mondo:0012192,permanent neonatal diabetes mellitus-pancreatic and cerebellar agenesis,c5_ndm,281,ensemble,mrr,0.0056368855121701564,0.001112284324179634,0.004205784267771628,0.006878376425736135
+unpruned_primary,mondo:0012192,permanent neonatal diabetes mellitus-pancreatic and cerebellar agenesis,c5_ndm,281,ensemble,hits10,0.0028469750889679713,0.0015915074572952239,0.0,0.0035587188612099642
+unpruned_primary,mondo:0012192,permanent neonatal diabetes mellitus-pancreatic and cerebellar agenesis,c5_ndm,281,ensemble,hits100,0.10035587188612098,0.008496324830116244,0.09252669039145907,0.11387900355871886
+unpruned_primary,mondo:0012192,permanent neonatal diabetes mellitus-pancreatic and cerebellar agenesis,c5_ndm,281,ensemble,mean_rank,3744.8903914590746,34.50228236663468,3720.2313167259786,3803.7544483985766
+unpruned_primary,mondo:0012192,permanent neonatal diabetes mellitus-pancreatic and cerebellar agenesis,c5_ndm,281,gbm,mrr,0.006011204414021759,0.002425252668278903,0.0035529784797484654,0.009719337290787038
+unpruned_primary,mondo:0012192,permanent neonatal diabetes mellitus-pancreatic and cerebellar agenesis,c5_ndm,281,gbm,hits10,0.009252669039145909,0.006937220174241256,0.0,0.017793594306049824
+unpruned_primary,mondo:0012192,permanent neonatal diabetes mellitus-pancreatic and cerebellar agenesis,c5_ndm,281,gbm,hits100,0.09537366548042706,0.015593524768830351,0.07473309608540925,0.11743772241992882
+unpruned_primary,mondo:0012192,permanent neonatal diabetes mellitus-pancreatic and cerebellar agenesis,c5_ndm,281,gbm,mean_rank,3448.604982206406,41.16117516733181,3404.7010676156583,3497.2099644128116
+unpruned_primary,mondo:0012192,permanent neonatal diabetes mellitus-pancreatic and cerebellar agenesis,c5_ndm,281,mf_pheno,mrr,0.00509744293567647,0.0010197251396591917,0.00398075211853692,0.006012805162947004
+unpruned_primary,mondo:0012192,permanent neonatal diabetes mellitus-pancreatic and cerebellar agenesis,c5_ndm,281,mf_pheno,hits10,0.0035587188612099642,0.0,0.0035587188612099642,0.0035587188612099642
+unpruned_primary,mondo:0012192,permanent neonatal diabetes mellitus-pancreatic and cerebellar agenesis,c5_ndm,281,mf_pheno,hits100,0.0597864768683274,0.0077151186436579386,0.0498220640569395,0.0711743772241993
+unpruned_primary,mondo:0012192,permanent neonatal diabetes mellitus-pancreatic and cerebellar agenesis,c5_ndm,281,mf_pheno,mean_rank,5744.364412811388,71.65641458369922,5634.483985765125,5823.160142348755
+unpruned_primary,mondo:0012192,permanent neonatal diabetes mellitus-pancreatic and cerebellar agenesis,c5_ndm,281,vote_cosine,mrr,0.0016594994750131135,0.0,0.0016594994750131135,0.0016594994750131135
+unpruned_primary,mondo:0012192,permanent neonatal diabetes mellitus-pancreatic and cerebellar agenesis,c5_ndm,281,vote_cosine,hits10,0.0035587188612099642,0.0,0.0035587188612099642,0.0035587188612099642
+unpruned_primary,mondo:0012192,permanent neonatal diabetes mellitus-pancreatic and cerebellar agenesis,c5_ndm,281,vote_cosine,hits100,0.017793594306049824,0.0,0.017793594306049824,0.017793594306049824
+unpruned_primary,mondo:0012192,permanent neonatal diabetes mellitus-pancreatic and cerebellar agenesis,c5_ndm,281,vote_cosine,mean_rank,6128.437722419929,0.0,6128.437722419929,6128.437722419929
+unpruned_primary,mondo:0012192,permanent neonatal diabetes mellitus-pancreatic and cerebellar agenesis,c5_ndm,281,vote_jaccard,mrr,0.001094456459906459,0.0,0.001094456459906459,0.001094456459906459
+unpruned_primary,mondo:0012192,permanent neonatal diabetes mellitus-pancreatic and cerebellar agenesis,c5_ndm,281,vote_jaccard,hits10,0.0,0.0,0.0,0.0
+unpruned_primary,mondo:0012192,permanent neonatal diabetes mellitus-pancreatic and cerebellar agenesis,c5_ndm,281,vote_jaccard,hits100,0.014234875444839857,0.0,0.014234875444839857,0.014234875444839857
+unpruned_primary,mondo:0012192,permanent neonatal diabetes mellitus-pancreatic and cerebellar agenesis,c5_ndm,281,vote_jaccard,mean_rank,6145.224199288256,0.0,6145.224199288256,6145.224199288256
+unpruned_primary,mondo:0012192,permanent neonatal diabetes mellitus-pancreatic and cerebellar agenesis,c5_ndm,281,biopathnet,mrr,0.006098997375684589,0.0,0.006098997375684589,0.006098997375684589
+unpruned_primary,mondo:0012192,permanent neonatal diabetes mellitus-pancreatic and cerebellar agenesis,c5_ndm,281,biopathnet,hits10,0.01779359430604982,0.0,0.01779359430604982,0.01779359430604982
+unpruned_primary,mondo:0012192,permanent neonatal diabetes mellitus-pancreatic and cerebellar agenesis,c5_ndm,281,biopathnet,hits100,0.066429418742586,0.0,0.066429418742586,0.066429418742586
+unpruned_primary,mondo:0012192,permanent neonatal diabetes mellitus-pancreatic and cerebellar agenesis,c5_ndm,281,biopathnet,mean_rank,3637.574139976275,0.0,3637.574139976275,3637.574139976275
+unpruned_primary,mondo:0012192,permanent neonatal diabetes mellitus-pancreatic and cerebellar agenesis,c5_ndm,281,consensus,mrr,0.006713428819563651,0.0,0.006713428819563651,0.006713428819563651
+unpruned_primary,mondo:0012192,permanent neonatal diabetes mellitus-pancreatic and cerebellar agenesis,c5_ndm,281,consensus,hits10,0.010676156583629894,0.0,0.010676156583629894,0.010676156583629894
+unpruned_primary,mondo:0012192,permanent neonatal diabetes mellitus-pancreatic and cerebellar agenesis,c5_ndm,281,consensus,hits100,0.09608540925266904,0.0,0.09608540925266904,0.09608540925266904
+unpruned_primary,mondo:0012192,permanent neonatal diabetes mellitus-pancreatic and cerebellar agenesis,c5_ndm,281,consensus,mean_rank,3482.6832740213517,0.0,3482.683274021352,3482.683274021352
+unpruned_primary,mondo:0012192,permanent neonatal diabetes mellitus-pancreatic and cerebellar agenesis,c5_ndm,281,pruned_ensemble,mrr,0.0059868639692241005,0.0,0.0059868639692241005,0.0059868639692241005
+unpruned_primary,mondo:0012192,permanent neonatal diabetes mellitus-pancreatic and cerebellar agenesis,c5_ndm,281,pruned_ensemble,hits10,0.0035587188612099642,0.0,0.0035587188612099642,0.0035587188612099642
+unpruned_primary,mondo:0012192,permanent neonatal diabetes mellitus-pancreatic and cerebellar agenesis,c5_ndm,281,pruned_ensemble,hits100,0.10320284697508897,0.0,0.10320284697508897,0.10320284697508897
+unpruned_primary,mondo:0012192,permanent neonatal diabetes mellitus-pancreatic and cerebellar agenesis,c5_ndm,281,pruned_ensemble,mean_rank,3730.204982206406,0.0,3730.204982206406,3730.204982206406
+unpruned_primary,mondo:0012522,diabetes mellitus transient neonatal 3,c5_ndm,251,ensemble,mrr,0.006793291415508107,0.001407418826132527,0.005536335541986751,0.00911143943370405
+unpruned_primary,mondo:0012522,diabetes mellitus transient neonatal 3,c5_ndm,251,ensemble,hits10,0.00796812749003984,0.0,0.00796812749003984,0.00796812749003984
+unpruned_primary,mondo:0012522,diabetes mellitus transient neonatal 3,c5_ndm,251,ensemble,hits100,0.031075697211155377,0.004364323167371844,0.027888446215139442,0.035856573705179286
+unpruned_primary,mondo:0012522,diabetes mellitus transient neonatal 3,c5_ndm,251,ensemble,mean_rank,6153.8820717131475,63.80843916955976,6088.003984063745,6248.5139442231075
+unpruned_primary,mondo:0012522,diabetes mellitus transient neonatal 3,c5_ndm,251,gbm,mrr,0.0023532024051379566,0.0005111043917662879,0.0019276157297644229,0.003123304483652137
+unpruned_primary,mondo:0012522,diabetes mellitus transient neonatal 3,c5_ndm,251,gbm,hits10,0.006374501992031873,0.003563454944222772,0.00398406374501992,0.01195219123505976
+unpruned_primary,mondo:0012522,diabetes mellitus transient neonatal 3,c5_ndm,251,gbm,hits100,0.02390438247011952,0.00398406374501992,0.0199203187250996,0.027888446215139442
+unpruned_primary,mondo:0012522,diabetes mellitus transient neonatal 3,c5_ndm,251,gbm,mean_rank,6087.933864541833,39.026785919494436,6026.019920318725,6127.027888446215
+unpruned_primary,mondo:0012522,diabetes mellitus transient neonatal 3,c5_ndm,251,mf_pheno,mrr,0.009706892391311412,0.00020256754133020837,0.00945029396319754,0.009925435845182445
+unpruned_primary,mondo:0012522,diabetes mellitus transient neonatal 3,c5_ndm,251,mf_pheno,hits10,0.00796812749003984,0.0,0.00796812749003984,0.00796812749003984
+unpruned_primary,mondo:0012522,diabetes mellitus transient neonatal 3,c5_ndm,251,mf_pheno,hits100,0.04621513944223108,0.0021821615836859188,0.043824701195219126,0.04780876494023904
+unpruned_primary,mondo:0012522,diabetes mellitus transient neonatal 3,c5_ndm,251,mf_pheno,mean_rank,8354.429482071713,118.32204098330199,8249.370517928286,8552.09561752988
+unpruned_primary,mondo:0012522,diabetes mellitus transient neonatal 3,c5_ndm,251,vote_cosine,mrr,0.004732325446967108,0.0,0.004732325446967108,0.004732325446967108
+unpruned_primary,mondo:0012522,diabetes mellitus transient neonatal 3,c5_ndm,251,vote_cosine,hits10,0.00398406374501992,0.0,0.00398406374501992,0.00398406374501992
+unpruned_primary,mondo:0012522,diabetes mellitus transient neonatal 3,c5_ndm,251,vote_cosine,hits100,0.01593625498007968,0.0,0.01593625498007968,0.01593625498007968
+unpruned_primary,mondo:0012522,diabetes mellitus transient neonatal 3,c5_ndm,251,vote_cosine,mean_rank,9313.223107569722,0.0,9313.223107569722,9313.223107569722
+unpruned_primary,mondo:0012522,diabetes mellitus transient neonatal 3,c5_ndm,251,vote_jaccard,mrr,0.0046393611518266206,0.0,0.0046393611518266206,0.0046393611518266206
+unpruned_primary,mondo:0012522,diabetes mellitus transient neonatal 3,c5_ndm,251,vote_jaccard,hits10,0.00398406374501992,0.0,0.00398406374501992,0.00398406374501992
+unpruned_primary,mondo:0012522,diabetes mellitus transient neonatal 3,c5_ndm,251,vote_jaccard,hits100,0.00796812749003984,0.0,0.00796812749003984,0.00796812749003984
+unpruned_primary,mondo:0012522,diabetes mellitus transient neonatal 3,c5_ndm,251,vote_jaccard,mean_rank,9265.705179282868,0.0,9265.705179282868,9265.705179282868
+unpruned_primary,mondo:0012522,diabetes mellitus transient neonatal 3,c5_ndm,251,biopathnet,mrr,0.005087398842684839,0.0,0.005087398842684839,0.005087398842684839
+unpruned_primary,mondo:0012522,diabetes mellitus transient neonatal 3,c5_ndm,251,biopathnet,hits10,0.00398406374501992,0.0,0.00398406374501992,0.00398406374501992
+unpruned_primary,mondo:0012522,diabetes mellitus transient neonatal 3,c5_ndm,251,biopathnet,hits100,0.02257636122177955,0.0,0.02257636122177955,0.02257636122177955
+unpruned_primary,mondo:0012522,diabetes mellitus transient neonatal 3,c5_ndm,251,biopathnet,mean_rank,6233.297476759628,0.0,6233.297476759628,6233.297476759628
+unpruned_primary,mondo:0012522,diabetes mellitus transient neonatal 3,c5_ndm,251,consensus,mrr,0.00904532954736897,0.0,0.00904532954736897,0.00904532954736897
+unpruned_primary,mondo:0012522,diabetes mellitus transient neonatal 3,c5_ndm,251,consensus,hits10,0.00796812749003984,0.0,0.00796812749003984,0.00796812749003984
+unpruned_primary,mondo:0012522,diabetes mellitus transient neonatal 3,c5_ndm,251,consensus,hits100,0.02788844621513944,0.0,0.027888446215139442,0.027888446215139442
+unpruned_primary,mondo:0012522,diabetes mellitus transient neonatal 3,c5_ndm,251,consensus,mean_rank,5956.0597609561755,0.0,5956.0597609561755,5956.0597609561755
+unpruned_primary,mondo:0012522,diabetes mellitus transient neonatal 3,c5_ndm,251,pruned_ensemble,mrr,0.007214908154238321,0.0,0.007214908154238321,0.007214908154238321
+unpruned_primary,mondo:0012522,diabetes mellitus transient neonatal 3,c5_ndm,251,pruned_ensemble,hits10,0.00796812749003984,0.0,0.00796812749003984,0.00796812749003984
+unpruned_primary,mondo:0012522,diabetes mellitus transient neonatal 3,c5_ndm,251,pruned_ensemble,hits100,0.03904382470119522,0.0,0.03904382470119522,0.03904382470119522
+unpruned_primary,mondo:0012522,diabetes mellitus transient neonatal 3,c5_ndm,251,pruned_ensemble,mean_rank,6154.366533864542,0.0,6154.366533864542,6154.366533864542
+unpruned_primary,mondo:0100164,permanent neonatal diabetes mellitus,c5_ndm,459,ensemble,mrr,0.034440851426967,0.0028001297629846127,0.03155628337199203,0.03849451129734993
+unpruned_primary,mondo:0100164,permanent neonatal diabetes mellitus,c5_ndm,459,ensemble,hits10,0.03877995642701525,0.003231459035771531,0.034858387799564274,0.04357298474945534
+unpruned_primary,mondo:0100164,permanent neonatal diabetes mellitus,c5_ndm,459,ensemble,hits100,0.06710239651416122,0.004723198995354858,0.06100217864923747,0.0718954248366013
+unpruned_primary,mondo:0100164,permanent neonatal diabetes mellitus,c5_ndm,459,ensemble,mean_rank,5812.996078431372,20.547373624624903,5784.010893246187,5836.797385620915
+unpruned_primary,mondo:0100164,permanent neonatal diabetes mellitus,c5_ndm,459,gbm,mrr,0.021479793950073732,0.0017815376577514227,0.01880665374185406,0.02299933911040465
+unpruned_primary,mondo:0100164,permanent neonatal diabetes mellitus,c5_ndm,459,gbm,hits10,0.027450980392156866,0.0011932953322552628,0.026143790849673203,0.02832244008714597
+unpruned_primary,mondo:0100164,permanent neonatal diabetes mellitus,c5_ndm,459,gbm,hits100,0.05359477124183006,0.008795916879384032,0.04357298474945534,0.06753812636165578
+unpruned_primary,mondo:0100164,permanent neonatal diabetes mellitus,c5_ndm,459,gbm,mean_rank,5866.639215686275,21.013475015079408,5840.453159041394,5894.080610021787
+unpruned_primary,mondo:0100164,permanent neonatal diabetes mellitus,c5_ndm,459,mf_pheno,mrr,0.028592992933376797,0.0018569221374635874,0.02682670578452147,0.031653135713264155
+unpruned_primary,mondo:0100164,permanent neonatal diabetes mellitus,c5_ndm,459,mf_pheno,hits10,0.040522875816993466,0.0024840423204774264,0.037037037037037035,0.04357298474945534
+unpruned_primary,mondo:0100164,permanent neonatal diabetes mellitus,c5_ndm,459,mf_pheno,hits100,0.06492374727668845,0.004723198995354856,0.06100217864923747,0.0718954248366013
+unpruned_primary,mondo:0100164,permanent neonatal diabetes mellitus,c5_ndm,459,mf_pheno,mean_rank,7856.398257080609,99.04934969684079,7794.923747276688,8030.130718954249
+unpruned_primary,mondo:0100164,permanent neonatal diabetes mellitus,c5_ndm,459,vote_cosine,mrr,0.02547880855662678,0.0,0.02547880855662678,0.02547880855662678
+unpruned_primary,mondo:0100164,permanent neonatal diabetes mellitus,c5_ndm,459,vote_cosine,hits10,0.032679738562091505,0.0,0.032679738562091505,0.032679738562091505
+unpruned_primary,mondo:0100164,permanent neonatal diabetes mellitus,c5_ndm,459,vote_cosine,hits100,0.04793028322440087,0.0,0.04793028322440087,0.04793028322440087
+unpruned_primary,mondo:0100164,permanent neonatal diabetes mellitus,c5_ndm,459,vote_cosine,mean_rank,8941.09586056645,0.0,8941.09586056645,8941.09586056645
+unpruned_primary,mondo:0100164,permanent neonatal diabetes mellitus,c5_ndm,459,vote_jaccard,mrr,0.007260694677563126,0.0,0.007260694677563126,0.007260694677563126
+unpruned_primary,mondo:0100164,permanent neonatal diabetes mellitus,c5_ndm,459,vote_jaccard,hits10,0.017429193899782137,0.0,0.017429193899782137,0.017429193899782137
+unpruned_primary,mondo:0100164,permanent neonatal diabetes mellitus,c5_ndm,459,vote_jaccard,hits100,0.032679738562091505,0.0,0.032679738562091505,0.032679738562091505
+unpruned_primary,mondo:0100164,permanent neonatal diabetes mellitus,c5_ndm,459,vote_jaccard,mean_rank,9095.0348583878,0.0,9095.0348583878,9095.0348583878
+unpruned_primary,mondo:0100164,permanent neonatal diabetes mellitus,c5_ndm,459,biopathnet,mrr,0.029055775225518405,0.0,0.029055775225518405,0.029055775225518405
+unpruned_primary,mondo:0100164,permanent neonatal diabetes mellitus,c5_ndm,459,biopathnet,hits10,0.02832244008714597,0.0,0.02832244008714597,0.02832244008714597
+unpruned_primary,mondo:0100164,permanent neonatal diabetes mellitus,c5_ndm,459,biopathnet,hits100,0.04066811909949165,0.0,0.04066811909949165,0.04066811909949165
+unpruned_primary,mondo:0100164,permanent neonatal diabetes mellitus,c5_ndm,459,biopathnet,mean_rank,6510.473493100944,0.0,6510.473493100944,6510.473493100944
+unpruned_primary,mondo:0100164,permanent neonatal diabetes mellitus,c5_ndm,459,consensus,mrr,0.00392408279080523,0.0,0.00392408279080523,0.00392408279080523
+unpruned_primary,mondo:0100164,permanent neonatal diabetes mellitus,c5_ndm,459,consensus,hits10,0.004357298474945534,0.0,0.004357298474945534,0.004357298474945534
+unpruned_primary,mondo:0100164,permanent neonatal diabetes mellitus,c5_ndm,459,consensus,hits100,0.0196078431372549,0.0,0.0196078431372549,0.0196078431372549
+unpruned_primary,mondo:0100164,permanent neonatal diabetes mellitus,c5_ndm,459,consensus,mean_rank,5840.771241830065,0.0,5840.771241830065,5840.771241830065
+unpruned_primary,mondo:0100164,permanent neonatal diabetes mellitus,c5_ndm,459,pruned_ensemble,mrr,0.03281411394573831,0.0,0.03281411394573831,0.03281411394573831
+unpruned_primary,mondo:0100164,permanent neonatal diabetes mellitus,c5_ndm,459,pruned_ensemble,hits10,0.0383442265795207,0.0,0.0383442265795207,0.0383442265795207
+unpruned_primary,mondo:0100164,permanent neonatal diabetes mellitus,c5_ndm,459,pruned_ensemble,hits100,0.06753812636165578,0.0,0.06753812636165578,0.06753812636165578
+unpruned_primary,mondo:0100164,permanent neonatal diabetes mellitus,c5_ndm,459,pruned_ensemble,mean_rank,5799.792156862745,0.0,5799.792156862745,5799.792156862745
+unpruned_primary,mondo:0100165,permanent neonatal diabetes mellitus 1,c5_ndm,329,ensemble,mrr,0.008180815299912854,0.000913554769360362,0.007038849276697075,0.009101405857221414
+unpruned_primary,mondo:0100165,permanent neonatal diabetes mellitus 1,c5_ndm,329,ensemble,hits10,0.00911854103343465,0.005264592120270143,0.0060790273556231,0.0182370820668693
+unpruned_primary,mondo:0100165,permanent neonatal diabetes mellitus 1,c5_ndm,329,ensemble,hits100,0.05349544072948328,0.005521550797746186,0.04559270516717325,0.060790273556231005
+unpruned_primary,mondo:0100165,permanent neonatal diabetes mellitus 1,c5_ndm,329,ensemble,mean_rank,5898.316109422492,15.701660929017097,5883.297872340426,5919.148936170212
+unpruned_primary,mondo:0100165,permanent neonatal diabetes mellitus 1,c5_ndm,329,gbm,mrr,0.004629335352152757,0.0007588192193555205,0.003714640770495447,0.005637532272231565
+unpruned_primary,mondo:0100165,permanent neonatal diabetes mellitus 1,c5_ndm,329,gbm,hits10,0.011550151975683891,0.0013593118404254042,0.00911854103343465,0.0121580547112462
+unpruned_primary,mondo:0100165,permanent neonatal diabetes mellitus 1,c5_ndm,329,gbm,hits100,0.046200607902735565,0.006931157599386858,0.03951367781155015,0.0547112462006079
+unpruned_primary,mondo:0100165,permanent neonatal diabetes mellitus 1,c5_ndm,329,gbm,mean_rank,5941.865045592705,21.37627341653886,5906.133738601824,5962.626139817629
+unpruned_primary,mondo:0100165,permanent neonatal diabetes mellitus 1,c5_ndm,329,mf_pheno,mrr,0.009027930257270151,0.0005927158512890821,0.008669529501481726,0.010047178148596861
+unpruned_primary,mondo:0100165,permanent neonatal diabetes mellitus 1,c5_ndm,329,mf_pheno,hits10,0.01398176291793313,0.0034655787996934286,0.00911854103343465,0.0182370820668693
+unpruned_primary,mondo:0100165,permanent neonatal diabetes mellitus 1,c5_ndm,329,mf_pheno,hits100,0.04741641337386018,0.0027186236808508083,0.04559270516717325,0.05167173252279635
+unpruned_primary,mondo:0100165,permanent neonatal diabetes mellitus 1,c5_ndm,329,mf_pheno,mean_rank,7887.662613981763,105.6657675077435,7735.331306990882,7989.398176291793
+unpruned_primary,mondo:0100165,permanent neonatal diabetes mellitus 1,c5_ndm,329,vote_cosine,mrr,0.007603704008675721,0.0,0.007603704008675722,0.007603704008675722
+unpruned_primary,mondo:0100165,permanent neonatal diabetes mellitus 1,c5_ndm,329,vote_cosine,hits10,0.0060790273556231,0.0,0.0060790273556231,0.0060790273556231
+unpruned_primary,mondo:0100165,permanent neonatal diabetes mellitus 1,c5_ndm,329,vote_cosine,hits100,0.0303951367781155,0.0,0.030395136778115502,0.030395136778115502
+unpruned_primary,mondo:0100165,permanent neonatal diabetes mellitus 1,c5_ndm,329,vote_cosine,mean_rank,9237.42857142857,0.0,9237.42857142857,9237.42857142857
+unpruned_primary,mondo:0100165,permanent neonatal diabetes mellitus 1,c5_ndm,329,vote_jaccard,mrr,0.004157986867535165,0.0,0.004157986867535165,0.004157986867535165
+unpruned_primary,mondo:0100165,permanent neonatal diabetes mellitus 1,c5_ndm,329,vote_jaccard,hits10,0.0060790273556231,0.0,0.0060790273556231,0.0060790273556231
+unpruned_primary,mondo:0100165,permanent neonatal diabetes mellitus 1,c5_ndm,329,vote_jaccard,hits100,0.0121580547112462,0.0,0.0121580547112462,0.0121580547112462
+unpruned_primary,mondo:0100165,permanent neonatal diabetes mellitus 1,c5_ndm,329,vote_jaccard,mean_rank,9430.492401215806,0.0,9430.492401215806,9430.492401215806
+unpruned_primary,mondo:0100165,permanent neonatal diabetes mellitus 1,c5_ndm,329,biopathnet,mrr,0.0042889926231637465,0.0,0.0042889926231637465,0.0042889926231637465
+unpruned_primary,mondo:0100165,permanent neonatal diabetes mellitus 1,c5_ndm,329,biopathnet,hits10,0.007092198581560283,0.0,0.0070921985815602835,0.0070921985815602835
+unpruned_primary,mondo:0100165,permanent neonatal diabetes mellitus 1,c5_ndm,329,biopathnet,hits100,0.019250253292806482,0.0,0.019250253292806482,0.019250253292806482
+unpruned_primary,mondo:0100165,permanent neonatal diabetes mellitus 1,c5_ndm,329,biopathnet,mean_rank,6395.765957446809,0.0,6395.765957446809,6395.765957446809
+unpruned_primary,mondo:0100165,permanent neonatal diabetes mellitus 1,c5_ndm,329,consensus,mrr,0.0015962893183741693,0.0,0.0015962893183741693,0.0015962893183741693
+unpruned_primary,mondo:0100165,permanent neonatal diabetes mellitus 1,c5_ndm,329,consensus,hits10,0.00303951367781155,0.0,0.00303951367781155,0.00303951367781155
+unpruned_primary,mondo:0100165,permanent neonatal diabetes mellitus 1,c5_ndm,329,consensus,hits100,0.027355623100303948,0.0,0.02735562310030395,0.02735562310030395
+unpruned_primary,mondo:0100165,permanent neonatal diabetes mellitus 1,c5_ndm,329,consensus,mean_rank,6221.717325227964,0.0,6221.717325227964,6221.717325227964
+unpruned_primary,mondo:0100165,permanent neonatal diabetes mellitus 1,c5_ndm,329,pruned_ensemble,mrr,0.007970958362811814,0.0,0.007970958362811814,0.007970958362811814
+unpruned_primary,mondo:0100165,permanent neonatal diabetes mellitus 1,c5_ndm,329,pruned_ensemble,hits10,0.009726443768996961,0.0,0.009726443768996961,0.009726443768996961
+unpruned_primary,mondo:0100165,permanent neonatal diabetes mellitus 1,c5_ndm,329,pruned_ensemble,hits100,0.05349544072948328,0.0,0.05349544072948328,0.05349544072948328
+unpruned_primary,mondo:0100165,permanent neonatal diabetes mellitus 1,c5_ndm,329,pruned_ensemble,mean_rank,5924.106990881459,0.0,5924.106990881459,5924.106990881459
+frozen_secondary,mondo:0007088,Alzheimer disease type 1,c2_ad_familial,27,ensemble,mrr,0.05605042903891577,0.005086360026257319,0.050707231963466215,0.06251456982810176
+frozen_secondary,mondo:0007088,Alzheimer disease type 1,c2_ad_familial,27,ensemble,hits10,0.08148148148148147,0.030987408390150944,0.037037037037037035,0.1111111111111111
+frozen_secondary,mondo:0007088,Alzheimer disease type 1,c2_ad_familial,27,ensemble,hits100,0.3333333333333333,0.0,0.3333333333333333,0.3333333333333333
+frozen_secondary,mondo:0007088,Alzheimer disease type 1,c2_ad_familial,27,ensemble,mean_rank,2116.540740740741,177.693214069853,1900.6666666666667,2341.0
+frozen_secondary,mondo:0007088,Alzheimer disease type 1,c2_ad_familial,27,gbm,mrr,0.05445351466969872,0.025349412968782865,0.021781370221357302,0.08612658037986734
+frozen_secondary,mondo:0007088,Alzheimer disease type 1,c2_ad_familial,27,gbm,hits10,0.07407407407407407,0.037037037037037035,0.037037037037037035,0.1111111111111111
+frozen_secondary,mondo:0007088,Alzheimer disease type 1,c2_ad_familial,27,gbm,hits100,0.2518518518518518,0.030987408390150944,0.2222222222222222,0.2962962962962963
+frozen_secondary,mondo:0007088,Alzheimer disease type 1,c2_ad_familial,27,gbm,mean_rank,1934.5925925925926,26.81232083757105,1910.148148148148,1978.4074074074074
+frozen_secondary,mondo:0007088,Alzheimer disease type 1,c2_ad_familial,27,mf_pheno,mrr,0.09640556147909385,0.010601712963801899,0.07787077734503435,0.10376858012083334
+frozen_secondary,mondo:0007088,Alzheimer disease type 1,c2_ad_familial,27,mf_pheno,hits10,0.16296296296296295,0.03312693299999688,0.14814814814814814,0.2222222222222222
+frozen_secondary,mondo:0007088,Alzheimer disease type 1,c2_ad_familial,27,mf_pheno,hits100,0.2962962962962963,0.0,0.2962962962962963,0.2962962962962963
+frozen_secondary,mondo:0007088,Alzheimer disease type 1,c2_ad_familial,27,mf_pheno,mean_rank,2965.185185185185,529.6543583970575,2295.6296296296296,3594.8518518518517
+frozen_secondary,mondo:0007088,Alzheimer disease type 1,c2_ad_familial,27,vote_cosine,mrr,0.02165936085664705,0.0,0.02165936085664705,0.02165936085664705
+frozen_secondary,mondo:0007088,Alzheimer disease type 1,c2_ad_familial,27,vote_cosine,hits10,0.037037037037037035,0.0,0.037037037037037035,0.037037037037037035
+frozen_secondary,mondo:0007088,Alzheimer disease type 1,c2_ad_familial,27,vote_cosine,hits100,0.07407407407407407,0.0,0.07407407407407407,0.07407407407407407
+frozen_secondary,mondo:0007088,Alzheimer disease type 1,c2_ad_familial,27,vote_cosine,mean_rank,2879.703703703704,0.0,2879.703703703704,2879.703703703704
+frozen_secondary,mondo:0007088,Alzheimer disease type 1,c2_ad_familial,27,vote_jaccard,mrr,0.021458953819013003,0.0,0.021458953819013003,0.021458953819013003
+frozen_secondary,mondo:0007088,Alzheimer disease type 1,c2_ad_familial,27,vote_jaccard,hits10,0.037037037037037035,0.0,0.037037037037037035,0.037037037037037035
+frozen_secondary,mondo:0007088,Alzheimer disease type 1,c2_ad_familial,27,vote_jaccard,hits100,0.11111111111111112,0.0,0.1111111111111111,0.1111111111111111
+frozen_secondary,mondo:0007088,Alzheimer disease type 1,c2_ad_familial,27,vote_jaccard,mean_rank,2874.962962962963,0.0,2874.962962962963,2874.962962962963
+frozen_secondary,mondo:0007088,Alzheimer disease type 1,c2_ad_familial,27,biopathnet,mrr,0.0054149357732863395,0.0,0.0054149357732863395,0.0054149357732863395
+frozen_secondary,mondo:0007088,Alzheimer disease type 1,c2_ad_familial,27,biopathnet,hits10,0.0,0.0,0.0,0.0
+frozen_secondary,mondo:0007088,Alzheimer disease type 1,c2_ad_familial,27,biopathnet,hits100,0.18518518518518517,0.0,0.18518518518518517,0.18518518518518517
+frozen_secondary,mondo:0007088,Alzheimer disease type 1,c2_ad_familial,27,biopathnet,mean_rank,1869.2222222222222,0.0,1869.2222222222222,1869.2222222222222
+frozen_secondary,mondo:0007088,Alzheimer disease type 1,c2_ad_familial,27,consensus,mrr,0.017839729594228224,0.0,0.017839729594228224,0.017839729594228224
+frozen_secondary,mondo:0007088,Alzheimer disease type 1,c2_ad_familial,27,consensus,hits10,0.037037037037037035,0.0,0.037037037037037035,0.037037037037037035
+frozen_secondary,mondo:0007088,Alzheimer disease type 1,c2_ad_familial,27,consensus,hits100,0.25925925925925924,0.0,0.25925925925925924,0.25925925925925924
+frozen_secondary,mondo:0007088,Alzheimer disease type 1,c2_ad_familial,27,consensus,mean_rank,2036.8148148148146,0.0,2036.8148148148148,2036.8148148148148
+frozen_secondary,mondo:0011150,acroosteolysis-keloid-like lesions-premature aging syndrome,c6_singletons,24,ensemble,mrr,0.08424261212546477,0.0077063233943177436,0.07629315504978511,0.09523007372619496
+frozen_secondary,mondo:0011150,acroosteolysis-keloid-like lesions-premature aging syndrome,c6_singletons,24,ensemble,hits10,0.23333333333333334,0.037267799624996496,0.16666666666666666,0.25
+frozen_secondary,mondo:0011150,acroosteolysis-keloid-like lesions-premature aging syndrome,c6_singletons,24,ensemble,hits100,0.6083333333333334,0.022821773229381902,0.5833333333333334,0.625
+frozen_secondary,mondo:0011150,acroosteolysis-keloid-like lesions-premature aging syndrome,c6_singletons,24,ensemble,mean_rank,639.6416666666667,59.92556580875978,586.375,726.4166666666666
+frozen_secondary,mondo:0011150,acroosteolysis-keloid-like lesions-premature aging syndrome,c6_singletons,24,gbm,mrr,0.04052571960217192,0.022705054657603006,0.01580308634497898,0.0721670360824011
+frozen_secondary,mondo:0011150,acroosteolysis-keloid-like lesions-premature aging syndrome,c6_singletons,24,gbm,hits10,0.06666666666666667,0.05590169943749474,0.0,0.125
+frozen_secondary,mondo:0011150,acroosteolysis-keloid-like lesions-premature aging syndrome,c6_singletons,24,gbm,hits100,0.4083333333333333,0.03486083443891981,0.375,0.4583333333333333
+frozen_secondary,mondo:0011150,acroosteolysis-keloid-like lesions-premature aging syndrome,c6_singletons,24,gbm,mean_rank,982.1333333333334,62.18883234195312,887.2916666666666,1056.0833333333333
+frozen_secondary,mondo:0011150,acroosteolysis-keloid-like lesions-premature aging syndrome,c6_singletons,24,mf_pheno,mrr,0.06544180084330438,0.0020553866462414256,0.06228617206709525,0.06790752921118719
+frozen_secondary,mondo:0011150,acroosteolysis-keloid-like lesions-premature aging syndrome,c6_singletons,24,mf_pheno,hits10,0.08333333333333333,0.0,0.08333333333333333,0.08333333333333333
+frozen_secondary,mondo:0011150,acroosteolysis-keloid-like lesions-premature aging syndrome,c6_singletons,24,mf_pheno,hits100,0.6916666666666667,0.04750730937913076,0.625,0.75
+frozen_secondary,mondo:0011150,acroosteolysis-keloid-like lesions-premature aging syndrome,c6_singletons,24,mf_pheno,mean_rank,915.3916666666667,178.66774914162136,696.7916666666666,1132.625
+frozen_secondary,mondo:0011150,acroosteolysis-keloid-like lesions-premature aging syndrome,c6_singletons,24,vote_cosine,mrr,0.008155296325983906,0.0,0.008155296325983906,0.008155296325983906
+frozen_secondary,mondo:0011150,acroosteolysis-keloid-like lesions-premature aging syndrome,c6_singletons,24,vote_cosine,hits10,0.0,0.0,0.0,0.0
+frozen_secondary,mondo:0011150,acroosteolysis-keloid-like lesions-premature aging syndrome,c6_singletons,24,vote_cosine,hits100,0.25,0.0,0.25,0.25
+frozen_secondary,mondo:0011150,acroosteolysis-keloid-like lesions-premature aging syndrome,c6_singletons,24,vote_cosine,mean_rank,872.7083333333334,0.0,872.7083333333334,872.7083333333334
+frozen_secondary,mondo:0011150,acroosteolysis-keloid-like lesions-premature aging syndrome,c6_singletons,24,vote_jaccard,mrr,0.0036051706093193614,0.0,0.0036051706093193614,0.0036051706093193614
+frozen_secondary,mondo:0011150,acroosteolysis-keloid-like lesions-premature aging syndrome,c6_singletons,24,vote_jaccard,hits10,0.0,0.0,0.0,0.0
+frozen_secondary,mondo:0011150,acroosteolysis-keloid-like lesions-premature aging syndrome,c6_singletons,24,vote_jaccard,hits100,0.0,0.0,0.0,0.0
+frozen_secondary,mondo:0011150,acroosteolysis-keloid-like lesions-premature aging syndrome,c6_singletons,24,vote_jaccard,mean_rank,955.9166666666666,0.0,955.9166666666666,955.9166666666666
+frozen_secondary,mondo:0011150,acroosteolysis-keloid-like lesions-premature aging syndrome,c6_singletons,24,biopathnet,mrr,0.04041245602319953,0.0,0.04041245602319953,0.04041245602319953
+frozen_secondary,mondo:0011150,acroosteolysis-keloid-like lesions-premature aging syndrome,c6_singletons,24,biopathnet,hits10,0.125,0.0,0.125,0.125
+frozen_secondary,mondo:0011150,acroosteolysis-keloid-like lesions-premature aging syndrome,c6_singletons,24,biopathnet,hits100,0.3333333333333333,0.0,0.3333333333333333,0.3333333333333333
+frozen_secondary,mondo:0011150,acroosteolysis-keloid-like lesions-premature aging syndrome,c6_singletons,24,biopathnet,mean_rank,1494.875,0.0,1494.875,1494.875
+frozen_secondary,mondo:0011150,acroosteolysis-keloid-like lesions-premature aging syndrome,c6_singletons,24,consensus,mrr,0.01232614960267833,0.0,0.01232614960267833,0.01232614960267833
+frozen_secondary,mondo:0011150,acroosteolysis-keloid-like lesions-premature aging syndrome,c6_singletons,24,consensus,hits10,0.041666666666666664,0.0,0.041666666666666664,0.041666666666666664
+frozen_secondary,mondo:0011150,acroosteolysis-keloid-like lesions-premature aging syndrome,c6_singletons,24,consensus,hits100,0.16666666666666666,0.0,0.16666666666666666,0.16666666666666666
+frozen_secondary,mondo:0011150,acroosteolysis-keloid-like lesions-premature aging syndrome,c6_singletons,24,consensus,mean_rank,2154.875,0.0,2154.875,2154.875
+frozen_secondary,mondo:0014527,progeroid features-hepatocellular carcinoma predisposition,c6_singletons,26,ensemble,mrr,0.012811129743920319,0.007587092292056288,0.006683354856147776,0.02592255933333579
+frozen_secondary,mondo:0014527,progeroid features-hepatocellular carcinoma predisposition,c6_singletons,26,ensemble,hits10,0.015384615384615385,0.02106625221173716,0.0,0.038461538461538464
+frozen_secondary,mondo:0014527,progeroid features-hepatocellular carcinoma predisposition,c6_singletons,26,ensemble,hits100,0.2692307692307692,0.0,0.2692307692307692,0.2692307692307692
+frozen_secondary,mondo:0014527,progeroid features-hepatocellular carcinoma predisposition,c6_singletons,26,ensemble,mean_rank,1387.9692307692308,164.9322691360513,1176.0,1600.576923076923
+frozen_secondary,mondo:0014527,progeroid features-hepatocellular carcinoma predisposition,c6_singletons,26,gbm,mrr,0.010492511220385057,0.005181667177861266,0.005727847483989053,0.017978866596253088
+frozen_secondary,mondo:0014527,progeroid features-hepatocellular carcinoma predisposition,c6_singletons,26,gbm,hits10,0.015384615384615385,0.02106625221173716,0.0,0.038461538461538464
+frozen_secondary,mondo:0014527,progeroid features-hepatocellular carcinoma predisposition,c6_singletons,26,gbm,hits100,0.24615384615384617,0.07975554366664507,0.15384615384615385,0.34615384615384615
+frozen_secondary,mondo:0014527,progeroid features-hepatocellular carcinoma predisposition,c6_singletons,26,gbm,mean_rank,1825.3615384615382,38.54263181797042,1776.3461538461538,1862.8076923076924
+frozen_secondary,mondo:0014527,progeroid features-hepatocellular carcinoma predisposition,c6_singletons,26,mf_pheno,mrr,0.01045068560778765,0.0003788056673519672,0.010007707645808136,0.010862717737678775
+frozen_secondary,mondo:0014527,progeroid features-hepatocellular carcinoma predisposition,c6_singletons,26,mf_pheno,hits10,0.038461538461538464,0.0,0.038461538461538464,0.038461538461538464
+frozen_secondary,mondo:0014527,progeroid features-hepatocellular carcinoma predisposition,c6_singletons,26,mf_pheno,hits100,0.16923076923076924,0.02106625221173716,0.15384615384615385,0.19230769230769232
+frozen_secondary,mondo:0014527,progeroid features-hepatocellular carcinoma predisposition,c6_singletons,26,mf_pheno,mean_rank,2226.9461538461537,591.6689929253932,1540.3846153846155,3094.5
+frozen_secondary,mondo:0014527,progeroid features-hepatocellular carcinoma predisposition,c6_singletons,26,vote_cosine,mrr,0.005395292888347314,0.0,0.005395292888347314,0.005395292888347314
+frozen_secondary,mondo:0014527,progeroid features-hepatocellular carcinoma predisposition,c6_singletons,26,vote_cosine,hits10,0.0,0.0,0.0,0.0
+frozen_secondary,mondo:0014527,progeroid features-hepatocellular carcinoma predisposition,c6_singletons,26,vote_cosine,hits100,0.07692307692307693,0.0,0.07692307692307693,0.07692307692307693
+frozen_secondary,mondo:0014527,progeroid features-hepatocellular carcinoma predisposition,c6_singletons,26,vote_cosine,mean_rank,1816.0384615384614,0.0,1816.0384615384614,1816.0384615384614
+frozen_secondary,mondo:0014527,progeroid features-hepatocellular carcinoma predisposition,c6_singletons,26,vote_jaccard,mrr,0.003226663667209623,0.0,0.003226663667209623,0.003226663667209623
+frozen_secondary,mondo:0014527,progeroid features-hepatocellular carcinoma predisposition,c6_singletons,26,vote_jaccard,hits10,0.0,0.0,0.0,0.0
+frozen_secondary,mondo:0014527,progeroid features-hepatocellular carcinoma predisposition,c6_singletons,26,vote_jaccard,hits100,0.038461538461538464,0.0,0.038461538461538464,0.038461538461538464
+frozen_secondary,mondo:0014527,progeroid features-hepatocellular carcinoma predisposition,c6_singletons,26,vote_jaccard,mean_rank,1897.230769230769,0.0,1897.2307692307693,1897.2307692307693
+frozen_secondary,mondo:0014527,progeroid features-hepatocellular carcinoma predisposition,c6_singletons,26,biopathnet,mrr,0.0031092753473103206,0.0,0.0031092753473103206,0.0031092753473103206
+frozen_secondary,mondo:0014527,progeroid features-hepatocellular carcinoma predisposition,c6_singletons,26,biopathnet,hits10,0.0,0.0,0.0,0.0
+frozen_secondary,mondo:0014527,progeroid features-hepatocellular carcinoma predisposition,c6_singletons,26,biopathnet,hits100,0.07692307692307693,0.0,0.07692307692307693,0.07692307692307693
+frozen_secondary,mondo:0014527,progeroid features-hepatocellular carcinoma predisposition,c6_singletons,26,biopathnet,mean_rank,2298.3846153846152,0.0,2298.3846153846152,2298.3846153846152
+frozen_secondary,mondo:0014527,progeroid features-hepatocellular carcinoma predisposition,c6_singletons,26,consensus,mrr,0.0064267454261427975,0.0,0.0064267454261427975,0.0064267454261427975
+frozen_secondary,mondo:0014527,progeroid features-hepatocellular carcinoma predisposition,c6_singletons,26,consensus,hits10,0.038461538461538464,0.0,0.038461538461538464,0.038461538461538464
+frozen_secondary,mondo:0014527,progeroid features-hepatocellular carcinoma predisposition,c6_singletons,26,consensus,hits100,0.07692307692307693,0.0,0.07692307692307693,0.07692307692307693
+frozen_secondary,mondo:0014527,progeroid features-hepatocellular carcinoma predisposition,c6_singletons,26,consensus,mean_rank,2402.4615384615386,0.0,2402.4615384615386,2402.4615384615386
+frozen_secondary,mondo:0013523,Nestor-Guillermo progeria syndrome,c6_singletons,32,ensemble,mrr,0.05068041935147023,0.00282571778176141,0.0465600503397601,0.05453218928552745
+frozen_secondary,mondo:0013523,Nestor-Guillermo progeria syndrome,c6_singletons,32,ensemble,hits10,0.15625,0.02209708691207961,0.125,0.1875
+frozen_secondary,mondo:0013523,Nestor-Guillermo progeria syndrome,c6_singletons,32,ensemble,hits100,0.3125,0.0,0.3125,0.3125
+frozen_secondary,mondo:0013523,Nestor-Guillermo progeria syndrome,c6_singletons,32,ensemble,mean_rank,1082.80625,13.258443653951243,1061.59375,1097.0625
+frozen_secondary,mondo:0013523,Nestor-Guillermo progeria syndrome,c6_singletons,32,gbm,mrr,0.02396680324694983,0.010648297992769703,0.014269282802038628,0.04110888500973138
+frozen_secondary,mondo:0013523,Nestor-Guillermo progeria syndrome,c6_singletons,32,gbm,hits10,0.0625,0.03125,0.03125,0.09375
+frozen_secondary,mondo:0013523,Nestor-Guillermo progeria syndrome,c6_singletons,32,gbm,hits100,0.20625,0.02795084971874737,0.15625,0.21875
+frozen_secondary,mondo:0013523,Nestor-Guillermo progeria syndrome,c6_singletons,32,gbm,mean_rank,1552.525,89.87339565240511,1404.75,1625.78125
+frozen_secondary,mondo:0013523,Nestor-Guillermo progeria syndrome,c6_singletons,32,mf_pheno,mrr,0.04915821895192242,0.0024333307461185953,0.04520093938102937,0.05175497488983791
+frozen_secondary,mondo:0013523,Nestor-Guillermo progeria syndrome,c6_singletons,32,mf_pheno,hits10,0.10625,0.01711632992203644,0.09375,0.125
+frozen_secondary,mondo:0013523,Nestor-Guillermo progeria syndrome,c6_singletons,32,mf_pheno,hits100,0.36875,0.03423265984407288,0.3125,0.40625
+frozen_secondary,mondo:0013523,Nestor-Guillermo progeria syndrome,c6_singletons,32,mf_pheno,mean_rank,1312.79375,196.61833293885962,1148.0625,1640.21875
+frozen_secondary,mondo:0013523,Nestor-Guillermo progeria syndrome,c6_singletons,32,vote_cosine,mrr,0.00785787549430283,0.0,0.00785787549430283,0.00785787549430283
+frozen_secondary,mondo:0013523,Nestor-Guillermo progeria syndrome,c6_singletons,32,vote_cosine,hits10,0.0,0.0,0.0,0.0
+frozen_secondary,mondo:0013523,Nestor-Guillermo progeria syndrome,c6_singletons,32,vote_cosine,hits100,0.15625,0.0,0.15625,0.15625
+frozen_secondary,mondo:0013523,Nestor-Guillermo progeria syndrome,c6_singletons,32,vote_cosine,mean_rank,1372.03125,0.0,1372.03125,1372.03125
+frozen_secondary,mondo:0013523,Nestor-Guillermo progeria syndrome,c6_singletons,32,vote_jaccard,mrr,0.0027288671952869657,0.0,0.0027288671952869657,0.0027288671952869657
+frozen_secondary,mondo:0013523,Nestor-Guillermo progeria syndrome,c6_singletons,32,vote_jaccard,hits10,0.0,0.0,0.0,0.0
+frozen_secondary,mondo:0013523,Nestor-Guillermo progeria syndrome,c6_singletons,32,vote_jaccard,hits100,0.0625,0.0,0.0625,0.0625
+frozen_secondary,mondo:0013523,Nestor-Guillermo progeria syndrome,c6_singletons,32,vote_jaccard,mean_rank,1691.8125,0.0,1691.8125,1691.8125
+frozen_secondary,mondo:0013523,Nestor-Guillermo progeria syndrome,c6_singletons,32,biopathnet,mrr,0.03269979403013775,0.0,0.03269979403013775,0.03269979403013775
+frozen_secondary,mondo:0013523,Nestor-Guillermo progeria syndrome,c6_singletons,32,biopathnet,hits10,0.0625,0.0,0.0625,0.0625
+frozen_secondary,mondo:0013523,Nestor-Guillermo progeria syndrome,c6_singletons,32,biopathnet,hits100,0.28125,0.0,0.28125,0.28125
+frozen_secondary,mondo:0013523,Nestor-Guillermo progeria syndrome,c6_singletons,32,biopathnet,mean_rank,1280.8125,0.0,1280.8125,1280.8125
+frozen_secondary,mondo:0013523,Nestor-Guillermo progeria syndrome,c6_singletons,32,consensus,mrr,0.028061676473162257,0.0,0.028061676473162253,0.028061676473162253
+frozen_secondary,mondo:0013523,Nestor-Guillermo progeria syndrome,c6_singletons,32,consensus,hits10,0.0625,0.0,0.0625,0.0625
+frozen_secondary,mondo:0013523,Nestor-Guillermo progeria syndrome,c6_singletons,32,consensus,hits100,0.15625,0.0,0.15625,0.15625
+frozen_secondary,mondo:0013523,Nestor-Guillermo progeria syndrome,c6_singletons,32,consensus,mean_rank,2001.25,0.0,2001.25,2001.25
+frozen_secondary,orphanet:75496,Ehlers-Danlos syndrome progeroid type,c6_singletons,41,ensemble,mrr,0.06790212196750164,0.01186661372904079,0.05414287932442204,0.08250346370957898
+frozen_secondary,orphanet:75496,Ehlers-Danlos syndrome progeroid type,c6_singletons,41,ensemble,hits10,0.20975609756097563,0.027809156709735067,0.17073170731707318,0.24390243902439024
+frozen_secondary,orphanet:75496,Ehlers-Danlos syndrome progeroid type,c6_singletons,41,ensemble,hits100,0.6,0.02181529734146138,0.5853658536585366,0.6341463414634146
+frozen_secondary,orphanet:75496,Ehlers-Danlos syndrome progeroid type,c6_singletons,41,ensemble,mean_rank,1214.1951219512196,61.20625403029639,1121.9512195121952,1280.2926829268292
+frozen_secondary,orphanet:75496,Ehlers-Danlos syndrome progeroid type,c6_singletons,41,gbm,mrr,0.03481772893152631,0.007137453977899761,0.027825860961244828,0.04555090667425047
+frozen_secondary,orphanet:75496,Ehlers-Danlos syndrome progeroid type,c6_singletons,41,gbm,hits10,0.08292682926829267,0.050576686227628585,0.024390243902439025,0.14634146341463414
+frozen_secondary,orphanet:75496,Ehlers-Danlos syndrome progeroid type,c6_singletons,41,gbm,hits100,0.40487804878048783,0.050576686227628585,0.36585365853658536,0.4878048780487805
+frozen_secondary,orphanet:75496,Ehlers-Danlos syndrome progeroid type,c6_singletons,41,gbm,mean_rank,1235.9658536585366,67.3763317295838,1162.9756097560976,1324.658536585366
+frozen_secondary,orphanet:75496,Ehlers-Danlos syndrome progeroid type,c6_singletons,41,mf_pheno,mrr,0.06274833351916914,0.00518729550804725,0.055904696609407965,0.06956702968098497
+frozen_secondary,orphanet:75496,Ehlers-Danlos syndrome progeroid type,c6_singletons,41,mf_pheno,hits10,0.21951219512195125,0.03856436170937048,0.17073170731707318,0.2682926829268293
+frozen_secondary,orphanet:75496,Ehlers-Danlos syndrome progeroid type,c6_singletons,41,mf_pheno,hits100,0.6195121951219512,0.04754533826736084,0.5853658536585366,0.6829268292682927
+frozen_secondary,orphanet:75496,Ehlers-Danlos syndrome progeroid type,c6_singletons,41,mf_pheno,mean_rank,1782.9756097560974,183.4994168668714,1527.341463414634,2037.3658536585365
+frozen_secondary,orphanet:75496,Ehlers-Danlos syndrome progeroid type,c6_singletons,41,vote_cosine,mrr,0.005670768610558728,0.0,0.005670768610558728,0.005670768610558728
+frozen_secondary,orphanet:75496,Ehlers-Danlos syndrome progeroid type,c6_singletons,41,vote_cosine,hits10,0.0,0.0,0.0,0.0
+frozen_secondary,orphanet:75496,Ehlers-Danlos syndrome progeroid type,c6_singletons,41,vote_cosine,hits100,0.1951219512195122,0.0,0.1951219512195122,0.1951219512195122
+frozen_secondary,orphanet:75496,Ehlers-Danlos syndrome progeroid type,c6_singletons,41,vote_cosine,mean_rank,2301.3658536585367,0.0,2301.3658536585367,2301.3658536585367
+frozen_secondary,orphanet:75496,Ehlers-Danlos syndrome progeroid type,c6_singletons,41,vote_jaccard,mrr,0.0036293270996280253,0.0,0.0036293270996280258,0.0036293270996280258
+frozen_secondary,orphanet:75496,Ehlers-Danlos syndrome progeroid type,c6_singletons,41,vote_jaccard,hits10,0.0,0.0,0.0,0.0
+frozen_secondary,orphanet:75496,Ehlers-Danlos syndrome progeroid type,c6_singletons,41,vote_jaccard,hits100,0.04878048780487805,0.0,0.04878048780487805,0.04878048780487805
+frozen_secondary,orphanet:75496,Ehlers-Danlos syndrome progeroid type,c6_singletons,41,vote_jaccard,mean_rank,2355.317073170732,0.0,2355.317073170732,2355.317073170732
+frozen_secondary,orphanet:75496,Ehlers-Danlos syndrome progeroid type,c6_singletons,41,biopathnet,mrr,0.009278871107218022,0.0,0.009278871107218022,0.009278871107218022
+frozen_secondary,orphanet:75496,Ehlers-Danlos syndrome progeroid type,c6_singletons,41,biopathnet,hits10,0.0,0.0,0.0,0.0
+frozen_secondary,orphanet:75496,Ehlers-Danlos syndrome progeroid type,c6_singletons,41,biopathnet,hits100,0.24390243902439024,0.0,0.24390243902439024,0.24390243902439024
+frozen_secondary,orphanet:75496,Ehlers-Danlos syndrome progeroid type,c6_singletons,41,biopathnet,mean_rank,1572.9268292682927,0.0,1572.9268292682927,1572.9268292682927
+frozen_secondary,orphanet:75496,Ehlers-Danlos syndrome progeroid type,c6_singletons,41,consensus,mrr,0.008406221545968363,0.0,0.008406221545968363,0.008406221545968363
+frozen_secondary,orphanet:75496,Ehlers-Danlos syndrome progeroid type,c6_singletons,41,consensus,hits10,0.0,0.0,0.0,0.0
+frozen_secondary,orphanet:75496,Ehlers-Danlos syndrome progeroid type,c6_singletons,41,consensus,hits100,0.1951219512195122,0.0,0.1951219512195122,0.1951219512195122
+frozen_secondary,orphanet:75496,Ehlers-Danlos syndrome progeroid type,c6_singletons,41,consensus,mean_rank,1783.0975609756097,0.0,1783.0975609756097,1783.0975609756097
+frozen_secondary,mondo:0000828,juvenile-onset Parkinson disease,c3_pd,170,ensemble,mrr,0.008535600857932809,0.002474430508904678,0.005336528445661318,0.011538456229096347
+frozen_secondary,mondo:0000828,juvenile-onset Parkinson disease,c3_pd,170,ensemble,hits10,0.01411764705882353,0.008921029934178294,0.0058823529411764705,0.029411764705882353
+frozen_secondary,mondo:0000828,juvenile-onset Parkinson disease,c3_pd,170,ensemble,hits100,0.1411764705882353,0.034046579125853606,0.09411764705882353,0.18823529411764706
+frozen_secondary,mondo:0000828,juvenile-onset Parkinson disease,c3_pd,170,ensemble,mean_rank,2317.990588235294,23.939419143482475,2286.788235294118,2353.8705882352942
+frozen_secondary,mondo:0000828,juvenile-onset Parkinson disease,c3_pd,170,gbm,mrr,0.008535600857932809,0.002474430508904678,0.005336528445661318,0.011538456229096347
+frozen_secondary,mondo:0000828,juvenile-onset Parkinson disease,c3_pd,170,gbm,hits10,0.01411764705882353,0.008921029934178294,0.0058823529411764705,0.029411764705882353
+frozen_secondary,mondo:0000828,juvenile-onset Parkinson disease,c3_pd,170,gbm,hits100,0.1411764705882353,0.034046579125853606,0.09411764705882353,0.18823529411764706
+frozen_secondary,mondo:0000828,juvenile-onset Parkinson disease,c3_pd,170,gbm,mean_rank,2317.990588235294,23.939419143482475,2286.788235294118,2353.8705882352942
+frozen_secondary,mondo:0000828,juvenile-onset Parkinson disease,c3_pd,170,mf_pheno,mrr,5.943536404160475e-05,0.0,5.9435364041604746e-05,5.9435364041604746e-05
+frozen_secondary,mondo:0000828,juvenile-onset Parkinson disease,c3_pd,170,mf_pheno,hits10,0.0,0.0,0.0,0.0
+frozen_secondary,mondo:0000828,juvenile-onset Parkinson disease,c3_pd,170,mf_pheno,hits100,0.0,0.0,0.0,0.0
+frozen_secondary,mondo:0000828,juvenile-onset Parkinson disease,c3_pd,170,mf_pheno,mean_rank,16825.0,0.0,16825.0,16825.0
+frozen_secondary,mondo:0000828,juvenile-onset Parkinson disease,c3_pd,170,vote_cosine,mrr,5.943536404160475e-05,0.0,5.9435364041604746e-05,5.9435364041604746e-05
+frozen_secondary,mondo:0000828,juvenile-onset Parkinson disease,c3_pd,170,vote_cosine,hits10,0.0,0.0,0.0,0.0
+frozen_secondary,mondo:0000828,juvenile-onset Parkinson disease,c3_pd,170,vote_cosine,hits100,0.0,0.0,0.0,0.0
+frozen_secondary,mondo:0000828,juvenile-onset Parkinson disease,c3_pd,170,vote_cosine,mean_rank,16825.0,0.0,16825.0,16825.0
+frozen_secondary,mondo:0000828,juvenile-onset Parkinson disease,c3_pd,170,vote_jaccard,mrr,5.943536404160475e-05,0.0,5.9435364041604746e-05,5.9435364041604746e-05
+frozen_secondary,mondo:0000828,juvenile-onset Parkinson disease,c3_pd,170,vote_jaccard,hits10,0.0,0.0,0.0,0.0
+frozen_secondary,mondo:0000828,juvenile-onset Parkinson disease,c3_pd,170,vote_jaccard,hits100,0.0,0.0,0.0,0.0
+frozen_secondary,mondo:0000828,juvenile-onset Parkinson disease,c3_pd,170,vote_jaccard,mean_rank,16825.0,0.0,16825.0,16825.0
+frozen_secondary,mondo:0000828,juvenile-onset Parkinson disease,c3_pd,170,biopathnet,mrr,0.011053480283259214,0.0,0.011053480283259214,0.011053480283259214
+frozen_secondary,mondo:0000828,juvenile-onset Parkinson disease,c3_pd,170,biopathnet,hits10,0.011764705882352941,0.0,0.011764705882352941,0.011764705882352941
+frozen_secondary,mondo:0000828,juvenile-onset Parkinson disease,c3_pd,170,biopathnet,hits100,0.08823529411764706,0.0,0.08823529411764706,0.08823529411764706
+frozen_secondary,mondo:0000828,juvenile-onset Parkinson disease,c3_pd,170,biopathnet,mean_rank,3215.752941176471,0.0,3215.752941176471,3215.752941176471
+frozen_secondary,mondo:0000828,juvenile-onset Parkinson disease,c3_pd,170,consensus,mrr,0.005135207305330579,0.0,0.005135207305330579,0.005135207305330579
+frozen_secondary,mondo:0000828,juvenile-onset Parkinson disease,c3_pd,170,consensus,hits10,0.01764705882352941,0.0,0.01764705882352941,0.01764705882352941
+frozen_secondary,mondo:0000828,juvenile-onset Parkinson disease,c3_pd,170,consensus,hits100,0.08235294117647059,0.0,0.08235294117647059,0.08235294117647059
+frozen_secondary,mondo:0000828,juvenile-onset Parkinson disease,c3_pd,170,consensus,mean_rank,3054.929411764706,0.0,3054.929411764706,3054.929411764706
+frozen_secondary,mondo:0017279,young-onset Parkinson disease,c3_pd,188,ensemble,mrr,0.00963045117921548,0.002157403851504647,0.00688147825815935,0.01237706277454085
+frozen_secondary,mondo:0017279,young-onset Parkinson disease,c3_pd,188,ensemble,hits10,0.019148936170212766,0.010368930154052089,0.005319148936170213,0.031914893617021274
+frozen_secondary,mondo:0017279,young-onset Parkinson disease,c3_pd,188,ensemble,hits100,0.16170212765957448,0.024259051597853992,0.13297872340425532,0.18617021276595744
+frozen_secondary,mondo:0017279,young-onset Parkinson disease,c3_pd,188,ensemble,mean_rank,2194.9382978723406,26.23593567913492,2162.872340425532,2216.3936170212764
+frozen_secondary,mondo:0017279,young-onset Parkinson disease,c3_pd,188,gbm,mrr,0.00963045117921548,0.002157403851504647,0.00688147825815935,0.01237706277454085
+frozen_secondary,mondo:0017279,young-onset Parkinson disease,c3_pd,188,gbm,hits10,0.019148936170212766,0.010368930154052089,0.005319148936170213,0.031914893617021274
+frozen_secondary,mondo:0017279,young-onset Parkinson disease,c3_pd,188,gbm,hits100,0.16170212765957448,0.024259051597853992,0.13297872340425532,0.18617021276595744
+frozen_secondary,mondo:0017279,young-onset Parkinson disease,c3_pd,188,gbm,mean_rank,2194.9382978723406,26.23593567913492,2162.872340425532,2216.3936170212764
+frozen_secondary,mondo:0017279,young-onset Parkinson disease,c3_pd,188,mf_pheno,mrr,5.9506099375185966e-05,0.0,5.9506099375185966e-05,5.9506099375185966e-05
+frozen_secondary,mondo:0017279,young-onset Parkinson disease,c3_pd,188,mf_pheno,hits10,0.0,0.0,0.0,0.0
+frozen_secondary,mondo:0017279,young-onset Parkinson disease,c3_pd,188,mf_pheno,hits100,0.0,0.0,0.0,0.0
+frozen_secondary,mondo:0017279,young-onset Parkinson disease,c3_pd,188,mf_pheno,mean_rank,16805.0,0.0,16805.0,16805.0
+frozen_secondary,mondo:0017279,young-onset Parkinson disease,c3_pd,188,vote_cosine,mrr,5.9506099375185966e-05,0.0,5.9506099375185966e-05,5.9506099375185966e-05
+frozen_secondary,mondo:0017279,young-onset Parkinson disease,c3_pd,188,vote_cosine,hits10,0.0,0.0,0.0,0.0
+frozen_secondary,mondo:0017279,young-onset Parkinson disease,c3_pd,188,vote_cosine,hits100,0.0,0.0,0.0,0.0
+frozen_secondary,mondo:0017279,young-onset Parkinson disease,c3_pd,188,vote_cosine,mean_rank,16805.0,0.0,16805.0,16805.0
+frozen_secondary,mondo:0017279,young-onset Parkinson disease,c3_pd,188,vote_jaccard,mrr,5.9506099375185966e-05,0.0,5.9506099375185966e-05,5.9506099375185966e-05
+frozen_secondary,mondo:0017279,young-onset Parkinson disease,c3_pd,188,vote_jaccard,hits10,0.0,0.0,0.0,0.0
+frozen_secondary,mondo:0017279,young-onset Parkinson disease,c3_pd,188,vote_jaccard,hits100,0.0,0.0,0.0,0.0
+frozen_secondary,mondo:0017279,young-onset Parkinson disease,c3_pd,188,vote_jaccard,mean_rank,16805.0,0.0,16805.0,16805.0
+frozen_secondary,mondo:0017279,young-onset Parkinson disease,c3_pd,188,biopathnet,mrr,0.01628836838620494,0.0,0.01628836838620494,0.01628836838620494
+frozen_secondary,mondo:0017279,young-onset Parkinson disease,c3_pd,188,biopathnet,hits10,0.010638297872340425,0.0,0.010638297872340425,0.010638297872340425
+frozen_secondary,mondo:0017279,young-onset Parkinson disease,c3_pd,188,biopathnet,hits100,0.13297872340425532,0.0,0.13297872340425532,0.13297872340425532
+frozen_secondary,mondo:0017279,young-onset Parkinson disease,c3_pd,188,biopathnet,mean_rank,2287.9148936170213,0.0,2287.9148936170213,2287.9148936170213
+frozen_secondary,mondo:0017279,young-onset Parkinson disease,c3_pd,188,consensus,mrr,0.005314603754226711,0.0,0.005314603754226711,0.005314603754226711
+frozen_secondary,mondo:0017279,young-onset Parkinson disease,c3_pd,188,consensus,hits10,0.010638297872340425,0.0,0.010638297872340425,0.010638297872340425
+frozen_secondary,mondo:0017279,young-onset Parkinson disease,c3_pd,188,consensus,hits100,0.06914893617021277,0.0,0.06914893617021277,0.06914893617021277
+frozen_secondary,mondo:0017279,young-onset Parkinson disease,c3_pd,188,consensus,mean_rank,2726.808510638298,0.0,2726.808510638298,2726.808510638298
+frozen_secondary,mondo:0100087,familial Alzheimer disease,c2_ad_familial,336,ensemble,mrr,0.009473234388777285,0.003768945241403597,0.00534371302274732,0.013806301014819373
+frozen_secondary,mondo:0100087,familial Alzheimer disease,c2_ad_familial,336,ensemble,hits10,0.02142857142857143,0.006099375455928332,0.011904761904761904,0.026785714285714284
+frozen_secondary,mondo:0100087,familial Alzheimer disease,c2_ad_familial,336,ensemble,hits100,0.1005952380952381,0.0057248166850212305,0.09226190476190477,0.10714285714285714
+frozen_secondary,mondo:0100087,familial Alzheimer disease,c2_ad_familial,336,ensemble,mean_rank,2443.9708333333338,14.440823889004779,2423.4285714285716,2463.8869047619046
+frozen_secondary,mondo:0100087,familial Alzheimer disease,c2_ad_familial,336,gbm,mrr,0.009473234388777285,0.003768945241403597,0.00534371302274732,0.013806301014819373
+frozen_secondary,mondo:0100087,familial Alzheimer disease,c2_ad_familial,336,gbm,hits10,0.02142857142857143,0.006099375455928332,0.011904761904761904,0.026785714285714284
+frozen_secondary,mondo:0100087,familial Alzheimer disease,c2_ad_familial,336,gbm,hits100,0.1005952380952381,0.0057248166850212305,0.09226190476190477,0.10714285714285714
+frozen_secondary,mondo:0100087,familial Alzheimer disease,c2_ad_familial,336,gbm,mean_rank,2443.9708333333338,14.440823889004779,2423.4285714285716,2463.8869047619046
+frozen_secondary,mondo:0100087,familial Alzheimer disease,c2_ad_familial,336,mf_pheno,mrr,6.0433915513386126e-05,0.0,6.0433915513386126e-05,6.0433915513386126e-05
+frozen_secondary,mondo:0100087,familial Alzheimer disease,c2_ad_familial,336,mf_pheno,hits10,0.0,0.0,0.0,0.0
+frozen_secondary,mondo:0100087,familial Alzheimer disease,c2_ad_familial,336,mf_pheno,hits100,0.0,0.0,0.0,0.0
+frozen_secondary,mondo:0100087,familial Alzheimer disease,c2_ad_familial,336,mf_pheno,mean_rank,16547.0,0.0,16547.0,16547.0
+frozen_secondary,mondo:0100087,familial Alzheimer disease,c2_ad_familial,336,vote_cosine,mrr,6.0433915513386126e-05,0.0,6.0433915513386126e-05,6.0433915513386126e-05
+frozen_secondary,mondo:0100087,familial Alzheimer disease,c2_ad_familial,336,vote_cosine,hits10,0.0,0.0,0.0,0.0
+frozen_secondary,mondo:0100087,familial Alzheimer disease,c2_ad_familial,336,vote_cosine,hits100,0.0,0.0,0.0,0.0
+frozen_secondary,mondo:0100087,familial Alzheimer disease,c2_ad_familial,336,vote_cosine,mean_rank,16547.0,0.0,16547.0,16547.0
+frozen_secondary,mondo:0100087,familial Alzheimer disease,c2_ad_familial,336,vote_jaccard,mrr,6.0433915513386126e-05,0.0,6.0433915513386126e-05,6.0433915513386126e-05
+frozen_secondary,mondo:0100087,familial Alzheimer disease,c2_ad_familial,336,vote_jaccard,hits10,0.0,0.0,0.0,0.0
+frozen_secondary,mondo:0100087,familial Alzheimer disease,c2_ad_familial,336,vote_jaccard,hits100,0.0,0.0,0.0,0.0
+frozen_secondary,mondo:0100087,familial Alzheimer disease,c2_ad_familial,336,vote_jaccard,mean_rank,16547.0,0.0,16547.0,16547.0
+frozen_secondary,mondo:0100087,familial Alzheimer disease,c2_ad_familial,336,biopathnet,mrr,0.0064079480133767495,0.0,0.006407948013376749,0.006407948013376749
+frozen_secondary,mondo:0100087,familial Alzheimer disease,c2_ad_familial,336,biopathnet,hits10,0.017857142857142856,0.0,0.017857142857142856,0.017857142857142856
+frozen_secondary,mondo:0100087,familial Alzheimer disease,c2_ad_familial,336,biopathnet,hits100,0.09523809523809523,0.0,0.09523809523809523,0.09523809523809523
+frozen_secondary,mondo:0100087,familial Alzheimer disease,c2_ad_familial,336,biopathnet,mean_rank,2082.2916666666665,0.0,2082.2916666666665,2082.2916666666665
+frozen_secondary,mondo:0100087,familial Alzheimer disease,c2_ad_familial,336,consensus,mrr,0.010056473979295735,0.0,0.010056473979295735,0.010056473979295735
+frozen_secondary,mondo:0100087,familial Alzheimer disease,c2_ad_familial,336,consensus,hits10,0.023809523809523808,0.0,0.023809523809523808,0.023809523809523808
+frozen_secondary,mondo:0100087,familial Alzheimer disease,c2_ad_familial,336,consensus,hits100,0.11607142857142858,0.0,0.11607142857142858,0.11607142857142858
+frozen_secondary,mondo:0100087,familial Alzheimer disease,c2_ad_familial,336,consensus,mean_rank,2224.776785714286,0.0,2224.776785714286,2224.776785714286
+frozen_secondary,mondo:0015140,early-onset autosomal dominant Alzheimer disease,c2_ad_familial,144,ensemble,mrr,0.014311075046855448,0.01008700571824279,0.004194981022930297,0.027130135990697614
+frozen_secondary,mondo:0015140,early-onset autosomal dominant Alzheimer disease,c2_ad_familial,144,ensemble,hits10,0.01666666666666667,0.016724436914989302,0.0,0.034722222222222224
+frozen_secondary,mondo:0015140,early-onset autosomal dominant Alzheimer disease,c2_ad_familial,144,ensemble,hits100,0.08472222222222223,0.0058101390731533,0.0763888888888889,0.09027777777777778
+frozen_secondary,mondo:0015140,early-onset autosomal dominant Alzheimer disease,c2_ad_familial,144,ensemble,mean_rank,2617.070833333333,27.977991739898798,2586.6388888888887,2653.215277777778
+frozen_secondary,mondo:0015140,early-onset autosomal dominant Alzheimer disease,c2_ad_familial,144,gbm,mrr,0.014311075046855448,0.01008700571824279,0.004194981022930297,0.027130135990697614
+frozen_secondary,mondo:0015140,early-onset autosomal dominant Alzheimer disease,c2_ad_familial,144,gbm,hits10,0.01666666666666667,0.016724436914989302,0.0,0.034722222222222224
+frozen_secondary,mondo:0015140,early-onset autosomal dominant Alzheimer disease,c2_ad_familial,144,gbm,hits100,0.08472222222222223,0.0058101390731533,0.0763888888888889,0.09027777777777778
+frozen_secondary,mondo:0015140,early-onset autosomal dominant Alzheimer disease,c2_ad_familial,144,gbm,mean_rank,2617.070833333333,27.977991739898798,2586.6388888888887,2653.215277777778
+frozen_secondary,mondo:0015140,early-onset autosomal dominant Alzheimer disease,c2_ad_familial,144,mf_pheno,mrr,5.957700327673518e-05,0.0,5.9577003276735175e-05,5.9577003276735175e-05
+frozen_secondary,mondo:0015140,early-onset autosomal dominant Alzheimer disease,c2_ad_familial,144,mf_pheno,hits10,0.0,0.0,0.0,0.0
+frozen_secondary,mondo:0015140,early-onset autosomal dominant Alzheimer disease,c2_ad_familial,144,mf_pheno,hits100,0.0,0.0,0.0,0.0
+frozen_secondary,mondo:0015140,early-onset autosomal dominant Alzheimer disease,c2_ad_familial,144,mf_pheno,mean_rank,16785.0,0.0,16785.0,16785.0
+frozen_secondary,mondo:0015140,early-onset autosomal dominant Alzheimer disease,c2_ad_familial,144,vote_cosine,mrr,5.957700327673518e-05,0.0,5.9577003276735175e-05,5.9577003276735175e-05
+frozen_secondary,mondo:0015140,early-onset autosomal dominant Alzheimer disease,c2_ad_familial,144,vote_cosine,hits10,0.0,0.0,0.0,0.0
+frozen_secondary,mondo:0015140,early-onset autosomal dominant Alzheimer disease,c2_ad_familial,144,vote_cosine,hits100,0.0,0.0,0.0,0.0
+frozen_secondary,mondo:0015140,early-onset autosomal dominant Alzheimer disease,c2_ad_familial,144,vote_cosine,mean_rank,16785.0,0.0,16785.0,16785.0
+frozen_secondary,mondo:0015140,early-onset autosomal dominant Alzheimer disease,c2_ad_familial,144,vote_jaccard,mrr,5.957700327673518e-05,0.0,5.9577003276735175e-05,5.9577003276735175e-05
+frozen_secondary,mondo:0015140,early-onset autosomal dominant Alzheimer disease,c2_ad_familial,144,vote_jaccard,hits10,0.0,0.0,0.0,0.0
+frozen_secondary,mondo:0015140,early-onset autosomal dominant Alzheimer disease,c2_ad_familial,144,vote_jaccard,hits100,0.0,0.0,0.0,0.0
+frozen_secondary,mondo:0015140,early-onset autosomal dominant Alzheimer disease,c2_ad_familial,144,vote_jaccard,mean_rank,16785.0,0.0,16785.0,16785.0
+frozen_secondary,mondo:0015140,early-onset autosomal dominant Alzheimer disease,c2_ad_familial,144,biopathnet,mrr,0.008108776642236866,0.0,0.008108776642236866,0.008108776642236866
+frozen_secondary,mondo:0015140,early-onset autosomal dominant Alzheimer disease,c2_ad_familial,144,biopathnet,hits10,0.020833333333333332,0.0,0.020833333333333332,0.020833333333333332
+frozen_secondary,mondo:0015140,early-onset autosomal dominant Alzheimer disease,c2_ad_familial,144,biopathnet,hits100,0.08333333333333333,0.0,0.08333333333333333,0.08333333333333333
+frozen_secondary,mondo:0015140,early-onset autosomal dominant Alzheimer disease,c2_ad_familial,144,biopathnet,mean_rank,2819.6319444444443,0.0,2819.6319444444443,2819.6319444444443
+frozen_secondary,mondo:0015140,early-onset autosomal dominant Alzheimer disease,c2_ad_familial,144,consensus,mrr,0.022219642941155155,0.0,0.022219642941155155,0.022219642941155155
+frozen_secondary,mondo:0015140,early-onset autosomal dominant Alzheimer disease,c2_ad_familial,144,consensus,hits10,0.034722222222222224,0.0,0.034722222222222224,0.034722222222222224
+frozen_secondary,mondo:0015140,early-onset autosomal dominant Alzheimer disease,c2_ad_familial,144,consensus,hits100,0.11805555555555555,0.0,0.11805555555555555,0.11805555555555555
+frozen_secondary,mondo:0015140,early-onset autosomal dominant Alzheimer disease,c2_ad_familial,144,consensus,mean_rank,2667.2013888888887,0.0,2667.2013888888887,2667.2013888888887
+frozen_secondary,mondo:0018911,maturity-onset diabetes of the young,c4_mody,319,ensemble,mrr,0.0026464851458818306,0.0006733970901382587,0.0017419202534468962,0.0035072817126794377
+frozen_secondary,mondo:0018911,maturity-onset diabetes of the young,c4_mody,319,ensemble,hits10,0.003134796238244514,0.003134796238244514,0.0,0.006269592476489028
+frozen_secondary,mondo:0018911,maturity-onset diabetes of the young,c4_mody,319,ensemble,hits100,0.045768025078369905,0.005694640164446694,0.04075235109717868,0.05329153605015674
+frozen_secondary,mondo:0018911,maturity-onset diabetes of the young,c4_mody,319,ensemble,mean_rank,3578.4645768025075,12.804549321572562,3556.4576802507836,3586.87460815047
+frozen_secondary,mondo:0018911,maturity-onset diabetes of the young,c4_mody,319,gbm,mrr,0.0026464851458818306,0.0006733970901382587,0.0017419202534468962,0.0035072817126794377
+frozen_secondary,mondo:0018911,maturity-onset diabetes of the young,c4_mody,319,gbm,hits10,0.003134796238244514,0.003134796238244514,0.0,0.006269592476489028
+frozen_secondary,mondo:0018911,maturity-onset diabetes of the young,c4_mody,319,gbm,hits100,0.045768025078369905,0.005694640164446694,0.04075235109717868,0.05329153605015674
+frozen_secondary,mondo:0018911,maturity-onset diabetes of the young,c4_mody,319,gbm,mean_rank,3578.4645768025075,12.804549321572562,3556.4576802507836,3586.87460815047
+frozen_secondary,mondo:0018911,maturity-onset diabetes of the young,c4_mody,319,mf_pheno,mrr,5.997361161089121e-05,0.0,5.997361161089121e-05,5.997361161089121e-05
+frozen_secondary,mondo:0018911,maturity-onset diabetes of the young,c4_mody,319,mf_pheno,hits10,0.0,0.0,0.0,0.0
+frozen_secondary,mondo:0018911,maturity-onset diabetes of the young,c4_mody,319,mf_pheno,hits100,0.0,0.0,0.0,0.0
+frozen_secondary,mondo:0018911,maturity-onset diabetes of the young,c4_mody,319,mf_pheno,mean_rank,16674.0,0.0,16674.0,16674.0
+frozen_secondary,mondo:0018911,maturity-onset diabetes of the young,c4_mody,319,vote_cosine,mrr,5.997361161089121e-05,0.0,5.997361161089121e-05,5.997361161089121e-05
+frozen_secondary,mondo:0018911,maturity-onset diabetes of the young,c4_mody,319,vote_cosine,hits10,0.0,0.0,0.0,0.0
+frozen_secondary,mondo:0018911,maturity-onset diabetes of the young,c4_mody,319,vote_cosine,hits100,0.0,0.0,0.0,0.0
+frozen_secondary,mondo:0018911,maturity-onset diabetes of the young,c4_mody,319,vote_cosine,mean_rank,16674.0,0.0,16674.0,16674.0
+frozen_secondary,mondo:0018911,maturity-onset diabetes of the young,c4_mody,319,vote_jaccard,mrr,5.997361161089121e-05,0.0,5.997361161089121e-05,5.997361161089121e-05
+frozen_secondary,mondo:0018911,maturity-onset diabetes of the young,c4_mody,319,vote_jaccard,hits10,0.0,0.0,0.0,0.0
+frozen_secondary,mondo:0018911,maturity-onset diabetes of the young,c4_mody,319,vote_jaccard,hits100,0.0,0.0,0.0,0.0
+frozen_secondary,mondo:0018911,maturity-onset diabetes of the young,c4_mody,319,vote_jaccard,mean_rank,16674.0,0.0,16674.0,16674.0
+frozen_secondary,mondo:0018911,maturity-onset diabetes of the young,c4_mody,319,biopathnet,mrr,0.08118304552536659,0.0,0.08118304552536659,0.08118304552536659
+frozen_secondary,mondo:0018911,maturity-onset diabetes of the young,c4_mody,319,biopathnet,hits10,0.08463949843260188,0.0,0.08463949843260188,0.08463949843260188
+frozen_secondary,mondo:0018911,maturity-onset diabetes of the young,c4_mody,319,biopathnet,hits100,0.12225705329153605,0.0,0.12225705329153605,0.12225705329153605
+frozen_secondary,mondo:0018911,maturity-onset diabetes of the young,c4_mody,319,biopathnet,mean_rank,3672.724137931035,0.0,3672.7241379310344,3672.7241379310344
+frozen_secondary,mondo:0018911,maturity-onset diabetes of the young,c4_mody,319,consensus,mrr,0.02043473990168116,0.0,0.02043473990168116,0.02043473990168116
+frozen_secondary,mondo:0018911,maturity-onset diabetes of the young,c4_mody,319,consensus,hits10,0.02821316614420063,0.0,0.02821316614420063,0.02821316614420063
+frozen_secondary,mondo:0018911,maturity-onset diabetes of the young,c4_mody,319,consensus,hits100,0.0877742946708464,0.0,0.0877742946708464,0.0877742946708464
+frozen_secondary,mondo:0018911,maturity-onset diabetes of the young,c4_mody,319,consensus,mean_rank,3441.7836990595615,0.0,3441.783699059561,3441.783699059561
+frozen_secondary,mondo:0020525,transient neonatal diabetes mellitus,c5_ndm,498,ensemble,mrr,0.0008718115373417872,9.502777118116595e-05,0.0007700006377278177,0.001024772725484334
+frozen_secondary,mondo:0020525,transient neonatal diabetes mellitus,c5_ndm,498,ensemble,hits10,0.0,0.0,0.0,0.0
+frozen_secondary,mondo:0020525,transient neonatal diabetes mellitus,c5_ndm,498,ensemble,hits100,0.016867469879518072,0.005785084454171861,0.012048192771084338,0.024096385542168676
+frozen_secondary,mondo:0020525,transient neonatal diabetes mellitus,c5_ndm,498,ensemble,mean_rank,6525.34859437751,14.955356973822974,6507.495983935743,6540.779116465864
+frozen_secondary,mondo:0020525,transient neonatal diabetes mellitus,c5_ndm,498,gbm,mrr,0.0008718115373417872,9.502777118116595e-05,0.0007700006377278177,0.001024772725484334
+frozen_secondary,mondo:0020525,transient neonatal diabetes mellitus,c5_ndm,498,gbm,hits10,0.0,0.0,0.0,0.0
+frozen_secondary,mondo:0020525,transient neonatal diabetes mellitus,c5_ndm,498,gbm,hits100,0.016867469879518072,0.005785084454171861,0.012048192771084338,0.024096385542168676
+frozen_secondary,mondo:0020525,transient neonatal diabetes mellitus,c5_ndm,498,gbm,mean_rank,6525.34859437751,14.955356973822974,6507.495983935743,6540.779116465864
+frozen_secondary,mondo:0020525,transient neonatal diabetes mellitus,c5_ndm,498,mf_pheno,mrr,6.073489219556636e-05,0.0,6.073489219556635e-05,6.073489219556635e-05
+frozen_secondary,mondo:0020525,transient neonatal diabetes mellitus,c5_ndm,498,mf_pheno,hits10,0.0,0.0,0.0,0.0
+frozen_secondary,mondo:0020525,transient neonatal diabetes mellitus,c5_ndm,498,mf_pheno,hits100,0.0,0.0,0.0,0.0
+frozen_secondary,mondo:0020525,transient neonatal diabetes mellitus,c5_ndm,498,mf_pheno,mean_rank,16465.0,0.0,16465.0,16465.0
+frozen_secondary,mondo:0020525,transient neonatal diabetes mellitus,c5_ndm,498,vote_cosine,mrr,6.073489219556636e-05,0.0,6.073489219556635e-05,6.073489219556635e-05
+frozen_secondary,mondo:0020525,transient neonatal diabetes mellitus,c5_ndm,498,vote_cosine,hits10,0.0,0.0,0.0,0.0
+frozen_secondary,mondo:0020525,transient neonatal diabetes mellitus,c5_ndm,498,vote_cosine,hits100,0.0,0.0,0.0,0.0
+frozen_secondary,mondo:0020525,transient neonatal diabetes mellitus,c5_ndm,498,vote_cosine,mean_rank,16465.0,0.0,16465.0,16465.0
+frozen_secondary,mondo:0020525,transient neonatal diabetes mellitus,c5_ndm,498,vote_jaccard,mrr,6.073489219556636e-05,0.0,6.073489219556635e-05,6.073489219556635e-05
+frozen_secondary,mondo:0020525,transient neonatal diabetes mellitus,c5_ndm,498,vote_jaccard,hits10,0.0,0.0,0.0,0.0
+frozen_secondary,mondo:0020525,transient neonatal diabetes mellitus,c5_ndm,498,vote_jaccard,hits100,0.0,0.0,0.0,0.0
+frozen_secondary,mondo:0020525,transient neonatal diabetes mellitus,c5_ndm,498,vote_jaccard,mean_rank,16465.0,0.0,16465.0,16465.0
+frozen_secondary,mondo:0020525,transient neonatal diabetes mellitus,c5_ndm,498,biopathnet,mrr,0.0014524473855269796,0.0,0.0014524473855269796,0.0014524473855269796
+frozen_secondary,mondo:0020525,transient neonatal diabetes mellitus,c5_ndm,498,biopathnet,hits10,0.002008032128514056,0.0,0.002008032128514056,0.002008032128514056
+frozen_secondary,mondo:0020525,transient neonatal diabetes mellitus,c5_ndm,498,biopathnet,hits100,0.02610441767068273,0.0,0.02610441767068273,0.02610441767068273
+frozen_secondary,mondo:0020525,transient neonatal diabetes mellitus,c5_ndm,498,biopathnet,mean_rank,6147.004016064257,0.0,6147.004016064257,6147.004016064257
+frozen_secondary,mondo:0020525,transient neonatal diabetes mellitus,c5_ndm,498,consensus,mrr,0.001405731594475683,0.0,0.001405731594475683,0.001405731594475683
+frozen_secondary,mondo:0020525,transient neonatal diabetes mellitus,c5_ndm,498,consensus,hits10,0.0,0.0,0.0,0.0
+frozen_secondary,mondo:0020525,transient neonatal diabetes mellitus,c5_ndm,498,consensus,hits100,0.02610441767068273,0.0,0.02610441767068273,0.02610441767068273
+frozen_secondary,mondo:0020525,transient neonatal diabetes mellitus,c5_ndm,498,consensus,mean_rank,5952.77108433735,0.0,5952.77108433735,5952.77108433735
+frozen_secondary,mondo:0012480,diabetes mellitus transient neonatal 2,c5_ndm,178,ensemble,mrr,0.01401041677938801,0.002328648905493164,0.012171945751979513,0.016594471480026355
+frozen_secondary,mondo:0012480,diabetes mellitus transient neonatal 2,c5_ndm,178,ensemble,hits10,0.03146067415730337,0.003077093019691944,0.028089887640449437,0.033707865168539325
+frozen_secondary,mondo:0012480,diabetes mellitus transient neonatal 2,c5_ndm,178,ensemble,hits100,0.04943820224719101,0.0025124359297750446,0.0449438202247191,0.05056179775280899
+frozen_secondary,mondo:0012480,diabetes mellitus transient neonatal 2,c5_ndm,178,ensemble,mean_rank,6911.904494382022,89.76135484583317,6754.20786516854,6963.011235955056
+frozen_secondary,mondo:0012480,diabetes mellitus transient neonatal 2,c5_ndm,178,gbm,mrr,0.006496570230658523,0.0017469400443329772,0.005092790756105542,0.009411136390795095
+frozen_secondary,mondo:0012480,diabetes mellitus transient neonatal 2,c5_ndm,178,gbm,hits10,0.02696629213483146,0.007324946522699605,0.016853932584269662,0.033707865168539325
+frozen_secondary,mondo:0012480,diabetes mellitus transient neonatal 2,c5_ndm,178,gbm,hits100,0.05280898876404494,0.006405479916287292,0.0449438202247191,0.06179775280898876
+frozen_secondary,mondo:0012480,diabetes mellitus transient neonatal 2,c5_ndm,178,gbm,mean_rank,6557.496629213483,52.985727230215964,6493.028089887641,6608.41011235955
+frozen_secondary,mondo:0012480,diabetes mellitus transient neonatal 2,c5_ndm,178,mf_pheno,mrr,0.016415921064311823,0.0018829278792961129,0.0149348807213741,0.018496788768022993
+frozen_secondary,mondo:0012480,diabetes mellitus transient neonatal 2,c5_ndm,178,mf_pheno,hits10,0.0348314606741573,0.0025124359297750446,0.033707865168539325,0.03932584269662921
+frozen_secondary,mondo:0012480,diabetes mellitus transient neonatal 2,c5_ndm,178,mf_pheno,hits100,0.05168539325842696,0.0025124359297750446,0.05056179775280899,0.056179775280898875
+frozen_secondary,mondo:0012480,diabetes mellitus transient neonatal 2,c5_ndm,178,mf_pheno,mean_rank,8954.320224719102,333.42340503384827,8407.280898876405,9262.32584269663
+frozen_secondary,mondo:0012480,diabetes mellitus transient neonatal 2,c5_ndm,178,vote_cosine,mrr,0.013130084773304171,0.0,0.013130084773304171,0.013130084773304171
+frozen_secondary,mondo:0012480,diabetes mellitus transient neonatal 2,c5_ndm,178,vote_cosine,hits10,0.02247191011235955,0.0,0.02247191011235955,0.02247191011235955
+frozen_secondary,mondo:0012480,diabetes mellitus transient neonatal 2,c5_ndm,178,vote_cosine,hits100,0.03932584269662921,0.0,0.03932584269662921,0.03932584269662921
+frozen_secondary,mondo:0012480,diabetes mellitus transient neonatal 2,c5_ndm,178,vote_cosine,mean_rank,11076.887640449439,0.0,11076.887640449439,11076.887640449439
+frozen_secondary,mondo:0012480,diabetes mellitus transient neonatal 2,c5_ndm,178,vote_jaccard,mrr,0.00812161906012982,0.0,0.00812161906012982,0.00812161906012982
+frozen_secondary,mondo:0012480,diabetes mellitus transient neonatal 2,c5_ndm,178,vote_jaccard,hits10,0.016853932584269662,0.0,0.016853932584269662,0.016853932584269662
+frozen_secondary,mondo:0012480,diabetes mellitus transient neonatal 2,c5_ndm,178,vote_jaccard,hits100,0.02808988764044944,0.0,0.028089887640449437,0.028089887640449437
+frozen_secondary,mondo:0012480,diabetes mellitus transient neonatal 2,c5_ndm,178,vote_jaccard,mean_rank,11104.41011235955,0.0,11104.41011235955,11104.41011235955
+frozen_secondary,mondo:0012480,diabetes mellitus transient neonatal 2,c5_ndm,178,biopathnet,mrr,0.0036827433109447257,0.0,0.0036827433109447257,0.0036827433109447257
+frozen_secondary,mondo:0012480,diabetes mellitus transient neonatal 2,c5_ndm,178,biopathnet,hits10,0.0056179775280898875,0.0,0.0056179775280898875,0.0056179775280898875
+frozen_secondary,mondo:0012480,diabetes mellitus transient neonatal 2,c5_ndm,178,biopathnet,hits100,0.033707865168539325,0.0,0.033707865168539325,0.033707865168539325
+frozen_secondary,mondo:0012480,diabetes mellitus transient neonatal 2,c5_ndm,178,biopathnet,mean_rank,6827.011235955057,0.0,6827.011235955056,6827.011235955056
+frozen_secondary,mondo:0012480,diabetes mellitus transient neonatal 2,c5_ndm,178,consensus,mrr,0.005049350606991162,0.0,0.005049350606991162,0.005049350606991162
+frozen_secondary,mondo:0012480,diabetes mellitus transient neonatal 2,c5_ndm,178,consensus,hits10,0.011235955056179775,0.0,0.011235955056179775,0.011235955056179775
+frozen_secondary,mondo:0012480,diabetes mellitus transient neonatal 2,c5_ndm,178,consensus,hits100,0.0449438202247191,0.0,0.0449438202247191,0.0449438202247191
+frozen_secondary,mondo:0012480,diabetes mellitus transient neonatal 2,c5_ndm,178,consensus,mean_rank,5983.634831460674,0.0,5983.634831460674,5983.634831460674
+frozen_secondary,mondo:0030089,diabetes mellitus permanent neonatal 4,c5_ndm,394,ensemble,mrr,0.007611854896928037,0.0008629185411854842,0.006782468804492599,0.008960954627909322
+frozen_secondary,mondo:0030089,diabetes mellitus permanent neonatal 4,c5_ndm,394,ensemble,hits10,0.01979695431472081,0.0011350598870557295,0.017766497461928935,0.02030456852791878
+frozen_secondary,mondo:0030089,diabetes mellitus permanent neonatal 4,c5_ndm,394,ensemble,hits100,0.04314720812182741,0.0025380710659898484,0.04060913705583756,0.04568527918781726
+frozen_secondary,mondo:0030089,diabetes mellitus permanent neonatal 4,c5_ndm,394,ensemble,mean_rank,6754.668527918782,101.62026009154606,6653.769035532995,6921.6827411167515
+frozen_secondary,mondo:0030089,diabetes mellitus permanent neonatal 4,c5_ndm,394,gbm,mrr,0.004756610809599776,0.0009410362737959572,0.004011767263656107,0.006252641317580364
+frozen_secondary,mondo:0030089,diabetes mellitus permanent neonatal 4,c5_ndm,394,gbm,hits10,0.01065989847715736,0.004170476326181468,0.005076142131979695,0.015228426395939087
+frozen_secondary,mondo:0030089,diabetes mellitus permanent neonatal 4,c5_ndm,394,gbm,hits100,0.04060913705583756,0.0040130427159497176,0.03553299492385787,0.04568527918781726
+frozen_secondary,mondo:0030089,diabetes mellitus permanent neonatal 4,c5_ndm,394,gbm,mean_rank,6331.015736040609,21.130888763113646,6308.786802030457,6353.489847715736
+frozen_secondary,mondo:0030089,diabetes mellitus permanent neonatal 4,c5_ndm,394,mf_pheno,mrr,0.011072616086809633,0.0003993943454604198,0.010783160739179056,0.011766498817530715
+frozen_secondary,mondo:0030089,diabetes mellitus permanent neonatal 4,c5_ndm,394,mf_pheno,hits10,0.014213197969543147,0.001390158775393823,0.012690355329949238,0.015228426395939087
+frozen_secondary,mondo:0030089,diabetes mellitus permanent neonatal 4,c5_ndm,394,mf_pheno,hits100,0.04416243654822335,0.002270119774111462,0.04060913705583756,0.04568527918781726
+frozen_secondary,mondo:0030089,diabetes mellitus permanent neonatal 4,c5_ndm,394,mf_pheno,mean_rank,9131.236040609137,293.5106614595977,8728.568527918782,9545.159898477157
+frozen_secondary,mondo:0030089,diabetes mellitus permanent neonatal 4,c5_ndm,394,vote_cosine,mrr,0.008674366081477172,0.0,0.008674366081477172,0.008674366081477172
+frozen_secondary,mondo:0030089,diabetes mellitus permanent neonatal 4,c5_ndm,394,vote_cosine,hits10,0.007614213197969543,0.0,0.007614213197969543,0.007614213197969543
+frozen_secondary,mondo:0030089,diabetes mellitus permanent neonatal 4,c5_ndm,394,vote_cosine,hits100,0.025380710659898477,0.0,0.025380710659898477,0.025380710659898477
+frozen_secondary,mondo:0030089,diabetes mellitus permanent neonatal 4,c5_ndm,394,vote_cosine,mean_rank,9383.845177664974,0.0,9383.845177664974,9383.845177664974
+frozen_secondary,mondo:0030089,diabetes mellitus permanent neonatal 4,c5_ndm,394,vote_jaccard,mrr,0.0022728540061387353,0.0,0.0022728540061387353,0.0022728540061387353
+frozen_secondary,mondo:0030089,diabetes mellitus permanent neonatal 4,c5_ndm,394,vote_jaccard,hits10,0.005076142131979695,0.0,0.005076142131979695,0.005076142131979695
+frozen_secondary,mondo:0030089,diabetes mellitus permanent neonatal 4,c5_ndm,394,vote_jaccard,hits100,0.015228426395939087,0.0,0.015228426395939087,0.015228426395939087
+frozen_secondary,mondo:0030089,diabetes mellitus permanent neonatal 4,c5_ndm,394,vote_jaccard,mean_rank,9333.685279187817,0.0,9333.685279187817,9333.685279187817
+frozen_secondary,mondo:0030089,diabetes mellitus permanent neonatal 4,c5_ndm,394,biopathnet,mrr,0.006850638774288353,0.0,0.006850638774288353,0.006850638774288353
+frozen_secondary,mondo:0030089,diabetes mellitus permanent neonatal 4,c5_ndm,394,biopathnet,hits10,0.02030456852791878,0.0,0.02030456852791878,0.02030456852791878
+frozen_secondary,mondo:0030089,diabetes mellitus permanent neonatal 4,c5_ndm,394,biopathnet,hits100,0.025380710659898477,0.0,0.025380710659898477,0.025380710659898477
+frozen_secondary,mondo:0030089,diabetes mellitus permanent neonatal 4,c5_ndm,394,biopathnet,mean_rank,6701.908629441625,0.0,6701.908629441625,6701.908629441625
+frozen_secondary,mondo:0030089,diabetes mellitus permanent neonatal 4,c5_ndm,394,consensus,mrr,0.004828003353727691,0.0,0.004828003353727691,0.004828003353727691
+frozen_secondary,mondo:0030089,diabetes mellitus permanent neonatal 4,c5_ndm,394,consensus,hits10,0.005076142131979695,0.0,0.005076142131979695,0.005076142131979695
+frozen_secondary,mondo:0030089,diabetes mellitus permanent neonatal 4,c5_ndm,394,consensus,hits100,0.02030456852791878,0.0,0.02030456852791878,0.02030456852791878
+frozen_secondary,mondo:0030089,diabetes mellitus permanent neonatal 4,c5_ndm,394,consensus,mean_rank,6402.190355329949,0.0,6402.190355329949,6402.190355329949
+frozen_secondary,efo:0005422,skin aging,c1_progeria,325,ensemble,mrr,0.00498689663853113,0.0019410706821967065,0.003761509738820698,0.008264296240842043
+frozen_secondary,efo:0005422,skin aging,c1_progeria,325,ensemble,hits10,0.008,0.007083608881982362,0.0,0.015384615384615385
+frozen_secondary,efo:0005422,skin aging,c1_progeria,325,ensemble,hits100,0.0916923076923077,0.013999154665941323,0.07384615384615385,0.11076923076923077
+frozen_secondary,efo:0005422,skin aging,c1_progeria,325,ensemble,mean_rank,2438.060307692308,8.338868170613143,2424.627692307692,2446.036923076923
+frozen_secondary,efo:0005422,skin aging,c1_progeria,325,gbm,mrr,0.00498689663853113,0.0019410706821967065,0.003761509738820698,0.008264296240842043
+frozen_secondary,efo:0005422,skin aging,c1_progeria,325,gbm,hits10,0.008,0.007083608881982362,0.0,0.015384615384615385
+frozen_secondary,efo:0005422,skin aging,c1_progeria,325,gbm,hits100,0.0916923076923077,0.013999154665941323,0.07384615384615385,0.11076923076923077
+frozen_secondary,efo:0005422,skin aging,c1_progeria,325,gbm,mean_rank,2438.060307692308,8.338868170613143,2424.627692307692,2446.036923076923
+frozen_secondary,efo:0005422,skin aging,c1_progeria,325,mf_pheno,mrr,6.028817748839452e-05,0.0,6.028817748839452e-05,6.028817748839452e-05
+frozen_secondary,efo:0005422,skin aging,c1_progeria,325,mf_pheno,hits10,0.0,0.0,0.0,0.0
+frozen_secondary,efo:0005422,skin aging,c1_progeria,325,mf_pheno,hits100,0.0,0.0,0.0,0.0
+frozen_secondary,efo:0005422,skin aging,c1_progeria,325,mf_pheno,mean_rank,16587.0,0.0,16587.0,16587.0
+frozen_secondary,efo:0005422,skin aging,c1_progeria,325,vote_cosine,mrr,6.028817748839452e-05,0.0,6.028817748839452e-05,6.028817748839452e-05
+frozen_secondary,efo:0005422,skin aging,c1_progeria,325,vote_cosine,hits10,0.0,0.0,0.0,0.0
+frozen_secondary,efo:0005422,skin aging,c1_progeria,325,vote_cosine,hits100,0.0,0.0,0.0,0.0
+frozen_secondary,efo:0005422,skin aging,c1_progeria,325,vote_cosine,mean_rank,16587.0,0.0,16587.0,16587.0
+frozen_secondary,efo:0005422,skin aging,c1_progeria,325,vote_jaccard,mrr,6.028817748839452e-05,0.0,6.028817748839452e-05,6.028817748839452e-05
+frozen_secondary,efo:0005422,skin aging,c1_progeria,325,vote_jaccard,hits10,0.0,0.0,0.0,0.0
+frozen_secondary,efo:0005422,skin aging,c1_progeria,325,vote_jaccard,hits100,0.0,0.0,0.0,0.0
+frozen_secondary,efo:0005422,skin aging,c1_progeria,325,vote_jaccard,mean_rank,16587.0,0.0,16587.0,16587.0
+frozen_secondary,efo:0005422,skin aging,c1_progeria,325,biopathnet,mrr,0.007701951820487063,0.0,0.007701951820487062,0.007701951820487062
+frozen_secondary,efo:0005422,skin aging,c1_progeria,325,biopathnet,hits10,0.009230769230769232,0.0,0.009230769230769232,0.009230769230769232
+frozen_secondary,efo:0005422,skin aging,c1_progeria,325,biopathnet,hits100,0.1046153846153846,0.0,0.10461538461538461,0.10461538461538461
+frozen_secondary,efo:0005422,skin aging,c1_progeria,325,biopathnet,mean_rank,2081.1692307692306,0.0,2081.1692307692306,2081.1692307692306
+frozen_secondary,efo:0005422,skin aging,c1_progeria,325,consensus,mrr,0.0244905145302782,0.0,0.0244905145302782,0.0244905145302782
+frozen_secondary,efo:0005422,skin aging,c1_progeria,325,consensus,hits10,0.024615384615384615,0.0,0.024615384615384615,0.024615384615384615
+frozen_secondary,efo:0005422,skin aging,c1_progeria,325,consensus,hits100,0.15384615384615385,0.0,0.15384615384615385,0.15384615384615385
+frozen_secondary,efo:0005422,skin aging,c1_progeria,325,consensus,mean_rank,1911.843076923077,0.0,1911.843076923077,1911.843076923077
+frozen_secondary,mondo:0018203,LMNA-related cardiocutaneous progeria syndrome,c1_progeria,34,ensemble,mrr,0.0019771137949986693,0.00028329543625042145,0.0016625105766002425,0.0023808532283856316
+frozen_secondary,mondo:0018203,LMNA-related cardiocutaneous progeria syndrome,c1_progeria,34,ensemble,hits10,0.0,0.0,0.0,0.0
+frozen_secondary,mondo:0018203,LMNA-related cardiocutaneous progeria syndrome,c1_progeria,34,ensemble,hits100,0.041176470588235294,0.01610948698544606,0.029411764705882353,0.058823529411764705
+frozen_secondary,mondo:0018203,LMNA-related cardiocutaneous progeria syndrome,c1_progeria,34,ensemble,mean_rank,1869.3764705882354,28.729283193333732,1843.1764705882354,1917.6764705882354
+frozen_secondary,mondo:0018203,LMNA-related cardiocutaneous progeria syndrome,c1_progeria,34,gbm,mrr,0.0019771137949986693,0.00028329543625042145,0.0016625105766002425,0.0023808532283856316
+frozen_secondary,mondo:0018203,LMNA-related cardiocutaneous progeria syndrome,c1_progeria,34,gbm,hits10,0.0,0.0,0.0,0.0
+frozen_secondary,mondo:0018203,LMNA-related cardiocutaneous progeria syndrome,c1_progeria,34,gbm,hits100,0.041176470588235294,0.01610948698544606,0.029411764705882353,0.058823529411764705
+frozen_secondary,mondo:0018203,LMNA-related cardiocutaneous progeria syndrome,c1_progeria,34,gbm,mean_rank,1869.3764705882354,28.729283193333732,1843.1764705882354,1917.6764705882354
+frozen_secondary,mondo:0018203,LMNA-related cardiocutaneous progeria syndrome,c1_progeria,34,mf_pheno,mrr,5.877512636652169e-05,0.0,5.877512636652169e-05,5.877512636652169e-05
+frozen_secondary,mondo:0018203,LMNA-related cardiocutaneous progeria syndrome,c1_progeria,34,mf_pheno,hits10,0.0,0.0,0.0,0.0
+frozen_secondary,mondo:0018203,LMNA-related cardiocutaneous progeria syndrome,c1_progeria,34,mf_pheno,hits100,0.0,0.0,0.0,0.0
+frozen_secondary,mondo:0018203,LMNA-related cardiocutaneous progeria syndrome,c1_progeria,34,mf_pheno,mean_rank,17014.0,0.0,17014.0,17014.0
+frozen_secondary,mondo:0018203,LMNA-related cardiocutaneous progeria syndrome,c1_progeria,34,vote_cosine,mrr,5.877512636652169e-05,0.0,5.877512636652169e-05,5.877512636652169e-05
+frozen_secondary,mondo:0018203,LMNA-related cardiocutaneous progeria syndrome,c1_progeria,34,vote_cosine,hits10,0.0,0.0,0.0,0.0
+frozen_secondary,mondo:0018203,LMNA-related cardiocutaneous progeria syndrome,c1_progeria,34,vote_cosine,hits100,0.0,0.0,0.0,0.0
+frozen_secondary,mondo:0018203,LMNA-related cardiocutaneous progeria syndrome,c1_progeria,34,vote_cosine,mean_rank,17014.0,0.0,17014.0,17014.0
+frozen_secondary,mondo:0018203,LMNA-related cardiocutaneous progeria syndrome,c1_progeria,34,vote_jaccard,mrr,5.877512636652169e-05,0.0,5.877512636652169e-05,5.877512636652169e-05
+frozen_secondary,mondo:0018203,LMNA-related cardiocutaneous progeria syndrome,c1_progeria,34,vote_jaccard,hits10,0.0,0.0,0.0,0.0
+frozen_secondary,mondo:0018203,LMNA-related cardiocutaneous progeria syndrome,c1_progeria,34,vote_jaccard,hits100,0.0,0.0,0.0,0.0
+frozen_secondary,mondo:0018203,LMNA-related cardiocutaneous progeria syndrome,c1_progeria,34,vote_jaccard,mean_rank,17014.0,0.0,17014.0,17014.0
+frozen_secondary,mondo:0018203,LMNA-related cardiocutaneous progeria syndrome,c1_progeria,34,biopathnet,mrr,0.016911606669621413,0.0,0.016911606669621413,0.016911606669621413
+frozen_secondary,mondo:0018203,LMNA-related cardiocutaneous progeria syndrome,c1_progeria,34,biopathnet,hits10,0.029411764705882353,0.0,0.029411764705882353,0.029411764705882353
+frozen_secondary,mondo:0018203,LMNA-related cardiocutaneous progeria syndrome,c1_progeria,34,biopathnet,hits100,0.058823529411764705,0.0,0.058823529411764705,0.058823529411764705
+frozen_secondary,mondo:0018203,LMNA-related cardiocutaneous progeria syndrome,c1_progeria,34,biopathnet,mean_rank,1740.8529411764707,0.0,1740.8529411764705,1740.8529411764705
+frozen_secondary,mondo:0018203,LMNA-related cardiocutaneous progeria syndrome,c1_progeria,34,consensus,mrr,0.020458528068280375,0.0,0.020458528068280375,0.020458528068280375
+frozen_secondary,mondo:0018203,LMNA-related cardiocutaneous progeria syndrome,c1_progeria,34,consensus,hits10,0.029411764705882353,0.0,0.029411764705882353,0.029411764705882353
+frozen_secondary,mondo:0018203,LMNA-related cardiocutaneous progeria syndrome,c1_progeria,34,consensus,hits100,0.14705882352941177,0.0,0.14705882352941177,0.14705882352941177
+frozen_secondary,mondo:0018203,LMNA-related cardiocutaneous progeria syndrome,c1_progeria,34,consensus,mean_rank,1743.1176470588234,0.0,1743.1176470588234,1743.1176470588234
+frozen_secondary,mondo:0019321,atypical Werner syndrome,c1_progeria,25,ensemble,mrr,0.016906126108632704,0.016260210944031177,0.0018100660018021098,0.0415881192322473
+frozen_secondary,mondo:0019321,atypical Werner syndrome,c1_progeria,25,ensemble,hits10,0.024,0.021908902300206645,0.0,0.04
+frozen_secondary,mondo:0019321,atypical Werner syndrome,c1_progeria,25,ensemble,hits100,0.072,0.03346640106136302,0.04,0.12
+frozen_secondary,mondo:0019321,atypical Werner syndrome,c1_progeria,25,ensemble,mean_rank,3062.1040000000003,92.3094474038275,2945.88,3187.88
+frozen_secondary,mondo:0019321,atypical Werner syndrome,c1_progeria,25,gbm,mrr,0.016906126108632704,0.016260210944031177,0.0018100660018021098,0.0415881192322473
+frozen_secondary,mondo:0019321,atypical Werner syndrome,c1_progeria,25,gbm,hits10,0.024,0.021908902300206645,0.0,0.04
+frozen_secondary,mondo:0019321,atypical Werner syndrome,c1_progeria,25,gbm,hits100,0.072,0.03346640106136302,0.04,0.12
+frozen_secondary,mondo:0019321,atypical Werner syndrome,c1_progeria,25,gbm,mean_rank,3062.1040000000003,92.3094474038275,2945.88,3187.88
+frozen_secondary,mondo:0019321,atypical Werner syndrome,c1_progeria,25,mf_pheno,mrr,5.85308750365818e-05,0.0,5.85308750365818e-05,5.85308750365818e-05
+frozen_secondary,mondo:0019321,atypical Werner syndrome,c1_progeria,25,mf_pheno,hits10,0.0,0.0,0.0,0.0
+frozen_secondary,mondo:0019321,atypical Werner syndrome,c1_progeria,25,mf_pheno,hits100,0.0,0.0,0.0,0.0
+frozen_secondary,mondo:0019321,atypical Werner syndrome,c1_progeria,25,mf_pheno,mean_rank,17085.0,0.0,17085.0,17085.0
+frozen_secondary,mondo:0019321,atypical Werner syndrome,c1_progeria,25,vote_cosine,mrr,5.85308750365818e-05,0.0,5.85308750365818e-05,5.85308750365818e-05
+frozen_secondary,mondo:0019321,atypical Werner syndrome,c1_progeria,25,vote_cosine,hits10,0.0,0.0,0.0,0.0
+frozen_secondary,mondo:0019321,atypical Werner syndrome,c1_progeria,25,vote_cosine,hits100,0.0,0.0,0.0,0.0
+frozen_secondary,mondo:0019321,atypical Werner syndrome,c1_progeria,25,vote_cosine,mean_rank,17085.0,0.0,17085.0,17085.0
+frozen_secondary,mondo:0019321,atypical Werner syndrome,c1_progeria,25,vote_jaccard,mrr,5.85308750365818e-05,0.0,5.85308750365818e-05,5.85308750365818e-05
+frozen_secondary,mondo:0019321,atypical Werner syndrome,c1_progeria,25,vote_jaccard,hits10,0.0,0.0,0.0,0.0
+frozen_secondary,mondo:0019321,atypical Werner syndrome,c1_progeria,25,vote_jaccard,hits100,0.0,0.0,0.0,0.0
+frozen_secondary,mondo:0019321,atypical Werner syndrome,c1_progeria,25,vote_jaccard,mean_rank,17085.0,0.0,17085.0,17085.0
+frozen_secondary,mondo:0019321,atypical Werner syndrome,c1_progeria,25,biopathnet,mrr,0.00513054876662279,0.0,0.00513054876662279,0.00513054876662279
+frozen_secondary,mondo:0019321,atypical Werner syndrome,c1_progeria,25,biopathnet,hits10,0.0,0.0,0.0,0.0
+frozen_secondary,mondo:0019321,atypical Werner syndrome,c1_progeria,25,biopathnet,hits100,0.12,0.0,0.12,0.12
+frozen_secondary,mondo:0019321,atypical Werner syndrome,c1_progeria,25,biopathnet,mean_rank,3008.2,0.0,3008.2,3008.2
+frozen_secondary,mondo:0019321,atypical Werner syndrome,c1_progeria,25,consensus,mrr,0.01350564536610766,0.0,0.01350564536610766,0.01350564536610766
+frozen_secondary,mondo:0019321,atypical Werner syndrome,c1_progeria,25,consensus,hits10,0.08,0.0,0.08,0.08
+frozen_secondary,mondo:0019321,atypical Werner syndrome,c1_progeria,25,consensus,hits100,0.12,0.0,0.12,0.12
+frozen_secondary,mondo:0019321,atypical Werner syndrome,c1_progeria,25,consensus,mean_rank,2741.76,0.0,2741.76,2741.76

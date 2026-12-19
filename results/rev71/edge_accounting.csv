@@ -1,0 +1,29 @@
+label,source_edges,kept_background,supervision_pool,omitted_anatomy_gene,other_omitted,note
+ANA-ANA,17082,0,0,0,17082,"anatomy hierarchy; label allowed in message_passing_labels but no edge touches cluster disease / sup gene, so trimmed out"
+ANA-GEN,8787955,0,0,8787955,0,"anatomy-gene expression; excluded by design; CNS subset 1,397,674 added back only in anatomy test"
+BPO-BPO,44494,0,0,0,44494,GO process hierarchy; trimmed out (no cluster-disease touch)
+BPO-GEN,158410,147477,0,0,10933,kept = annotation to supervision genes
+CCO-CCO,4639,0,0,0,4639,GO component hierarchy; trimmed out
+CCO-GEN,105309,94150,0,0,11159,kept = annotation to supervision genes
+DIS-DIS,44215,1125,0,0,43090,kept = PARENT rows touching cluster diseases
+DIS-GEN,9734774,0,191953,0,9542821,supervision pool = 678-disease cluster subset; remainder is other omitted (non-cluster diseases)
+DIS-PHE,157144,11850,0,0,145294,kept = PHENOTYPE_PRESENT touching cluster diseases
+DRG-BPO,62,0,0,0,62,"excluded label, not in message_passing_labels"
+DRG-DIS,70380,1853,0,0,68527,kept = touching cluster diseases
+DRG-DRG,1345376,0,0,0,1345376,excluded label
+DRG-GEN,20694,5310,0,0,15384,kept = cluster-linked drugs to supervision genes
+DRG-PHE,13758,0,0,0,13758,"label allowed but no edge touches a cluster disease (drug-phenotype), trimmed out"
+EXP-BPO,2260,0,0,0,2260,"exposure, excluded label"
+EXP-CCO,13,0,0,0,13,"exposure, excluded label"
+EXP-DIS,2391,0,0,0,2391,"exposure, excluded label"
+EXP-EXP,2443,0,0,0,2443,"exposure, excluded label"
+EXP-GEN,2989,0,0,0,2989,"exposure, excluded label"
+EXP-MFN,47,0,0,0,47,"exposure, excluded label"
+GEN-GEN,327924,275220,0,0,52704,kept = both endpoints supervision genes
+MFN-GEN,90933,82362,0,0,8571,kept = annotation to supervision genes
+MFN-MFN,12587,0,0,0,12587,GO function hierarchy; trimmed out
+PHE-GEN,793279,768844,0,0,24435,kept = phenotype to supervision genes; ASSOCIATED_WITH hp->gene rows in train1
+PHE-PHE,24862,0,0,0,24862,phenotype hierarchy; trimmed out
+PWY-GEN,46977,43754,0,0,3223,kept = annotation to supervision genes
+PWY-PWY,2819,0,0,0,2819,pathway hierarchy; trimmed out
+TOTAL,21813816,1431945,191953,8787955,11401963,

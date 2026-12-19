@@ -1,0 +1,17 @@
+secondary_unit,name,tier,cluster,primary_units_in_cluster,shares_cluster_with_primary
+mondo:0007088,Alzheimer disease type 1,secondary_evidence,c2_ad_familial,mondo:0011913,True
+mondo:0011150,acroosteolysis-keloid-like lesions-premature aging syndrome,secondary_evidence,c6_singletons,mondo:0014157;mondo:0010785,True
+mondo:0014527,progeroid features-hepatocellular carcinoma predisposition,secondary_evidence,c6_singletons,mondo:0014157;mondo:0010785,True
+mondo:0013523,Nestor-Guillermo progeria syndrome,secondary_evidence,c6_singletons,mondo:0014157;mondo:0010785,True
+orphanet:75496,Ehlers-Danlos syndrome progeroid type,secondary_evidence,c6_singletons,mondo:0014157;mondo:0010785,True
+mondo:0000828,juvenile-onset Parkinson disease,secondary_low_context,c3_pd,mondo:0957576;mondo:0008199,True
+mondo:0017279,young-onset Parkinson disease,secondary_low_context,c3_pd,mondo:0957576;mondo:0008199,True
+mondo:0100087,familial Alzheimer disease,secondary_low_context,c2_ad_familial,mondo:0011913,True
+mondo:0015140,early-onset autosomal dominant Alzheimer disease,secondary_low_context,c2_ad_familial,mondo:0011913,True
+mondo:0018911,maturity-onset diabetes of the young,secondary_low_context,c4_mody,mondo:0007669,True
+mondo:0020525,transient neonatal diabetes mellitus,secondary_low_context,c5_ndm,mondo:0012192;mondo:0012522;mondo:0100164;mondo:0100165,True
+mondo:0012480,diabetes mellitus transient neonatal 2,secondary_low_context,c5_ndm,mondo:0012192;mondo:0012522;mondo:0100164;mondo:0100165,True
+mondo:0030089,diabetes mellitus permanent neonatal 4,secondary_low_context,c5_ndm,mondo:0012192;mondo:0012522;mondo:0100164;mondo:0100165,True
+efo:0005422,skin aging,secondary_low_context,c1_progeria,mondo:0010196;mondo:0008310;mondo:0012853,True
+mondo:0018203,LMNA-related cardiocutaneous progeria syndrome,secondary_low_context,c1_progeria,mondo:0010196;mondo:0008310;mondo:0012853,True
+mondo:0019321,atypical Werner syndrome,secondary_low_context,c1_progeria,mondo:0010196;mondo:0008310;mondo:0012853,True

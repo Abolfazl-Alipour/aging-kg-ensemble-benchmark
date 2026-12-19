@@ -35,6 +35,8 @@ This recomputes the headline numbers from the released per-unit and per-seed res
 
 Headline values: BioPathNet macro13 mean reciprocal rank (MRR) 0.012229; degree-PageRank consensus 0.012066; target-label-free ensemble 0.022720 (five-seed mean), winning 9 of 13 units and 4 of 6 groups.
 
+Rev71 checks (`results/rev71/REPORT.md`, code `code/ensemble/rev71_run_unit.py` and `rev71_aggregate.py`): with the full background graph in ensemble feature construction (unpruned, the same graph BioPathNet and PageRank read), ensemble macro13 MRR is 0.022261 +/- 0.002223, micro 0.015024, group 0.027564, winning 9 of 13 units against BioPathNet. The frozen published ensemble on the 16 secondary units gives macro MRR 0.022665 +/- 0.001548 (BioPathNet 0.015980, consensus 0.012872), winning 10 of 16 units against each; micro and group MRR favor BioPathNet there. Every secondary unit shares its co-withholding cluster with primary units, so no cluster-disjoint secondary subset exists.
+
 ## Layout
 
 1. `reproduce.sh` one-command reproduction, stage by stage.

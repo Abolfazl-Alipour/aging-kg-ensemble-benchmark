@@ -55,6 +55,15 @@ Downloads go to `downloads/`; rebuilt and regenerated material to `work/`.
     (published-split values are released rounded to 4 decimals, tolerance
     6e-5), or the command exits nonzero.
 
+Rev71 checks (not part of the default path): after the `exports` and
+`baselines` stages, run
+`OMP_NUM_THREADS=2 MKL_NUM_THREADS=2 OPENBLAS_NUM_THREADS=2 .venv-analysis/bin/python code/ensemble/rev71_run_unit.py --all --workers 2`
+then `code/ensemble/rev71_aggregate.py`. This reruns the ensemble
+single-arm on 29 units (13 primary unpruned, 16 secondary frozen, five
+seeds each) and writes `results/rev71/`. Expected macro MRR: unpruned
+primary 0.022261, frozen secondary 0.022665. Runtime was about 49
+minutes at 2 workers on a 4-core, 8 GB machine.
+
 Optional stages: `controls` (appendix arms), `checkpoints` (download the
 62 release checkpoints), `inference` (regenerate BioPathNet score vectors
 from checkpoints; builds a separate Python 3.10 PyTorch/TorchDrug
