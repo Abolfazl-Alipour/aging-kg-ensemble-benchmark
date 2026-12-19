@@ -26,7 +26,7 @@ Run one stage with `./reproduce.sh --stage NAME`. Stages are resumable; complete
 8. `consensus`: degree-PageRank percentile-rank consensus recomputed from the regenerated baselines.
 9. `ensemble`: five-seed target-label-free ensemble (gradient boosting, matrix factorization, phenotype-similarity voting) with disclosed-band, no-phenotype-gene-edge, and target-agnostic arms, to `work/outputs/ensemble_results.json`.
 10. `temporal`: seen-disease completion and retrospective temporal test for Parkinson and Alzheimer disease. Completion exports are built from the trimmed parquet; BioPathNet completion scores are generated from the completion checkpoints; GWAS first-report years ship in `artifacts/gwas/` and can be rebuilt from EBI bulk files with `code/temporal_completion/gwas_loci_build.py`.
-11. `published`: published BioPathNet split reanalysis. PrimeKG splits are generated with the pinned BioPathNet and TxGNN code, then leakage audit, nulls, and multi-seed similarity rules; margins and leakage counts land in `work/published/margins.json`. This is the slowest stage.
+11. `published`: published BioPathNet split reanalysis. PrimeKG splits are generated with the pinned BioPathNet and TxGNN code, then leakage audit, nulls, and the paper-reported similarity rule for the five disease areas at seed 42 (the rule uses train1 only, so its indication values are identical across seeds); margins and leakage counts land in `work/published/margins.json`.
 12. `controls`: optional appendix arms: training-disease selection, matched-random controls, profile ladder.
 13. `compare`: `scripts/compare_results.py` checks every regenerated headline, table, and appendix number against the paper values within rounding tolerance and exits nonzero on mismatch.
 

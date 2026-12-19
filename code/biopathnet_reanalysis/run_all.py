@@ -80,6 +80,13 @@ def aggregate(published_work: Path) -> dict:
                 step2 = json.loads(path.read_text(encoding="utf-8"))
             else:
                 step5 = json.loads(path.read_text(encoding="utf-8"))
+    if step5 is None:
+        parts = sorted((reports / "step5_parts").glob("e1_*_*.json"))
+        if parts:
+            step5 = {"jobs": [json.loads(f.read_text(encoding="utf-8"))
+                              for f in parts]}
+            out["source_files"]["step5_e1"] = (
+                f"{len(parts)} cached parts in step5_parts/")
     published = json.loads((HERE / "published_results.json")
                            .read_text(encoding="utf-8"))
     pub_ind = (published.get("biopathnet_table1", {})
@@ -216,8 +223,11 @@ def main(argv=None) -> int:
                "--primekg-only", "--work", work, "--downloads", downloads],
         "01": [sys.executable, HERE / "01_leakage_audit.py", "--primekg-only"],
         "02": [sys.executable, HERE / "02_run_nulls.py", "--primekg-only"],
-        "05": [sys.executable, HERE / "05_e1_e2_multiseed_and_topk.py",
-               "--stage", "e1", "--resume"],
+        # Paper-reported values only: five disease areas, seed 42.
+        # The similarity rule uses train1 only, so its indication values
+        # are identical across seeds; rerunning every seed, relation,
+        # and area reproduces no additional paper number.
+        "05": None,
     }
     unknown = [s for s in stages if s not in commands and s != "aggregate"]
     if unknown:
@@ -236,12 +246,20 @@ def main(argv=None) -> int:
             log(f"stage {stage}: skip, {stage_outputs[stage]} exists "
                 "(--force to rerun)")
             continue
-        cmd = [str(c) for c in commands[stage]]
-        log(" ".join(cmd))
-        if not args.dry_run:
-            t0 = time.time()
-            subprocess.run(cmd, check=True, cwd=HERE, env=env)
-            log(f"stage {stage} done in {time.time() - t0:.0f}s")
+        if stage == "05":
+            cmds = [[sys.executable,
+                     HERE / "05_e1_e2_multiseed_and_topk.py",
+                     "--stage", "e1", "--resume", "--only", f"{area}:42"]
+                    for area in AREAS if area != "random"]
+        else:
+            cmds = [commands[stage]]
+        for cmd in cmds:
+            cmd = [str(c) for c in cmd]
+            log(" ".join(cmd))
+            if not args.dry_run:
+                t0 = time.time()
+                subprocess.run(cmd, check=True, cwd=HERE, env=env)
+                log(f"stage {stage} done in {time.time() - t0:.0f}s")
     margins = aggregate(published_work)
     margins_path = published_work / "margins.json"
     log(f"margins -> {margins_path}")
