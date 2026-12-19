@@ -9,25 +9,36 @@ diseases (full 191,953 pool minus target's test+valid) + target's train_keep.
 Valid/test are the target's own held-out genes only (so metrics are for the
 target disease). Disjointness asserts mirror LODO: train2∩train1=0, etc.
 
-Output mirrors LODO format under data/processed/m2c/completion_exports/<unit>/
-with train1.txt (1,431,945 KEEP), train2.txt, valid.txt, test.txt,
-entity_names/types, strip_list.json (empty for completion), manifest.parquet.
+Output mirrors LODO format under <work>/temporal/completion_exports/<unit>/
+(unit dir spelled mondo__0004975 / mondo__0005180; readers also accept the
+colon spelling) with train1.txt (1,431,945 KEEP, written into BOTH unit
+dirs: Alzheimer needs its own copy of the same background graph), train2.txt,
+valid.txt, test.txt, entity_names/types, strip_list.json (empty for
+completion), manifest.parquet.
 
-Usage: python scripts/m2_build_completion_exports.py --config configs/m2c_completion_exports_keep.yaml [--dry-run] [--resume]
+Usage:
+  python3 code/temporal_completion/m2_build_completion_exports.py --work work
+  python3 code/temporal_completion/m2_build_completion_exports.py --config cfg.yaml
+Parquet inputs are searched under <work>/trimmed, <work>/processed/trimmed,
+<work>/processed/m2/trimmed (supervision/brg) and <work>/trackd,
+<work>/processed/m1/trackd (nodes); override with --supervision/--brg/--nodes.
 """
 
 import argparse
 import json
+import os
 import sys
 from pathlib import Path
 
 import polars as pl
 from pydantic import BaseModel
 
-from benchmark.config import load_config
-from benchmark.logging import configure_logging, get_logger
-from benchmark.manifests import Run
-from benchmark.splits import GROUP_COL, assert_split_disjoint, group_assignment
+REPO_ROOT = Path(__file__).resolve().parents[2]
+sys.path.insert(0, str(REPO_ROOT / "code" / "exports"))  # sina helpers
+from sina.config import load_config
+from sina.logging import configure_logging, get_logger
+from sina.manifests import Run
+from sina.splits import GROUP_COL, assert_split_disjoint, group_assignment
 
 log = get_logger(__name__)
 
@@ -145,20 +156,69 @@ def load_inputs(cfg: CompletionExportConfig) -> dict:
     nodes = pl.read_parquet(cfg.trackd_nodes)
     return {"sup": sup, "brg": brg, "nodes": nodes}
 
+def _first_existing(candidates, what):
+    for cand in candidates:
+        if cand and Path(cand).is_file():
+            return Path(cand)
+    raise FileNotFoundError(
+        f"{what} parquet not found; searched {[str(c) for c in candidates]}. "
+        "Run the exports stage first (code/exports/build_exports.py "
+        "--downloads downloads --work work) or pass the path explicitly.")
+
+def default_config(work: Path, args) -> CompletionExportConfig:
+    supervision = args.supervision or _first_existing([
+        work / "trimmed" / "supervision.parquet",
+        work / "processed" / "trimmed" / "supervision.parquet",
+        work / "processed" / "m2" / "trimmed" / "supervision.parquet",
+        work / "processed" / "supervision.parquet"], "supervision")
+    brg = args.brg or _first_existing([
+        work / "trimmed" / "brg.parquet",
+        work / "processed" / "trimmed" / "brg.parquet",
+        work / "processed" / "m2" / "trimmed" / "brg.parquet",
+        work / "processed" / "brg.parquet"], "brg")
+    nodes = args.nodes or _first_existing([
+        work / "trackd" / "nodes.parquet",
+        work / "processed" / "m1" / "trackd" / "nodes.parquet",
+        work / "processed" / "trackd" / "nodes.parquet",
+        work / "processed" / "nodes.parquet"], "trackd nodes")
+    out = args.output_dir or work / "temporal" / "completion_exports"
+    return CompletionExportConfig(
+        supervision=supervision, brg=brg, trackd_nodes=nodes,
+        output_dir=out,
+        report_path=args.report or work / "temporal" / "completion_exports.md",
+        manifest_path=args.manifest or work / "temporal" / "completion_exports_manifest.json",
+        units=[UnitEntry(curie="mondo:0004975", name="Alzheimer disease",
+                         tier="completion_main"),
+               UnitEntry(curie="mondo:0005180", name="Parkinson disease",
+                         tier="completion_main")])
+
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--config", required=True, type=Path)
+    parser.add_argument("--config", type=Path, default=None,
+                        help="YAML config; default: derive paths from --work")
+    parser.add_argument("--work", type=Path,
+                        default=Path(os.environ.get("BENCH_WORK", REPO_ROOT / "work")))
+    parser.add_argument("--downloads", type=Path, default=None,
+                        help="accepted for the run_all contract; not read here")
+    parser.add_argument("--supervision", type=Path, default=None)
+    parser.add_argument("--brg", type=Path, default=None)
+    parser.add_argument("--nodes", type=Path, default=None)
+    parser.add_argument("--output-dir", type=Path, default=None)
+    parser.add_argument("--report", type=Path, default=None)
+    parser.add_argument("--manifest", type=Path, default=None)
     parser.add_argument("--dry-run", action="store_true")
     parser.add_argument("--resume", action="store_true")
     args = parser.parse_args()
     configure_logging()
-    cfg = load_config(args.config, CompletionExportConfig)
+    cfg = (load_config(args.config, CompletionExportConfig) if args.config
+           else default_config(args.work, args))
     if args.dry_run:
-        print(f"would build {len(cfg.units)} completion exports → {cfg.output_dir}")
+        print(f"would build {len(cfg.units)} completion exports -> {cfg.output_dir} "
+              f"from supervision={cfg.supervision} brg={cfg.brg} nodes={cfg.trackd_nodes}")
         return 0
     cfg.output_dir.mkdir(parents=True, exist_ok=True)
     cfg.report_path.parent.mkdir(parents=True, exist_ok=True)
-    with Run(script="m2_build_completion_exports", manifest_path=cfg.manifest_path, config={"config": str(args.config)}) as run:
+    with Run(script="m2_build_completion_exports", manifest_path=cfg.manifest_path, config={"config": str(args.config) if args.config else f"--work {args.work}"}) as run:
         with run.stage("build", outputs=[cfg.report_path, cfg.output_dir / "manifest.parquet"]):
             state = load_inputs(cfg)
             build_exports(cfg, state)

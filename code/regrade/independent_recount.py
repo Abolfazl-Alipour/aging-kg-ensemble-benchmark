@@ -1,15 +1,20 @@
 #!/usr/bin/env python3
 """Independent recount of benchmark regrade aggregates from per-run metrics."""
 import json
+import os
 import statistics
 from pathlib import Path
 
 import numpy as np
 from scipy import stats
 
-ROOT = Path(__file__).resolve().parent.parent
-per_run = json.loads((ROOT / "outputs/per_run_metrics.json").read_text())
-summary = json.loads((ROOT / "outputs/summary.json").read_text())
+REPO = Path(__file__).resolve().parents[2]
+WORK = Path(os.environ.get("BENCH_WORK", REPO / "work")).expanduser()
+if not WORK.is_absolute():
+    WORK = (Path.cwd() / WORK).resolve()
+OUT = WORK / "outputs"
+per_run = json.loads((OUT / "per_run_metrics.json").read_text())
+summary = json.loads((OUT / "summary.json").read_text())
 
 
 def recount(universe):
@@ -67,5 +72,5 @@ for universe_key in ("primary_universe", "sensitivity_17448"):
             assert a[f"vs_{method}"]["wins"] == b[f"vs_{method}"]["wins"]
 result["max_abs_difference_vs_summary"] = max(checks)
 result["matches_summary_within_1e-12"] = bool(max(checks) <= 1e-12)
-(ROOT / "outputs/independent_recount.json").write_text(json.dumps(result, indent=2) + "\n")
+(OUT / "independent_recount.json").write_text(json.dumps(result, indent=2) + "\n")
 print(json.dumps(result, indent=2))

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 Step 5: Generate the complete, self-contained Markdown verification report
-/path/to/home/projects/benchmark-project/reports/biopathnet_null_audit_2026.md
+<repo>/reports/biopathnet_null_audit_2026.md
 from the computed JSON artifacts in reports/biopathnet_audit/.
 
 Enforces all hard rules:
@@ -14,10 +14,22 @@ Enforces all hard rules:
 from __future__ import annotations
 
 import json
+import os
 from pathlib import Path
 
-ROOT = Path("/path/to/home/projects/benchmark-project")
-AUDIT_DIR = ROOT / "reports" / "biopathnet_audit"
+REPO_ROOT = Path(__file__).resolve().parents[2]
+# Published-split work tree: <work>/published (override BENCH_PUBLISHED_WORK,
+# or BENCH_WORK for its parent). Downloads: <downloads>/{BioPathNet,TxGNN,primekg}.
+ROOT = Path(os.environ.get(
+    "BENCH_PUBLISHED_WORK",
+    Path(os.environ.get("BENCH_WORK", REPO_ROOT / "work")) / "published"))
+DOWNLOADS = Path(os.environ.get("BENCH_DOWNLOADS", REPO_ROOT / "downloads"))
+BIOPATHNET_DIR = DOWNLOADS / "BioPathNet"
+TXGNN_DIR = DOWNLOADS / "TxGNN"
+PRIMEKG_DIR = DOWNLOADS / "primekg"
+EXT_DIR = ROOT / "external"
+REPORT_DIR = ROOT / "reports"
+AUDIT_DIR = REPORT_DIR
 OUT_MD = ROOT / "reports" / "biopathnet_null_audit_2026.md"
 
 
@@ -37,7 +49,7 @@ def main():
     a("# CPU-Only Verification Report: Do BioPathNet's Published Results Survive Trivial Nulls?")
     a("")
     a("**Paper audited:** Hu et al., *\"Enhancing link prediction in biomedical knowledge graphs with BioPathNet\"*, *Nature Biomedical Engineering* (2026), DOI `10.1038/s41551-025-01598-z` (`PMC13472943`).")
-    a("**Official code repository:** `github.com/emyyue/BioPathNet`, pinned commit `b051a90` (verified clean local clone at `/path/to/home/projects/benchmark-project/third_party/biopathnet`).")
+    a("**Official code repository:** `github.com/emyyue/BioPathNet`, pinned commit `b051a90` (verified clean local clone at `<downloads>/BioPathNet`).")
     a("**Audit date:** 2026-11-01.")
     a("**Execution environment:** Linux CPU-only (`Python 3.12.13`, `numpy`, `scipy.sparse`). Zero GPU usage, zero model training, zero checkpoint downloads, zero modifications to test sets or splits.")
     a("")
@@ -70,22 +82,22 @@ def main():
     a("")
     a("## 1. Step 0: Data Inventory and Provenance (Section 3)")
     a("")
-    a("Before running any computation, we verified the local clone `/path/to/home/projects/benchmark-project/third_party/biopathnet` with `git log --oneline -1` (`b051a90 script/predict: change name of probability column to 'prediction_score'`) and `git status` (`nothing to commit, working tree clean`). All external downloads and generated task splits were written to `/path/to/home/projects/benchmark-project/data/external/biopathnet_audit/` so that `third_party/biopathnet` remains completely untouched.")
+    a("Before running any computation, we verified the local clone `<downloads>/BioPathNet` with `git log --oneline -1` (`b051a90 script/predict: change name of probability column to 'prediction_score'`) and `git status` (`nothing to commit, working tree clean`). All external downloads and generated task splits were written to `<work>/published/external/` so that `third_party/biopathnet` remains completely untouched.")
     a("")
     a("### 1.1 Per-Task Acquisition Status and Exact Counts")
     a("")
     a("| Task | Status | Acquisition Route | Directory Path | `train1.txt` (BRG) | `train2.txt` (Sup) | `valid.txt` | `test.txt` | Entities (`entity_types.txt`) |")
     a("|---|---|---|---|---|---|---|---|---|")
-    a("| **1. Gene function (`PC_KEGG_0602`)** | **OBTAINED** | GitHub Git LFS Batch API (`emyyue/BioPathNet.git/info/lfs/objects/batch`), all 6 SHA-256 OIDs verified against pointer files in `third_party/biopathnet/data/PC_KEGG_0602/` | `/path/to/home/projects/benchmark-project/data/external/biopathnet_audit/PC_KEGG_0602` | 1,884,146 | 22,702 | 3,227 | 6,438 | 31,410 (`19,758` genes, `11,331` chem, `321` KEGG) |")
-    a("| **2. Drug-disease indication (`PrimeKG` `random`)** | **OBTAINED** | `reproduce/primekg/01_get_datasplit.py --split random --seed 42` via `mims-harvard/TxGNN` (`1000aac`) + Harvard Dataverse (`datafile/6180617`, `6180616`) | `/path/to/home/projects/benchmark-project/data/external/biopathnet_audit/primekg/random_42` | 2,825,622 | 37,330 | 4,615 | 5,454 (`469` indication) | 129,307 (`7,956` drug, `17,077` disease, `27,610` gene/protein) |")
-    a("| **3a. Zero-shot drug repurposing (`adrenal_gland`)** | **OBTAINED** | `reproduce/primekg/01_get_datasplit.py --split adrenal_gland --seed 42` | `/path/to/home/projects/benchmark-project/data/external/biopathnet_audit/primekg/adrenal_gland_42` | 2,712,923 | 46,660 | 6,593 | 339 (`33` indication) | 129,307 |")
-    a("| **3b. Zero-shot drug repurposing (`anemia`)** | **OBTAINED** | `reproduce/primekg/01_get_datasplit.py --split anemia --seed 42` | `/path/to/home/projects/benchmark-project/data/external/biopathnet_audit/primekg/anemia_42` | 2,711,533 | 46,374 | 6,545 | 610 (`55` indication) | 129,307 |")
-    a("| **3c. Zero-shot drug repurposing (`cardiovascular`)** | **OBTAINED** | `reproduce/primekg/01_get_datasplit.py --split cardiovascular --seed 42` | `/path/to/home/projects/benchmark-project/data/external/biopathnet_audit/primekg/cardiovascular_42` | 2,707,232 | 43,721 | 6,161 | 3,568 (`302` indication) | 129,307 |")
-    a("| **3d. Zero-shot drug repurposing (`cell_proliferation`)** | **OBTAINED** | `reproduce/primekg/01_get_datasplit.py --split cell_proliferation --seed 42` | `/path/to/home/projects/benchmark-project/data/external/biopathnet_audit/primekg/cell_proliferation_42` | 2,670,837 | 45,088 | 6,358 | 2,156 (`850` indication) | 129,307 |")
-    a("| **3e. Zero-shot drug repurposing (`mental_health`)** | **OBTAINED** | `reproduce/primekg/01_get_datasplit.py --split mental_health --seed 42` | `/path/to/home/projects/benchmark-project/data/external/biopathnet_audit/primekg/mental_health_42` | 2,708,582 | 45,763 | 6,464 | 1,312 (`210` indication) | 129,307 |")
-    a("| **4a. Synthetic lethality (`transductive_thr00`)** | **OBTAINED** | `reproduce/synleth/00_setup_KR4SL.sh` (`JieZheng-ShanghaiTech/KR4SL` commit `61b5c84`) + `02_prepare_data.py` (`THR = 0.0`, no external CSV needed) | `/path/to/home/projects/benchmark-project/data/external/biopathnet_audit/synleth/transductive_thr00` | 396,619 | 9,878 | 3,533 | 7,049 | 42,547 (`9,758` genes) |")
-    a("| **4b. Synthetic lethality (`transductive_thr03`)** | **PRIMARY URL BLOCKED (HTTP 403); MIRROR OBTAINED** | Official URL `synlethdb.sist.shanghaitech.edu.cn/v2/static/download/SL/Human_SL.csv` returned `HTTP 403 Forbidden`. Public GitHub mirror (`wyl20181914/MGHK4SL/main/Human_SL.csv`) + `02_prepare_data.py` (`THR = 0.3`) reproduced exact Supp. Table 19 counts | `/path/to/home/projects/benchmark-project/data/external/biopathnet_audit/synleth/transductive_thr03` | 394,922 | 8,770 | 3,172 | 6,254 | 42,547 (`9,758` genes) |")
-    a("| **5. lncRNA-target (`lnctardppi`)** | **OBTAINED (IN REPO)** | Present directly in `third_party/biopathnet/data/lnctardppi/` | `/path/to/home/projects/benchmark-project/third_party/biopathnet/data/lnctardppi` | 1,035,133 | 4,867 | 608 | 609 | 16,844 (`2,598` protein_coding, `669` lncRNA, `357` miRNA, `13,171` other) |")
+    a("| **1. Gene function (`PC_KEGG_0602`)** | **OBTAINED** | GitHub Git LFS Batch API (`emyyue/BioPathNet.git/info/lfs/objects/batch`), all 6 SHA-256 OIDs verified against pointer files in `third_party/biopathnet/data/PC_KEGG_0602/` | `<work>/published/external/PC_KEGG_0602` | 1,884,146 | 22,702 | 3,227 | 6,438 | 31,410 (`19,758` genes, `11,331` chem, `321` KEGG) |")
+    a("| **2. Drug-disease indication (`PrimeKG` `random`)** | **OBTAINED** | `reproduce/primekg/01_get_datasplit.py --split random --seed 42` via `mims-harvard/TxGNN` (`1000aac`) + Harvard Dataverse (`datafile/6180617`, `6180616`) | `<work>/published/external/primekg/random_42` | 2,825,622 | 37,330 | 4,615 | 5,454 (`469` indication) | 129,307 (`7,956` drug, `17,077` disease, `27,610` gene/protein) |")
+    a("| **3a. Zero-shot drug repurposing (`adrenal_gland`)** | **OBTAINED** | `reproduce/primekg/01_get_datasplit.py --split adrenal_gland --seed 42` | `<work>/published/external/primekg/adrenal_gland_42` | 2,712,923 | 46,660 | 6,593 | 339 (`33` indication) | 129,307 |")
+    a("| **3b. Zero-shot drug repurposing (`anemia`)** | **OBTAINED** | `reproduce/primekg/01_get_datasplit.py --split anemia --seed 42` | `<work>/published/external/primekg/anemia_42` | 2,711,533 | 46,374 | 6,545 | 610 (`55` indication) | 129,307 |")
+    a("| **3c. Zero-shot drug repurposing (`cardiovascular`)** | **OBTAINED** | `reproduce/primekg/01_get_datasplit.py --split cardiovascular --seed 42` | `<work>/published/external/primekg/cardiovascular_42` | 2,707,232 | 43,721 | 6,161 | 3,568 (`302` indication) | 129,307 |")
+    a("| **3d. Zero-shot drug repurposing (`cell_proliferation`)** | **OBTAINED** | `reproduce/primekg/01_get_datasplit.py --split cell_proliferation --seed 42` | `<work>/published/external/primekg/cell_proliferation_42` | 2,670,837 | 45,088 | 6,358 | 2,156 (`850` indication) | 129,307 |")
+    a("| **3e. Zero-shot drug repurposing (`mental_health`)** | **OBTAINED** | `reproduce/primekg/01_get_datasplit.py --split mental_health --seed 42` | `<work>/published/external/primekg/mental_health_42` | 2,708,582 | 45,763 | 6,464 | 1,312 (`210` indication) | 129,307 |")
+    a("| **4a. Synthetic lethality (`transductive_thr00`)** | **OBTAINED** | `reproduce/synleth/00_setup_KR4SL.sh` (`JieZheng-ShanghaiTech/KR4SL` commit `61b5c84`) + `02_prepare_data.py` (`THR = 0.0`, no external CSV needed) | `<work>/published/external/synleth/transductive_thr00` | 396,619 | 9,878 | 3,533 | 7,049 | 42,547 (`9,758` genes) |")
+    a("| **4b. Synthetic lethality (`transductive_thr03`)** | **PRIMARY URL BLOCKED (HTTP 403); MIRROR OBTAINED** | Official URL `synlethdb.sist.shanghaitech.edu.cn/v2/static/download/SL/Human_SL.csv` returned `HTTP 403 Forbidden`. Public GitHub mirror (`wyl20181914/MGHK4SL/main/Human_SL.csv`) + `02_prepare_data.py` (`THR = 0.3`) reproduced exact Supp. Table 19 counts | `<work>/published/external/synleth/transductive_thr03` | 394,922 | 8,770 | 3,172 | 6,254 | 42,547 (`9,758` genes) |")
+    a("| **5. lncRNA-target (`lnctardppi`)** | **OBTAINED (IN REPO)** | Present directly in `third_party/biopathnet/data/lnctardppi/` | `<downloads>/BioPathNet/data/lnctardppi` | 1,035,133 | 4,867 | 608 | 609 | 16,844 (`2,598` protein_coding, `669` lncRNA, `357` miRNA, `13,171` other) |")
     a("")
     a("**Verification against published Supplementary Tables:**")
     a("- `PC_KEGG_0602` counts match Supplementary Tables 1 and 15 verbatim (`1,884,146` `train1`, `22,702` `train2`, `3,227` `valid`, `6,438` `test`, `31,410` entities).")
@@ -97,7 +109,7 @@ def main():
     a("")
     a("## 2. Step 1: CPU Leakage Audit (Section 4)")
     a("")
-    a("All leakage checks were executed on CPU via `/path/to/home/projects/benchmark-project/scripts/biopathnet_audit/01_leakage_audit.py` using only `train1.txt`, `train2.txt`, and `test.txt` (with fixed random seed `seed = 42` for the type-matched random two-hop overlap comparison). Full raw JSON output is saved at `/path/to/home/projects/benchmark-project/reports/biopathnet_audit/step1_leakage_audit.json`.")
+    a("All leakage checks were executed on CPU via `code/biopathnet_reanalysis/01_leakage_audit.py` using only `train1.txt`, `train2.txt`, and `test.txt` (with fixed random seed `seed = 42` for the type-matched random two-hop overlap comparison). Full raw JSON output is saved at `<work>/published/reports/step1_leakage_audit.json`.")
     a("")
     a("### 2.1 Check 1 and Check 2: Exact Overlap, Same-Pair Overlap, and Inverse/Transpose Duplicates")
     a("")
@@ -210,7 +222,7 @@ def main():
     a("")
     a("### 3.1 Scoring Protocol Choices (Section 6 Compliance)")
     a("")
-    a("To ensure exact alignment with `biopathnet/task.py` (`KnowledgeGraphCompletionBiomed` and `KnowledgeGraphCompletionBiomedEval`) and `reproduce/synleth/04_compute_performance.py`, we implemented and recorded every protocol choice explicitly in `/path/to/home/projects/benchmark-project/scripts/biopathnet_audit/02_run_nulls.py` and `/path/to/home/projects/benchmark-project/scripts/biopathnet_audit/03_supplementary_evals.py`:")
+    a("To ensure exact alignment with `biopathnet/task.py` (`KnowledgeGraphCompletionBiomed` and `KnowledgeGraphCompletionBiomedEval`) and `reproduce/synleth/04_compute_performance.py`, we implemented and recorded every protocol choice explicitly in `code/biopathnet_reanalysis/02_run_nulls.py` and `code/biopathnet_reanalysis/03_supplementary_evals.py`:")
     a("")
     a("1. **Training Graph Restriction**: Every null uses **ONLY `train1.txt` and `train2.txt`** (never `valid.txt` or `test.txt`).")
     a("2. **Candidate Universe**: For each test triple `(h, r, t)`, candidate tails `t'` are restricted to all entities in `entity_types.txt` having `node_type[t'] == node_type[t]`, and candidate heads `h'` are restricted to all entities having `node_type[h'] == node_type[h]`. This matches `heterogeneous_evaluation = True` in `biopathnet/task.py` (lines 241, 586, 596).")
@@ -532,53 +544,53 @@ def main():
     a("")
     a("## 5. Scripts, Exact Commands, and Seed Values (Section 8.5)")
     a("")
-    a("All scripts written for this audit reside in `/path/to/home/projects/benchmark-project/scripts/biopathnet_audit/` and use only CPU `Python 3.12.13` (`numpy`, `scipy`, `pandas`, standard library). Every number in this report can be reproduced from scratch using the exact commands below:")
+    a("All scripts written for this audit reside in `code/biopathnet_reanalysis/` and use only CPU `Python 3.12.13` (`numpy`, `scipy`, `pandas`, standard library). Every number in this report can be reproduced from scratch using the exact commands below:")
     a("")
     a("1. **Step 0: Data Inventory and Acquisition (`00_inventory_and_fetch.py` and `run_01_get_datasplit.py`)**")
     a("   - **Files**:")
-    a("     - `/path/to/home/projects/benchmark-project/scripts/biopathnet_audit/00_inventory_and_fetch.py`")
-    a("     - `/path/to/home/projects/benchmark-project/scripts/biopathnet_audit/run_01_get_datasplit.py`")
+    a("     - `code/biopathnet_reanalysis/00_inventory_and_fetch.py`")
+    a("     - `code/biopathnet_reanalysis/run_01_get_datasplit.py`")
     a("   - **Seeds used**: `--seed 42` for `reproduce/primekg/01_get_datasplit.py` (`adrenal_gland`, `anemia`, `cardiovascular`, `cell_proliferation`, `mental_health`, `random`); `np.random.seed(42)` in `reproduce/synleth/02_prepare_data.py`.")
     a("   - **Exact command**:")
     a("     ```bash")
-    a("     /path/to/home/miniconda3/bin/python /path/to/home/projects/benchmark-project/scripts/biopathnet_audit/00_inventory_and_fetch.py")
+    a("     python3 code/biopathnet_reanalysis/00_inventory_and_fetch.py")
     a("     ```")
-    a("   - **Output artifact**: `/path/to/home/projects/benchmark-project/reports/biopathnet_audit/step0_inventory.json`.")
+    a("   - **Output artifact**: `<work>/published/reports/step0_inventory.json`.")
     a("")
     a("2. **Step 1: CPU Leakage Audit (`01_leakage_audit.py`)**")
-    a("   - **File**: `/path/to/home/projects/benchmark-project/scripts/biopathnet_audit/01_leakage_audit.py`")
+    a("   - **File**: `code/biopathnet_reanalysis/01_leakage_audit.py`")
     a("   - **Seed used**: `seed = 42` (`np.random.default_rng(42)`) for type-matched random pair sampling in Check 3.")
     a("   - **Exact command**:")
     a("     ```bash")
-    a("     /path/to/home/miniconda3/bin/python /path/to/home/projects/benchmark-project/scripts/biopathnet_audit/01_leakage_audit.py")
+    a("     python3 code/biopathnet_reanalysis/01_leakage_audit.py")
     a("     ```")
-    a("   - **Output artifact**: `/path/to/home/projects/benchmark-project/reports/biopathnet_audit/step1_leakage_audit.json` (runtime: ~42 seconds on CPU).")
+    a("   - **Output artifact**: `<work>/published/reports/step1_leakage_audit.json` (runtime: ~42 seconds on CPU).")
     a("")
     a("3. **Step 2 and Step 3: CPU Trivial Nulls and Bootstrap CIs (`02_run_nulls.py`)**")
-    a("   - **File**: `/path/to/home/projects/benchmark-project/scripts/biopathnet_audit/02_run_nulls.py`")
+    a("   - **File**: `code/biopathnet_reanalysis/02_run_nulls.py`")
     a("   - **Parameters and seeds**: PPR restart probability `alpha = 0.15`, `max_iter = 100`, `tol = 1e-6` on the full undirected symmetric-normalized training graph (`train1 + train2`, no subgraph reduction needed); bootstrap confidence intervals with `n_boot = 1000` resamples and `seed = 42` (`np.random.default_rng(42)`).")
     a("   - **Exact command**:")
     a("     ```bash")
-    a("     /path/to/home/miniconda3/bin/python /path/to/home/projects/benchmark-project/scripts/biopathnet_audit/02_run_nulls.py")
+    a("     python3 code/biopathnet_reanalysis/02_run_nulls.py")
     a("     ```")
-    a("   - **Output artifact**: `/path/to/home/projects/benchmark-project/reports/biopathnet_audit/step2_null_scores.json` (runtime: ~18 minutes on CPU across all 15 task/split evaluations).")
+    a("   - **Output artifact**: `<work>/published/reports/step2_null_scores.json` (runtime: ~18 minutes on CPU across all 15 task/split evaluations).")
     a("")
     a("4. **Supplementary Protocol Evaluations (`03_supplementary_evals.py`)**")
-    a("   - **File**: `/path/to/home/projects/benchmark-project/scripts/biopathnet_audit/03_supplementary_evals.py`")
+    a("   - **File**: `code/biopathnet_reanalysis/03_supplementary_evals.py`")
     a("   - **Parameters and seeds**: Symmetric `SL_GsG` partner filtering and exact `reproduce/synleth/04_compute_performance.py` (`cal_ndcg`) per-query-gene evaluation for `synleth` (`thr=0.0` and `thr=0.3`), plus `PrimeKG` top-drug/disease degree inspection; bootstrap `n_boot = 1000`, `seed = 42`.")
     a("   - **Exact command**:")
     a("     ```bash")
-    a("     /path/to/home/miniconda3/bin/python /path/to/home/projects/benchmark-project/scripts/biopathnet_audit/03_supplementary_evals.py")
+    a("     python3 code/biopathnet_reanalysis/03_supplementary_evals.py")
     a("     ```")
-    a("   - **Output artifact**: `/path/to/home/projects/benchmark-project/reports/biopathnet_audit/step3_supplementary_evals.json` (runtime: ~3 minutes on CPU).")
+    a("   - **Output artifact**: `<work>/published/reports/step3_supplementary_evals.json` (runtime: ~3 minutes on CPU).")
     a("")
     a("5. **Report Compilation and Compliance Verification (`04_generate_report.py`)**")
-    a("   - **File**: `/path/to/home/projects/benchmark-project/scripts/biopathnet_audit/04_generate_report.py`")
+    a("   - **File**: `code/biopathnet_reanalysis/04_generate_report.py`")
     a("   - **Exact command**:")
     a("     ```bash")
-    a("     /path/to/home/miniconda3/bin/python /path/to/home/projects/benchmark-project/scripts/biopathnet_audit/04_generate_report.py")
+    a("     python3 code/biopathnet_reanalysis/04_generate_report.py")
     a("     ```")
-    a("   - **Output artifact**: `/path/to/home/projects/benchmark-project/reports/biopathnet_null_audit_2026.md`.")
+    a("   - **Output artifact**: `<repo>/reports/biopathnet_null_audit_2026.md`.")
     a("")
     a("---")
     a("")
@@ -602,7 +614,7 @@ def main():
     a("In strict accordance with Sections 1, 2, and 8.7 of the audit brief:")
     a("- **No GPU was used** at any point during this audit; all computations were executed on CPU using `numpy` and `scipy.sparse`.")
     a("- **No model was trained or fine-tuned**, and **no model checkpoints were downloaded**.")
-    a("- **No test set, training file, or validation split was modified**; `/path/to/home/projects/benchmark-project/third_party/biopathnet` remains at commit `b051a90` with a completely clean working tree (`git status` reports `nothing to commit, working tree clean`).")
+    a("- **No test set, training file, or validation split was modified**; `<downloads>/BioPathNet` remains at commit `b051a90` with a completely clean working tree (`git status` reports `nothing to commit, working tree clean`).")
     a("- **Nothing was pushed upstream to `emyyue/BioPathNet`, no pull request or issue was opened, no email or external message was sent, and no external action was taken**.")
     a("- **Zero credentials, tokens, keys, or secrets** appear in this report or in any audit script.")
     a("- **Zero em dashes and zero en dashes** appear anywhere in this report.")

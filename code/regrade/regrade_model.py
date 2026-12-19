@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""benchmark common-protocol regrade: CPU sanity gate and disease-to-gene inference.
+"""Benchmark common-protocol regrade: CPU sanity gate and disease-to-gene inference.
 
-Runs only inside the isolated Beast regrade folder. Uses the copied BioPathNet
-code and the existing biopathnet conda environment. No network use.
+BioPathNet code comes from $BIOPATHNET_DIR (default <repo>/downloads/BioPathNet,
+pinned b051a90 by the download stage). No network use.
 """
 import argparse
 import json
@@ -12,9 +12,28 @@ import sys
 import time
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parent.parent
-CODE = ROOT / "code"
-sys.path.insert(0, str(CODE / "third_party" / "biopathnet"))
+REPO = Path(__file__).resolve().parents[2]
+WORK = Path(os.environ.get("BENCH_WORK", REPO / "work")).expanduser()
+if not WORK.is_absolute():
+    WORK = (Path.cwd() / WORK).resolve()
+ROOT = REPO
+CODE = REPO / "code"
+BIOPATHNET_DIR = Path(
+    os.environ.get("BIOPATHNET_DIR", REPO / "downloads" / "BioPathNet")
+).expanduser()
+if not BIOPATHNET_DIR.is_absolute():
+    BIOPATHNET_DIR = (Path.cwd() / BIOPATHNET_DIR).resolve()
+if (BIOPATHNET_DIR / "biopathnet").is_dir():
+    sys.path.insert(0, str(BIOPATHNET_DIR))
+elif (BIOPATHNET_DIR / "__init__.py").is_file():
+    # BIOPATHNET_DIR points at the package directory itself.
+    sys.path.insert(0, str(BIOPATHNET_DIR.parent))
+else:
+    raise SystemExit(
+        f"BioPathNet not found at {BIOPATHNET_DIR}: expected a checkout "
+        "containing biopathnet/ (pinned b051a90). Run the download stage "
+        "or set BIOPATHNET_DIR."
+    )
 
 import numpy as np  # noqa: E402
 import torch  # noqa: E402
@@ -28,18 +47,68 @@ def peak_rss_mb():
     return resource.getrusage(resource.RUSAGE_SELF).ru_maxrss / 1024.0
 
 
+# Relation vocabulary order in the original exports the checkpoints were
+# trained on. Rebuilt exports can order rows (hence first-appearance
+# relation indices) differently, so checkpoint relation parameters are
+# permuted into the rebuilt vocabulary and the rebuilt graph buffers are
+# restored after loading. Verified by per-relation edge counts.
+ORIGINAL_RELATIONS = [
+    "INTERACTS_WITH", "ASSOCIATED_WITH", "PHENOTYPE_PRESENT", "TARGET",
+    "PARENT", "CONTRAINDICATION", "INDICATION", "ENZYME", "AGONIST",
+    "TRANSPORTER", "CARRIER", "BLOCKER", "POSITIVE_ALLOSTERIC_MODULATOR",
+    "INHIBITOR", "NEGATIVE_ALLOSTERIC_MODULATOR", "ANTAGONIST",
+    "ALLOSTERIC_ANTAGONIST", "INVERSE_AGONIST", "ACTIVATOR", "MODULATOR",
+    "RELEASING_AGENT", "PARTIAL_AGONIST", "OFF_LABEL_USE", "OPENER",
+    "POSITIVE_MODULATOR",
+]
+
+def _permute_relations(solver, dataset_obj):
+    inv = dataset_obj.inv_relation_vocab
+    if set(inv) != set(ORIGINAL_RELATIONS):
+        raise ValueError(f"relation set mismatch: {sorted(inv)}")
+    # perm[new_idx] = old_idx, for relations and their inverses (+25)
+    perm = [ORIGINAL_RELATIONS.index(name) for name, _ in
+            sorted(inv.items(), key=lambda kv: kv[1])]
+    perm = perm + [p + len(ORIGINAL_RELATIONS) for p in perm]
+    model = solver.model.model
+    with torch.no_grad():
+        q = model.query.weight.data
+        model.query.weight.data = q[perm].clone()
+        for layer in model.layers:
+            w = layer.relation_linear.weight.data
+            b = layer.relation_linear.bias.data
+            blocks = w.reshape(len(perm), -1, w.shape[1])
+            layer.relation_linear.weight.data = blocks[perm].reshape(w.shape).clone()
+            layer.relation_linear.bias.data = b.reshape(len(perm), -1)[perm].reshape(b.shape).clone()
+    return perm
+
+
 def build_solver(export_dir: Path, checkpoint: Path, batch_size: int):
     cfg = util.load_config(
         str(CODE / "configs" / "m2b_trimmed_ad_long.yaml"), context={"gpus": None}
     )
     cfg.dataset.path = str(export_dir)
+    scratch = WORK / "outputs" / "biopathnet_scratch"
+    scratch.mkdir(parents=True, exist_ok=True)
+    cfg.output_dir = str(scratch)
     cfg.engine.gpus = None
     cfg.engine.batch_size = batch_size
     cfg.task.sample_weight = False
     cfg.train.num_epoch = 1
     dataset_obj = core.Configurable.load_config_dict(cfg.dataset)
     solver = util.build_solver(cfg, dataset_obj)
+    # Buffers built from the rebuilt export; checkpoint load would replace
+    # them with the original-vocabulary graph, so save and restore.
+    saved_buffers = {k: v.clone() if hasattr(v, "clone") else v
+                     for k, v in solver.model.named_buffers()}
     solver.load(str(checkpoint), load_optimizer=False)
+    for k, v in saved_buffers.items():
+        parts = k.split(".")
+        obj = solver.model
+        for part in parts[:-1]:
+            obj = getattr(obj, part)
+        obj.register_buffer(parts[-1], v)
+    _permute_relations(solver, dataset_obj)
     solver.model.eval()
     return solver, dataset_obj
 
@@ -220,4 +289,9 @@ def main():
 
 
 if __name__ == "__main__":
-    raise SystemExit(main())
+    _rc = main()
+    # TorchDrug/torch worker threads occasionally hang interpreter exit
+    # after outputs are written and flushed; exit hard with the real code.
+    sys.stdout.flush()
+    sys.stderr.flush()
+    os._exit(_rc)

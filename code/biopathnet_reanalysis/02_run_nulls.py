@@ -8,7 +8,9 @@ Never uses valid.txt or test.txt in any score.
 
 from __future__ import annotations
 
+import argparse
 import json
+import os
 import time
 from collections import defaultdict
 from pathlib import Path
@@ -16,10 +18,18 @@ from pathlib import Path
 import numpy as np
 import scipy.sparse as sp
 
-ROOT = Path("/path/to/home/projects/benchmark-project")
-BIOPATHNET_DIR = ROOT / "third_party" / "biopathnet"
-EXT_DIR = ROOT / "data" / "external" / "biopathnet_audit"
-REPORT_DIR = ROOT / "reports" / "biopathnet_audit"
+REPO_ROOT = Path(__file__).resolve().parents[2]
+# Published-split work tree: <work>/published (override BENCH_PUBLISHED_WORK,
+# or BENCH_WORK for its parent). Downloads: <downloads>/{BioPathNet,TxGNN,primekg}.
+ROOT = Path(os.environ.get(
+    "BENCH_PUBLISHED_WORK",
+    Path(os.environ.get("BENCH_WORK", REPO_ROOT / "work")) / "published"))
+DOWNLOADS = Path(os.environ.get("BENCH_DOWNLOADS", REPO_ROOT / "downloads"))
+BIOPATHNET_DIR = DOWNLOADS / "BioPathNet"
+TXGNN_DIR = DOWNLOADS / "TxGNN"
+PRIMEKG_DIR = DOWNLOADS / "primekg"
+EXT_DIR = ROOT / "external"
+REPORT_DIR = ROOT / "reports"
 
 
 def load_triples(path: Path) -> list[tuple[str, str, str]]:
@@ -859,6 +869,11 @@ def run_primekg_split(split_name: str, indication_only: bool = True) -> dict:
 
 
 def main():
+    ap = argparse.ArgumentParser(description=__doc__)
+    ap.add_argument("--primekg-only", action="store_true",
+                    help="only score PrimeKG splits (skip lnctardppi, "
+                         "PC_KEGG_0602, synthetic lethality)")
+    args = ap.parse_args()
     REPORT_DIR.mkdir(parents=True, exist_ok=True)
     out_path = REPORT_DIR / "step2_null_scores.json"
     if out_path.exists():
@@ -869,19 +884,19 @@ def main():
     def save_ckpt():
         out_path.write_text(json.dumps(all_results, indent=2), encoding="utf-8")
 
-    if "lnctardppi" not in all_results:
+    if not args.primekg_only and "lnctardppi" not in all_results:
         print("=== Scoring Task 5: lncRNA-target (lnctardppi) ===", flush=True)
         all_results["lnctardppi"] = run_task5_lnctardppi()
         save_ckpt()
 
-    if "PC_KEGG_0602" not in all_results:
+    if not args.primekg_only and "PC_KEGG_0602" not in all_results:
         print("=== Scoring Task 1: Gene function (PC_KEGG_0602) ===", flush=True)
         all_results["PC_KEGG_0602"] = run_task1_gene_function()
         save_ckpt()
 
     for sl_sub in ["transductive_thr00", "transductive_thr03"]:
         key = f"synleth_{sl_sub}"
-        if key not in all_results and (EXT_DIR / "synleth" / sl_sub / "test.txt").exists():
+        if not args.primekg_only and key not in all_results and (EXT_DIR / "synleth" / sl_sub / "test.txt").exists():
             print(f"=== Scoring Task 4: Synthetic lethality ({sl_sub}) ===", flush=True)
             all_results[key] = run_task4_synleth(sl_sub)
             save_ckpt()

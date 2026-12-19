@@ -1,9 +1,11 @@
 #!/usr/bin/env python3
 """Corrected donor-transfer ORACLE ceiling + deployable donor comparator.
 
-Frozen protocol: ../PROTOCOL_FROZEN.md (2026-12-16). Exact Beast inputs are
-streamed into cache/ by fetch_inputs.py; this script reads only cache/ plus
-the local consensus_results.json named in the protocol.
+Frozen protocol: ../PROTOCOL_FROZEN.md (2026-12-16). Inputs are built
+locally into <work>/outputs/donor/cache/ by fetch_inputs.py from
+<work>/exports + <work>/outputs/baselines (built automatically here when
+missing); consensus reference is <work>/outputs/consensus_results.json.
+Outputs go to --out (default <work>/outputs/donor).
 
 Score family:
     s(g) = sum_d w_d * I[g in G_d] / sqrt(|G_d|),   w_d >= 0
@@ -31,8 +33,11 @@ structural ties count pessimistically despite floating-point summation
 order. Saved degree/PageRank/consensus vectors are graded with tolerance 0
 for exact reproduction.
 """
+import argparse
 import csv
 import json
+import os
+import sys
 import math
 import time
 from collections import defaultdict
@@ -42,8 +47,11 @@ import numpy as np
 from scipy.stats import rankdata
 
 HERE = Path(__file__).resolve().parent
-CACHE = HERE / "cache"
-CONSENSUS = HERE.parent.parent / "consensus-regrade" / "consensus_results.json"
+REPO_ROOT = HERE.parents[1]
+# Set by main() from CLI args.
+CACHE = None
+CONSENSUS = None
+OUT = None
 UNITS = [
     "mondo:0010196", "mondo:0008310", "mondo:0011913", "mondo:0012853",
     "mondo:0014157", "mondo:0957576", "mondo:0008199", "mondo:0007669",
@@ -195,12 +203,9 @@ def load_unit(unit):
         "n_train2_sources": len(donor_genes),
         "pheno": pheno, "names": names,
         "input_paths": {
-            "export_dir_beast":
-                f"/path/to/regrade/extract/persist/"
-                f"data_processed/m2/lodo_exports/{export}",
-            "baseline_npz_beast":
-                f"/path/to/regrade/outputs/baselines/{export}.npz",
-            "cache_dir": str(d.relative_to(HERE)),
+            "export_dir": f"work/exports/{export}",
+            "baseline_npz": f"work/outputs/baselines/{export}.npz",
+            "cache_dir": str(d),
         },
     }
 
@@ -564,7 +569,35 @@ def macro(results, path):
     return out
 
 
-def main():
+def main(argv=None):
+    global CACHE, CONSENSUS, OUT
+    ap = argparse.ArgumentParser(description=__doc__)
+    ap.add_argument("--root", "--work", dest="work", type=Path,
+                    default=Path(os.environ.get("BENCH_WORK", REPO_ROOT / "work")),
+                    help="work tree holding exports/ and outputs/")
+    ap.add_argument("--out", type=Path, default=None,
+                    help="default <work>/outputs/donor")
+    ap.add_argument("--consensus", type=Path, default=None,
+                    help="default <work>/outputs/consensus_results.json")
+    ap.add_argument("--cache", type=Path, default=None,
+                    help="default <out>/cache; built by fetch_inputs.py if missing")
+    args = ap.parse_args(argv)
+    work = args.work.resolve()
+    OUT = (args.out or work / "outputs" / "donor").resolve()
+    CACHE = (args.cache or OUT / "cache").resolve()
+    CONSENSUS = (args.consensus
+                 or work / "outputs" / "consensus_results.json").resolve()
+    OUT.mkdir(parents=True, exist_ok=True)
+    if not all((CACHE / (u.replace(":", "__") + "_keep_disphe")
+                / "baseline.npz").is_file() for u in UNITS):
+        sys.path.insert(0, str(HERE))
+        from fetch_inputs import build_cache
+        build_cache(work, CACHE)
+    if not CONSENSUS.is_file():
+        raise FileNotFoundError(
+            f"consensus results not found: {CONSENSUS}; run the consensus "
+            "stage (code/consensus/recompute_consensus.py) first or pass "
+            "--consensus")
     toy_tests()
     t0 = time.time()
     consensus = json.loads(CONSENSUS.read_text())
@@ -600,7 +633,7 @@ def main():
         "units": results,
         "total_seconds": round(time.time() - t0, 3),
     }
-    (HERE / "donor_results.json").write_text(json.dumps(summary, indent=1))
+    (OUT / "donor_results.json").write_text(json.dumps(summary, indent=1))
 
     # Per-unit summary CSV (protocol output schema).
     rows = []
@@ -627,10 +660,10 @@ def main():
                 "mean_rank": m.get("mean_rank", ""),
                 "exclusions_count": r["exclusions_count"],
                 "eligible_donor_count": r["eligible_donor_count"],
-                "input_paths": r["input_paths"]["export_dir_beast"],
+                "input_paths": r["input_paths"]["export_dir"],
                 "notes": r["notes"],
             })
-    with open(HERE / "donor_per_unit.csv", "w", newline="") as fh:
+    with open(OUT / "donor_per_unit.csv", "w", newline="") as fh:
         w = csv.DictWriter(fh, fieldnames=list(rows[0]))
         w.writeheader(); w.writerows(rows)
 
@@ -649,7 +682,7 @@ def main():
     for fname, data in (("donor_gain_curves.csv", curve_rows),
                         ("donor_selections.csv", donor_rows_all)):
         fields = sorted({k for row in data for k in row})
-        with open(HERE / fname, "w", newline="") as fh:
+        with open(OUT / fname, "w", newline="") as fh:
             w = csv.DictWriter(fh, fieldnames=fields)
             w.writeheader(); w.writerows(data)
 

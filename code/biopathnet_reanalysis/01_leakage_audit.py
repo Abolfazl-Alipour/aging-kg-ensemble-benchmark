@@ -11,16 +11,26 @@ Implements all 4 required checks from Section 4 of the audit brief:
 
 from __future__ import annotations
 
+import argparse
 import json
+import os
 from collections import defaultdict
 from pathlib import Path
 
 import numpy as np
 
-ROOT = Path("/path/to/home/projects/benchmark-project")
-BIOPATHNET_DIR = ROOT / "third_party" / "biopathnet"
-EXT_DIR = ROOT / "data" / "external" / "biopathnet_audit"
-REPORT_DIR = ROOT / "reports" / "biopathnet_audit"
+REPO_ROOT = Path(__file__).resolve().parents[2]
+# Published-split work tree: <work>/published (override BENCH_PUBLISHED_WORK,
+# or BENCH_WORK for its parent). Downloads: <downloads>/{BioPathNet,TxGNN,primekg}.
+ROOT = Path(os.environ.get(
+    "BENCH_PUBLISHED_WORK",
+    Path(os.environ.get("BENCH_WORK", REPO_ROOT / "work")) / "published"))
+DOWNLOADS = Path(os.environ.get("BENCH_DOWNLOADS", REPO_ROOT / "downloads"))
+BIOPATHNET_DIR = DOWNLOADS / "BioPathNet"
+TXGNN_DIR = DOWNLOADS / "TxGNN"
+PRIMEKG_DIR = DOWNLOADS / "primekg"
+EXT_DIR = ROOT / "external"
+REPORT_DIR = ROOT / "reports"
 
 
 def load_triples(path: Path) -> list[tuple[str, str, str]]:
@@ -267,21 +277,27 @@ def audit_task_leakage(
 
 
 def main():
+    ap = argparse.ArgumentParser(description=__doc__)
+    ap.add_argument("--primekg-only", action="store_true",
+                    help="only audit PrimeKG splits (skip PC_KEGG_0602, "
+                         "lnctardppi, synthetic lethality)")
+    args = ap.parse_args()
     REPORT_DIR.mkdir(parents=True, exist_ok=True)
     results = {}
 
-    # 1. Task 1: Gene function (PC_KEGG_0602)
-    print("Auditing leakage for PC_KEGG_0602...")
-    results["PC_KEGG_0602"] = audit_task_leakage("PC_KEGG_0602", EXT_DIR / "PC_KEGG_0602")
+    if not args.primekg_only:
+        # 1. Task 1: Gene function (PC_KEGG_0602)
+        print("Auditing leakage for PC_KEGG_0602...")
+        results["PC_KEGG_0602"] = audit_task_leakage("PC_KEGG_0602", EXT_DIR / "PC_KEGG_0602")
 
-    # 2. Task 5: lncRNA-target (lnctardppi)
-    print("Auditing leakage for lnctardppi...")
-    results["lnctardppi"] = audit_task_leakage("lnctardppi", BIOPATHNET_DIR / "data" / "lnctardppi")
+        # 2. Task 5: lncRNA-target (lnctardppi)
+        print("Auditing leakage for lnctardppi...")
+        results["lnctardppi"] = audit_task_leakage("lnctardppi", BIOPATHNET_DIR / "data" / "lnctardppi")
 
-    # 3. Task 4: Synthetic lethality (transductive_thr00, transductive_thr03, inductive_thr00, inductive_thr03)
-    for sl_sub in ["transductive_thr00", "transductive_thr03", "inductive_thr00", "inductive_thr03"]:
-        print(f"Auditing leakage for synleth/{sl_sub}...")
-        results[f"synleth_{sl_sub}"] = audit_task_leakage(f"synleth_{sl_sub}", EXT_DIR / "synleth" / sl_sub)
+        # 3. Task 4: Synthetic lethality (transductive_thr00, transductive_thr03, inductive_thr00, inductive_thr03)
+        for sl_sub in ["transductive_thr00", "transductive_thr03", "inductive_thr00", "inductive_thr03"]:
+            print(f"Auditing leakage for synleth/{sl_sub}...")
+            results[f"synleth_{sl_sub}"] = audit_task_leakage(f"synleth_{sl_sub}", EXT_DIR / "synleth" / sl_sub)
 
     # 4. Tasks 2 & 3: PrimeKG splits (both indication-only and all test relations)
     for sp in ["adrenal_gland", "anemia", "cardiovascular", "cell_proliferation", "mental_health", "random"]:

@@ -1,13 +1,15 @@
 #!/usr/bin/env python3
 """Input and leakage audit for the 13 primary disease-held-out units.
 
-Runs ON Beast (paths are Beast paths). Prints one JSON document to stdout.
-Writes nothing. Invoked from the coordinator machine as:
-  ~/workspace/tools/home-ssh.sh beast 'python3 -' < audit_inputs.py > inputs_audit.json
+Reads <root>/exports/<unit>_keep_disphe/ and
+<root>/outputs/baselines/<unit>_keep_disphe.{npz,json} (root = work tree,
+--root). Prints one JSON document to stdout, or writes it with --out.
+Writes nothing else.
 
 Frozen protocol: PROTOCOL_FROZEN.md, ceiling audit 2026-12-16, child 1 (inputs).
 Exact inputs only. No substitution.
 """
+import argparse
 import hashlib
 import json
 import os
@@ -16,9 +18,11 @@ import subprocess
 import sys
 from collections import Counter, defaultdict
 
-ROOT = "/path/to/regrade"
-EXPORTS = os.path.join(ROOT, "extract/persist/data_processed/m2/lodo_exports")
-BASELINES = os.path.join(ROOT, "outputs/baselines")
+REPO_ROOT = os.path.dirname(os.path.dirname(
+    os.path.dirname(os.path.abspath(__file__))))
+ROOT = os.environ.get("BENCH_WORK", os.path.join(REPO_ROOT, "work"))
+EXPORTS = os.path.join(ROOT, "exports")
+BASELINES = os.path.join(ROOT, "outputs", "baselines")
 UNITS = [
     "mondo:0010196", "mondo:0008310", "mondo:0011913", "mondo:0012853",
     "mondo:0014157", "mondo:0957576", "mondo:0008199", "mondo:0007669",
@@ -82,13 +86,26 @@ def triple_summary(rows, malformed):
     }
 
 
-def main():
+def main(argv=None):
     import numpy as np
+    global ROOT, EXPORTS, BASELINES
+    ap = argparse.ArgumentParser(description=__doc__)
+    ap.add_argument("--root", "--work", dest="root", default=ROOT,
+                    help="work tree holding exports/ and outputs/baselines/")
+    ap.add_argument("--out", default=None,
+                    help="write JSON here instead of stdout")
+    args = ap.parse_args(argv)
+    ROOT = args.root
+    EXPORTS = os.path.join(ROOT, "exports")
+    BASELINES = os.path.join(ROOT, "outputs", "baselines")
+    if not os.path.isdir(EXPORTS):
+        raise SystemExit(
+            f"ERROR: exports dir missing: {EXPORTS}; run the exports stage "
+            "(code/exports/build_exports.py) first")
 
     out = {
         "audit": "inputs and leakage audit, 13 primary units",
         "protocol": "PROTOCOL_FROZEN.md ceiling-audit-2026-12-16",
-        "beast": {},
         "root_given": ROOT,
         "root_resolved": os.path.realpath(ROOT),
         "exports_dir": EXPORTS,
@@ -99,17 +116,6 @@ def main():
         "strip_train1_field": STRIP_TRAIN1_FIELD,
         "units": [],
     }
-    try:
-        out["beast"]["hostname"] = subprocess.check_output(
-            ["hostname"], text=True).strip()
-        out["beast"]["whoami"] = subprocess.check_output(
-            ["whoami"], text=True).strip()
-        out["beast"]["agescape_revision_head"] = subprocess.check_output(
-            ["git", "-C", "/path/to/home/projects/agescape-revision",
-             "rev-parse", "--short", "HEAD"], text=True).strip()
-    except Exception as exc:  # report, do not hide
-        out["beast"]["error"] = repr(exc)
-
     name_union = {}  # curie -> name, from the 13 primary entity_names.txt files
 
     for unit in UNITS:
@@ -466,8 +472,15 @@ def main():
         ],
         "train1_rows_minus_strip_field": EXPECTED_TRAIN1_ROWS - STRIP_TRAIN1_FIELD,
     }
-    json.dump(out, sys.stdout, indent=2, sort_keys=False)
-    sys.stdout.write("\n")
+    if args.out:
+        os.makedirs(os.path.dirname(os.path.abspath(args.out)), exist_ok=True)
+        with open(args.out, "w", encoding="utf-8") as fh:
+            json.dump(out, fh, indent=2, sort_keys=False)
+            fh.write("\n")
+        print(f"wrote {args.out}")
+    else:
+        json.dump(out, sys.stdout, indent=2, sort_keys=False)
+        sys.stdout.write("\n")
 
 
 if __name__ == "__main__":

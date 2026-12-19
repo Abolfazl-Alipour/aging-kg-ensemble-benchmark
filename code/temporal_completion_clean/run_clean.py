@@ -1,15 +1,73 @@
 #!/usr/bin/env python3
-import collections, hashlib, json, math, time
+"""Temporal completion clean run (Parkinson + Alzheimer).
+
+Inputs (contract layout, all overridable):
+  completion exports  <work>/temporal/completion_exports/<unit>/
+                      (unit dir may be mondo:0005180 or mondo__0005180)
+  BioPathNet scores   <work>/temporal/score_vectors/<unit>__epoch_001.scores.json
+  GWAS loci           <work>/temporal/gwas/gwas_loci_<unit>.json
+Outputs: <work>/outputs/temporal_completion_clean/{results.json,ranks.csv,scores_*.npz}
+Use run_all.py in this directory to build any missing input first.
+"""
+import argparse, collections, hashlib, json, math, os, sys, time
 from pathlib import Path
 import numpy as np
 import scipy.sparse as sp
-from ensemble_core import Background, UnitData, read_pairs, percentile_ranks, fit_gbm, predict_gbm, mf_scores, EXPORTS
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from ensemble_core import (Background, UnitData, read_pairs, percentile_ranks,
+                           fit_gbm, predict_gbm, mf_scores, resolve_unit_dir,
+                           train1_path)
 
-HOME=Path.home(); OUT=Path(__file__).parent
+REPO_ROOT = Path(__file__).resolve().parents[2]
 UNITS={"mondo:0005180":"Parkinson disease","mondo:0004975":"Alzheimer disease"}
-SCORE_DIR=HOME/"workspace/benchmark-platform-pull/reports/m2c/ot_panels/score_vectors"
-GWAS_DIR=HOME/"workspace/benchmark-platform-pull/reports/m2c"
 SEEDS=[20261218,20261219,20261220,20261221,20261222]
+# Set by main() from CLI args.
+EXPORTS = SCORE_DIR = GWAS_DIR = OUT = PINNED = None
+
+def parse_args(argv=None):
+    ap = argparse.ArgumentParser(description=__doc__)
+    ap.add_argument("--work", type=Path,
+                    default=Path(os.environ.get("BENCH_WORK", REPO_ROOT / "work")))
+    ap.add_argument("--downloads", type=Path,
+                    default=Path(os.environ.get("BENCH_DOWNLOADS", REPO_ROOT / "downloads")),
+                    help="accepted for the run_all/reproduce contract; not read here")
+    ap.add_argument("--exports", type=Path, default=None,
+                    help="default <work>/temporal/completion_exports")
+    ap.add_argument("--score-dir", type=Path, default=None,
+                    help="default <work>/temporal/score_vectors")
+    ap.add_argument("--gwas-dir", type=Path, default=None,
+                    help="default <work>/temporal/gwas")
+    ap.add_argument("--out", type=Path, default=None,
+                    help="default <work>/outputs/temporal_completion_clean")
+    ap.add_argument("--pinned", type=Path,
+                    default=REPO_ROOT / "artifacts" / "pinned_genes_17448.txt")
+    return ap.parse_args(argv)
+
+def score_file_for(unit):
+    safe = unit.replace(":", "__")
+    for name in (f"{safe}__epoch_001.scores.json", f"{unit}__epoch_001.scores.json"):
+        cand = SCORE_DIR / name
+        if cand.is_file():
+            return cand
+    raise FileNotFoundError(
+        f"BioPathNet completion scores for {unit} not found in {SCORE_DIR} "
+        f"(looked for {safe}__epoch_001.scores.json). The completion "
+        "checkpoints ship in release v1.0; run the checkpoints stage, or place "
+        f"epoch_001.pth at <work>/checkpoints/completion_noana/{safe}/ and "
+        "rerun run_all.py to generate scores, or let run_all.py adapt the "
+        "shipped results/temporal_completion_clean/scores_*.npz vectors.")
+
+def gwas_file_for(unit):
+    safe = unit.replace(":", "__")
+    for name in (f"gwas_loci_{safe}.json", f"gwas_loci_{unit}.json"):
+        cand = GWAS_DIR / name
+        if cand.is_file():
+            return cand
+    raise FileNotFoundError(
+        f"GWAS loci for {unit} not found in {GWAS_DIR} "
+        f"(looked for gwas_loci_{safe}.json). Build with "
+        "code/temporal_completion/gwas_loci_build.py --download, or let "
+        "run_all.py copy the shipped artifacts/gwas/ files.")
 
 def sha(p): return hashlib.sha256(Path(p).read_bytes()).hexdigest()
 def ranks(scores, genes, known_filter, test):
@@ -46,14 +104,16 @@ def bootstrap(rank_by_method, test, n=2000, seed=1337):
     return out
 
 def graph_scores(unit, genes):
-    d=EXPORTS/unit; gene_idx={g:i for i,g in enumerate(genes)}
+    d=resolve_unit_dir(EXPORTS, unit); gene_idx={g:i for i,g in enumerate(genes)}
     nodes={}; rows=[]; cols=[]; degree=np.zeros(len(genes))
     def nid(x):
         if x not in nodes: nodes[x]=len(nodes)
         return nodes[x]
     edges=[]
-    for fn in ["train1.txt","train2.txt"]:
-        for a,r,b in read_pairs(d/fn):
+    # train1 is the same background graph for both units; Alzheimer may
+    # reuse the Parkinson copy when its own dir has none.
+    for fn_path in [train1_path(EXPORTS, unit), d/"train2.txt"]:
+        for a,r,b in read_pairs(fn_path):
             ia,ib=nid(a),nid(b); edges.append((ia,ib))
             if a in gene_idx: degree[gene_idx[a]]+=1
             if b in gene_idx: degree[gene_idx[b]]+=1
@@ -80,15 +140,23 @@ def counting_scores(ud):
                 if i is not None: score[i]+=overlap
     return score
 
-def main():
-    t0=time.time(); bg=Background(EXPORTS/"mondo:0005180"/"train1.txt")
+def main(argv=None):
+    global EXPORTS, SCORE_DIR, GWAS_DIR, OUT, PINNED
+    args=parse_args(argv)
+    EXPORTS=args.exports or args.work/"temporal"/"completion_exports"
+    SCORE_DIR=args.score_dir or args.work/"temporal"/"score_vectors"
+    GWAS_DIR=args.gwas_dir or args.work/"temporal"/"gwas"
+    OUT=args.out or args.work/"outputs"/"temporal_completion_clean"
+    PINNED=args.pinned
+    OUT.mkdir(parents=True, exist_ok=True)
+    t0=time.time(); bg=Background(train1_path(EXPORTS, "mondo:0005180"))
     assert bg.disease_gene_assoc_in_train1==0
     results={"protocol":"common candidate/test/filter, pessimistic ties","units":{},"inputs":{}}
     all_rank_rows=[]
     for unit,name in UNITS.items():
         print(unit,name,flush=True)
-        ud=UnitData(bg,unit); genes=ud.genes
-        score_file=SCORE_DIR/f"{unit.replace(':','__')}__epoch_001.scores.json"
+        ud=UnitData(bg,unit,exports=EXPORTS,pinned=PINNED); genes=ud.genes
+        score_file=score_file_for(unit)
         sd=json.loads(score_file.read_text()); biopath=np.array(sd["scores"],float)
         assert len(biopath)==17448
         degree,ppr,ginfo=graph_scores(unit,genes)
@@ -120,7 +188,7 @@ def main():
         for i,s in enumerate(ens_scores): methods[f"ensemble_seed{i+1}"]=s
         np.savez_compressed(OUT/f"scores_{unit.replace(':','__')}.npz",genes=np.array(genes),**methods)
         known_filter=set(ud.train_known)|set(ud.valid)
-        gwas=json.loads((GWAS_DIR/f"gwas_loci_{unit.replace(':','__')}.json").read_text())
+        gwas=json.loads(gwas_file_for(unit).read_text())
         years=gwas["gene_first_year_all"]; years_direct=gwas["gene_first_year_direct"]
         analyses={
           "completion":{"test":sorted(set(ud.test)),"known_filter":known_filter|set(sorted(set(ud.test)))},
@@ -147,7 +215,7 @@ def main():
                 all_rank_rows.append(row)
             print(unit,aname,len(test),{m:round(met[m]["mrr"],6) for m in main_methods},flush=True)
         results["units"][unit]=unit_out
-        results["inputs"][unit]={fn:sha(EXPORTS/unit/fn) for fn in ["train1.txt","train2.txt","valid.txt","test.txt"]}
+        results["inputs"][unit]={fn:sha(resolve_unit_dir(EXPORTS,unit)/fn) if fn!="train1.txt" else sha(train1_path(EXPORTS,unit)) for fn in ["train1.txt","train2.txt","valid.txt","test.txt"]}
     # pooled/macro main analyses
     results["aggregate"]={}
     for aname in ["completion","temporal_clean_ge2020","temporal_clean_gt2020","temporal_direct_ge2020_clean"]:

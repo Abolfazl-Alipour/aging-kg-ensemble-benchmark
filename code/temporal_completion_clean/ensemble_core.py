@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Strong deployable method check for the corrected ceiling audit (child 5).
 
-Runs on Beast against the exact frozen exports only. This is NOT a
+Runs locally against the completion exports under work/temporal/completion_exports (see run_all.py). This is NOT a
 mathematical ceiling. It asks: how well do strong leakage-safe deployable
 methods (gradient boosting on graph profiles, phenotype-mapped matrix
 factorization, phenotype-similarity donor voting, and a predeclared
@@ -69,6 +69,7 @@ Methods (all predeclared, all reported; no best-on-target selection):
 
 import argparse
 import collections
+import os
 import json
 import math
 import sys
@@ -80,9 +81,54 @@ import scipy.sparse as sp
 from sklearn.decomposition import TruncatedSVD
 from sklearn.ensemble import HistGradientBoostingClassifier
 
-ROOT = Path.home()/"workspace/benchmark-wrapup-2026-12-11/execution-2026-12-12/release/extracted/data-rev4"
-EXPORTS = ROOT / "completion"
-PINNED = Path.home()/"workspace/disease-held-out-benchmark/public-repo/artifacts/pinned_genes_17448.txt"
+REPO_ROOT = Path(__file__).resolve().parents[2]
+WORK = Path(os.environ.get("BENCH_WORK", REPO_ROOT / "work"))
+ROOT = WORK / "temporal"
+EXPORTS = Path(os.environ.get("BENCH_COMPLETION_EXPORTS", ROOT / "completion_exports"))
+PINNED = Path(os.environ.get("BENCH_PINNED_GENES",
+                             REPO_ROOT / "artifacts" / "pinned_genes_17448.txt"))
+
+
+def unit_dir_names(unit):
+    """Both on-disk spellings of a unit: mondo:0005180 and mondo__0005180."""
+    return [unit, unit.replace(":", "__"), unit.replace("__", ":")]
+
+
+def resolve_unit_dir(exports, unit):
+    """Resolve a unit export dir accepting colon or double-underscore naming."""
+    exports = Path(exports)
+    tried = []
+    for name in dict.fromkeys(unit_dir_names(unit)):
+        cand = exports / name
+        tried.append(str(cand))
+        if cand.is_dir():
+            return cand
+    raise FileNotFoundError(
+        f"completion export for {unit} not found; tried {tried}. "
+        "Build it with code/temporal_completion_clean/run_all.py "
+        "(needs the trimmed supervision/brg parquet from the exports stage) "
+        "or pass --exports pointing at a directory that contains it.")
+
+
+def train1_path(exports, unit=None):
+    """train1.txt for a unit, falling back to a sibling unit's copy.
+
+    train1 is the same background graph (brg) for both completion units, so
+    Alzheimer (mondo:0004975) may reuse the Parkinson copy and vice versa
+    when its own directory has no train1.txt."""
+    exports = Path(exports)
+    order = [unit] if unit else []
+    order += [u for u in ("mondo:0005180", "mondo:0004975") if u != unit]
+    tried = []
+    for u in order:
+        for name in dict.fromkeys(unit_dir_names(u)):
+            cand = exports / name / "train1.txt"
+            tried.append(str(cand))
+            if cand.is_file():
+                return cand
+    raise FileNotFoundError(
+        f"no train1.txt under {exports}; tried {tried}. "
+        "Rebuild completion exports with run_all.py.")
 UNITS = [
     "mondo:0010196", "mondo:0008310", "mondo:0011913", "mondo:0012853",
     "mondo:0014157", "mondo:0957576", "mondo:0008199", "mondo:0007669",
@@ -255,17 +301,18 @@ def read_pairs(path):
 
 # ---------------------------------------------------------------- features
 class UnitData:
-    def __init__(self, bg, unit, drop_disclosed=False):
+    def __init__(self, bg, unit, drop_disclosed=False, exports=None, pinned=None):
         self.unit = unit
         self.drop_disclosed = False
         self.export_name = unit
-        d = EXPORTS / unit
-        self.name = {"mondo:0005180":"Parkinson disease","mondo:0004975":"Alzheimer disease"}[unit]
+        d = resolve_unit_dir(exports or EXPORTS, unit)
+        self.export_dir = d
+        self.name = {"mondo:0005180":"Parkinson disease","mondo:0004975":"Alzheimer disease"}.get(unit, unit)
         self.cluster = "seen-disease completion"
         self.exclusions = set()
         self.disclosed = set()
         self.drop_nodes = set()
-        self.genes = [x.strip() for x in PINNED.read_text().splitlines() if x.strip()]
+        self.genes = [x.strip() for x in Path(pinned or PINNED).read_text().splitlines() if x.strip()]
         self.gene_index = {g: i for i, g in enumerate(self.genes)}
         self.n_genes = len(self.genes)
         train2 = collections.defaultdict(set)

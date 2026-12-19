@@ -1,0 +1,17 @@
+# Analysis environment (Python 3.12). The five-seed ensemble and temporal
+# gradient boosting reproduce the paper numbers exactly only with
+# scikit-learn 1.9.1 (verified 2026-12-18: Werner seed 20261216 GBM MRR
+# 0.00897986621248657, matching the released per-seed table; 1.7.2 and
+# 1.8.0 give a different value). scikit-learn 1.9.1 requires Python
+# >=3.11, while TorchDrug 0.2.1 requires Python <3.11, so reproduce.sh
+# builds this second environment (.venv-analysis) beside the checkpoint
+# environment (.venv-repro, Python 3.10).
+numpy==1.26.4
+scipy==1.15.3
+pandas==2.3.3
+scikit-learn==1.9.1
+polars==1.42.1
+pydantic==2.13.4
+pyyaml==6.0.3
+pyarrow==18.1.0
+tqdm==4.67.1

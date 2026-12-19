@@ -75,9 +75,13 @@ import scipy.sparse as sp
 from sklearn.decomposition import TruncatedSVD
 from sklearn.ensemble import HistGradientBoostingClassifier
 
-ROOT = Path("/path/to/regrade")
-EXPORTS = ROOT / "extract/persist/data_processed/m2/lodo_exports"
-BASELINES = ROOT / "outputs/baselines"
+REPO = Path(__file__).resolve().parents[2]
+WORK = Path(os.environ.get("BENCH_WORK", REPO / "work")).expanduser()
+if not WORK.is_absolute():
+    WORK = (Path.cwd() / WORK).resolve()
+ROOT = WORK
+EXPORTS = WORK / "exports"
+BASELINES = WORK / "outputs" / "baselines"
 UNITS = [
     "mondo:0010196", "mondo:0008310", "mondo:0011913", "mondo:0012853",
     "mondo:0014157", "mondo:0957576", "mondo:0008199", "mondo:0007669",
@@ -288,9 +292,27 @@ class UnitData:
         self.drop_nodes.discard(unit)
 
         with np.load(BASELINES / f"{en}.npz", allow_pickle=False) as z:
-            self.genes = [str(g) for g in z["export_genes"]]
-            self.degree_saved = z["degree_export"].astype(float)
-            self.ppr_saved = z["ppr_export"].astype(float)
+            genes = [str(g) for g in z["export_genes"]]
+            degree = z["degree_export"].astype(float)
+            ppr = z["ppr_export"].astype(float)
+        # Canonical candidate order: the released baseline order. Rebuilt
+        # exports can order genes differently (row-order drift), and GBM
+        # training-row sampling indexes genes, so sampling must use the
+        # original order to reproduce the paper numbers. Degree/PageRank
+        # values are the regenerated ones, remapped by gene ID.
+        artifact = REPO / "artifacts" / "baselines" / f"{en}.npz"
+        if artifact.is_file():
+            with np.load(artifact, allow_pickle=False) as z:
+                canonical = [str(g) for g in z["export_genes"]]
+            if set(canonical) == set(genes):
+                pos = {g: i for i, g in enumerate(genes)}
+                order = [pos[g] for g in canonical]
+                genes = canonical
+                degree = degree[order]
+                ppr = ppr[order]
+        self.genes = genes
+        self.degree_saved = degree
+        self.ppr_saved = ppr
         self.gene_index = {g: i for i, g in enumerate(self.genes)}
         self.n_genes = len(self.genes)
 
@@ -834,6 +856,8 @@ def main():
     ap.add_argument("--selftest", action="store_true")
     ap.add_argument("--stream", action="store_true",
                     help="print config line, then one JSON line per completed unit, flushed")
+    ap.add_argument("--out", "--output", dest="out", default=None,
+                    help="output JSON (default $BENCH_WORK/outputs/ensemble_results.json; '-' for stdout)")
     args = ap.parse_args()
     if args.selftest:
         print(json.dumps(selftest()))
@@ -868,15 +892,16 @@ def main():
             "disease_gene_assoc_in_train1": bg.disease_gene_assoc_in_train1,
             "load_sec": bg.load_sec,
         }
+    rows = []
     if args.stream:
         print(json.dumps({"config": config, "background": background}),
               flush=True)
         for u in args.units:
             row = run_unit(bg, u, args.seeds)
+            rows.append(row)
             print(json.dumps({"unit_result": row}), flush=True)
-        print(json.dumps({"total_sec": time.time() - t0}), flush=True)
-        return
-    rows = [run_unit(bg, u, args.seeds) for u in args.units]
+    else:
+        rows = [run_unit(bg, u, args.seeds) for u in args.units]
     out = {
         "protocol": ("ceiling-audit-2026-12-16 PROTOCOL_FROZEN.md; paired "
                      "multi-seed strong-method robustness follow-up"),
@@ -886,7 +911,15 @@ def main():
         "units": rows,
         "total_sec": time.time() - t0,
     }
-    print(json.dumps(out, indent=1, sort_keys=True))
+    if args.out == "-":
+        print(json.dumps(out, indent=1, sort_keys=True))
+    else:
+        out_path = Path(args.out) if args.out else WORK / "outputs" / "ensemble_results.json"
+        out_path.parent.mkdir(parents=True, exist_ok=True)
+        out_path.write_text(json.dumps(out, indent=1, sort_keys=True) + "\n")
+        print(json.dumps({"ensemble_output": str(out_path),
+                          "n_units": len(rows),
+                          "total_sec": out["total_sec"]}), flush=True)
 
 
 if __name__ == "__main__":

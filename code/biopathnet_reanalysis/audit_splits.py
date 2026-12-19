@@ -26,8 +26,8 @@ DATA_DIR = WORK_DIR / "data"
 SCRIPT_DIR = WORK_DIR / "scripts"
 OUTPUT_DIR = EXT_DIR / "primekg"
 SPLIT_PYTHON = (
-    "/path/to/home/miniconda3/bin/python"
-    if Path("/path/to/home/miniconda3/bin/python").exists()
+    "python3"
+    if Path("python3").exists()
     else sys.executable
 )
 CORE_FILES = [

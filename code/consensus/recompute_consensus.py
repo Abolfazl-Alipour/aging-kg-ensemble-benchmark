@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
 """Recompute the equal rank-average consensus baseline.
 
-Run on Beast, where the saved baseline score vectors and exact exports live:
+Reads exports and baseline score vectors from the work directory
+($BENCH_WORK, default <repo>/work):
 
-    python3 recompute_consensus.py \
-        --root /path/to/regrade \
-        --output consensus_results.json
+    python3 recompute_consensus.py --root work \
+        --output work/outputs/consensus_results.json
 
 The consensus score is the equal average of the degree percentile rank and
 the personalized PageRank percentile rank within each unit candidate
@@ -18,6 +18,7 @@ import argparse
 import csv
 import itertools
 import json
+import os
 import statistics
 from pathlib import Path
 
@@ -158,16 +159,23 @@ def summarize(rows, model_key="model"):
 
 def main():
     parser = argparse.ArgumentParser()
+    repo = Path(__file__).resolve().parents[2]
     parser.add_argument(
         "--root",
-        default="/path/to/regrade",
-        help="Regrade root containing outputs and extract directories.",
+        default=os.environ.get("BENCH_WORK", str(repo / "work")),
+        help="Work root containing exports/ and outputs/ (default $BENCH_WORK or <repo>/work).",
     )
-    parser.add_argument("--output", default="consensus_results.json")
+    parser.add_argument(
+        "--output",
+        default=None,
+        help="Output JSON (default <root>/outputs/consensus_results.json; '-' for stdout).",
+    )
     args = parser.parse_args()
 
-    root = Path(args.root)
-    exports = root / "extract/persist/data_processed/m2/lodo_exports"
+    root = Path(args.root).expanduser()
+    if not root.is_absolute():
+        root = (Path.cwd() / root).resolve()
+    exports = root / "exports"
     summary = json.loads((root / "outputs/summary.json").read_text())["primary_universe"]
     per_run = json.loads((root / "outputs/per_run_metrics.json").read_text())
     runs = {
@@ -335,7 +343,10 @@ def main():
     if args.output == "-":
         print(text, end="")
     else:
-        Path(args.output).write_text(text)
+        output = Path(args.output) if args.output else root / "outputs" / "consensus_results.json"
+        output.parent.mkdir(parents=True, exist_ok=True)
+        output.write_text(text)
+        print(json.dumps({"consensus_output": str(output)}))
 
 
 if __name__ == "__main__":

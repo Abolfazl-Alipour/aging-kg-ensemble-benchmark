@@ -1,13 +1,19 @@
 #!/usr/bin/env python3
 """
 Step 0: Data Inventory and Acquisition for the BioPathNet Trivial-Null Audit.
-CPU-only. Does NOT modify third_party/biopathnet (strictly read-only).
-Writes downloaded/prepared datasets to data/external/biopathnet_audit/
-and writes inventory summary to reports/biopathnet_audit/step0_inventory.json.
+CPU-only. Does NOT modify the BioPathNet clone (strictly read-only).
+Inputs from <downloads>/{BioPathNet,TxGNN,primekg} (see
+scripts/download_sources.py); prepared datasets go to
+<work>/published/external/ and the inventory summary to
+<work>/published/reports/step0_inventory.json.
+--primekg-only prepares only the PrimeKG/TxGNN splits (the minimal
+published-split pipeline); the full run also fetches PC_KEGG_0602 (Git LFS),
+lnctardppi inventory, and synthetic-lethality splits (KR4SL clone).
 """
 
 from __future__ import annotations
 
+import argparse
 import hashlib
 import json
 import os
@@ -20,10 +26,18 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 
-ROOT = Path("/path/to/home/projects/benchmark-project")
-BIOPATHNET_DIR = ROOT / "third_party" / "biopathnet"
-EXT_DIR = ROOT / "data" / "external" / "biopathnet_audit"
-REPORT_DIR = ROOT / "reports" / "biopathnet_audit"
+REPO_ROOT = Path(__file__).resolve().parents[2]
+# Published-split work tree: <work>/published (override BENCH_PUBLISHED_WORK,
+# or BENCH_WORK for its parent). Downloads: <downloads>/{BioPathNet,TxGNN,primekg}.
+ROOT = Path(os.environ.get(
+    "BENCH_PUBLISHED_WORK",
+    Path(os.environ.get("BENCH_WORK", REPO_ROOT / "work")) / "published"))
+DOWNLOADS = Path(os.environ.get("BENCH_DOWNLOADS", REPO_ROOT / "downloads"))
+BIOPATHNET_DIR = DOWNLOADS / "BioPathNet"
+TXGNN_DIR = DOWNLOADS / "TxGNN"
+PRIMEKG_DIR = DOWNLOADS / "primekg"
+EXT_DIR = ROOT / "external"
+REPORT_DIR = ROOT / "reports"
 
 
 def parse_git_lfs_pointer(path: Path) -> tuple[str, int] | None:
@@ -187,24 +201,48 @@ def setup_primekg_splits() -> dict:
     primekg_data.mkdir(parents=True, exist_ok=True)
     primekg_out.mkdir(parents=True, exist_ok=True)
 
-    # 1. Clone TxGNN at commit 1000aac if not present
-    txgnn_dir = EXT_DIR / "TxGNN"
+    # 1. TxGNN clone from downloads (pinned 1000aac by download_sources.py);
+    #    fall back to cloning into the work tree when absent.
+    txgnn_dir = TXGNN_DIR
     if not txgnn_dir.exists():
-        print("  [PrimeKG] Cloning mims-harvard/TxGNN...")
-        subprocess.run(["git", "clone", "https://github.com/mims-harvard/TxGNN.git", str(txgnn_dir)], check=True)
-    subprocess.run(["git", "-C", str(txgnn_dir), "checkout", "1000aac"], check=True)
+        txgnn_dir = EXT_DIR / "TxGNN"
+        if not txgnn_dir.exists():
+            print("  [PrimeKG] TxGNN not in downloads; cloning mims-harvard/TxGNN...")
+            subprocess.run(["git", "clone", "https://github.com/mims-harvard/TxGNN.git", str(txgnn_dir)], check=True)
+        subprocess.run(["git", "-C", str(txgnn_dir), "checkout", "1000aac"], check=True)
 
-    # 2. Symlink kg.csv and disease_files from local data/raw
-    local_kg = ROOT / "data" / "raw" / "primekg" / "kg.csv"
+    # 2. Symlink kg.csv from downloads/primekg and disease_files from
+    #    wherever the downloads tree carries them.
+    local_kg = PRIMEKG_DIR / "kg.csv"
     if not (primekg_data / "kg.csv").exists():
-        os.symlink(local_kg, primekg_data / "kg.csv")
+        if not local_kg.is_file():
+            raise FileNotFoundError(
+                f"PrimeKG kg.csv not found at {local_kg}; run "
+                "scripts/download_sources.py --only primekg,txgnn,biopathnet "
+                "--out downloads first")
+        os.symlink(local_kg.resolve(), primekg_data / "kg.csv")
 
-    local_df = ROOT / "data" / "raw" / "txgnn" / "disease_files"
     if not (primekg_data / "disease_files").exists():
-        os.symlink(local_df, primekg_data / "disease_files")
+        df_candidates = [txgnn_dir / "data" / "disease_files",
+                         txgnn_dir / "disease_files",
+                         BIOPATHNET_DIR / "reproduce" / "primekg" / "disease_files",
+                         PRIMEKG_DIR / "disease_files"]
+        df_candidates += sorted(txgnn_dir.glob("**/disease_files")) if txgnn_dir.exists() else []
+        df_candidates += sorted(BIOPATHNET_DIR.glob("**/disease_files")) if BIOPATHNET_DIR.exists() else []
+        local_df = next((c for c in df_candidates if c.is_dir()), None)
+        if local_df is None:
+            raise FileNotFoundError(
+                "TxGNN disease_files/ (per-area split CSVs) not found under "
+                f"{txgnn_dir}, {BIOPATHNET_DIR}, or {PRIMEKG_DIR}. "
+                "download_sources.py does not fetch them; they must come with "
+                "the TxGNN/BioPathNet clone or be placed at "
+                f"{PRIMEKG_DIR}/disease_files/.")
+        os.symlink(local_df.resolve(), primekg_data / "disease_files")
 
     # 3. Download node.csv and edges.csv from Harvard Dataverse if not present
     node_csv = primekg_data / "node.csv"
+    if (not node_csv.exists() or node_csv.stat().st_size == 0) and (PRIMEKG_DIR / "node.csv").is_file():
+        os.symlink((PRIMEKG_DIR / "node.csv").resolve(), node_csv)
     if not node_csv.exists() or node_csv.stat().st_size == 0:
         print("  [PrimeKG] Downloading node.csv from Harvard Dataverse (6180617)...")
         subprocess.run(
@@ -220,6 +258,8 @@ def setup_primekg_splits() -> dict:
         df_node.to_csv(nodes_csv, sep=",", index=False)
 
     edges_csv = primekg_data / "edges.csv"
+    if (not edges_csv.exists() or edges_csv.stat().st_size == 0) and (PRIMEKG_DIR / "edges.csv").is_file():
+        os.symlink((PRIMEKG_DIR / "edges.csv").resolve(), edges_csv)
     if not edges_csv.exists() or edges_csv.stat().st_size == 0:
         print("  [PrimeKG] Downloading edges.csv from Harvard Dataverse (6180616)...")
         subprocess.run(
@@ -299,9 +339,7 @@ runpy.run_path({repr(str(BIOPATHNET_DIR / 'reproduce' / 'primekg' / '01_get_data
 
     splits = ["adrenal_gland", "anemia", "cardiovascular", "cell_proliferation", "mental_health", "random"]
     results = {}
-    conda_python = "/path/to/home/miniconda3/bin/python"
-    if not os.path.exists(conda_python):
-        conda_python = sys.executable
+    conda_python = os.environ.get("BENCH_PYTHON", sys.executable)
 
     for sp in splits:
         nfbnet_dir = primekg_data / f"{sp}_42" / "nfbnet"
@@ -438,29 +476,50 @@ def setup_synleth_splits() -> dict:
 
 
 def main():
+    ap = argparse.ArgumentParser(description=__doc__)
+    ap.add_argument("--primekg-only", action="store_true",
+                    help="only prepare PrimeKG/TxGNN splits (skip PC_KEGG_0602, "
+                         "lnctardppi, synthetic lethality)")
+    ap.add_argument("--work", type=Path, default=None,
+                    help="work tree; published outputs go to <work>/published "
+                         "(default: BENCH_WORK or repo work/)")
+    ap.add_argument("--downloads", type=Path, default=None,
+                    help="downloads tree with BioPathNet/TxGNN/primekg "
+                         "(default: BENCH_DOWNLOADS or repo downloads/)")
+    args = ap.parse_args()
+    global ROOT, EXT_DIR, REPORT_DIR, DOWNLOADS, BIOPATHNET_DIR, TXGNN_DIR, PRIMEKG_DIR
+    if args.work is not None:
+        ROOT = args.work / "published"
+        EXT_DIR = ROOT / "external"
+        REPORT_DIR = ROOT / "reports"
+    if args.downloads is not None:
+        DOWNLOADS = args.downloads
+        BIOPATHNET_DIR = DOWNLOADS / "BioPathNet"
+        TXGNN_DIR = DOWNLOADS / "TxGNN"
+        PRIMEKG_DIR = DOWNLOADS / "primekg"
     EXT_DIR.mkdir(parents=True, exist_ok=True)
     REPORT_DIR.mkdir(parents=True, exist_ok=True)
 
     inventory = {}
+    if not args.primekg_only:
+        # 1. Task 5: lncRNA-target (data/lnctardppi)
+        print("=== [1/4] Checking Task 5: lncRNA-target (data/lnctardppi) ===")
+        lnctard_dir = BIOPATHNET_DIR / "data" / "lnctardppi"
+        inventory["lnctardppi"] = {
+            "status": "obtained_in_repo",
+            "stats": count_tsv_stats(lnctard_dir),
+        }
 
-    # 1. Task 5: lncRNA-target (data/lnctardppi)
-    print("=== [1/4] Checking Task 5: lncRNA-target (data/lnctardppi) ===")
-    lnctard_dir = BIOPATHNET_DIR / "data" / "lnctardppi"
-    inventory["lnctardppi"] = {
-        "status": "obtained_in_repo",
-        "stats": count_tsv_stats(lnctard_dir),
-    }
-
-    # 2. Task 1: Gene function (data/PC_KEGG_0602)
-    print("=== [2/4] Checking Task 1: Gene function (data/PC_KEGG_0602) ===")
-    pckegg_repo_dir = BIOPATHNET_DIR / "data" / "PC_KEGG_0602"
-    pckegg_ext_dir = EXT_DIR / "PC_KEGG_0602"
-    lfs_res = fetch_lfs_objects(pckegg_repo_dir, pckegg_ext_dir, "https://github.com/emyyue/BioPathNet.git")
-    inventory["PC_KEGG_0602"] = {
-        "status": lfs_res["status"],
-        "lfs_objects": lfs_res.get("files"),
-        "stats": count_tsv_stats(pckegg_ext_dir),
-    }
+        # 2. Task 1: Gene function (data/PC_KEGG_0602)
+        print("=== [2/4] Checking Task 1: Gene function (data/PC_KEGG_0602) ===")
+        pckegg_repo_dir = BIOPATHNET_DIR / "data" / "PC_KEGG_0602"
+        pckegg_ext_dir = EXT_DIR / "PC_KEGG_0602"
+        lfs_res = fetch_lfs_objects(pckegg_repo_dir, pckegg_ext_dir, "https://github.com/emyyue/BioPathNet.git")
+        inventory["PC_KEGG_0602"] = {
+            "status": lfs_res["status"],
+            "lfs_objects": lfs_res.get("files"),
+            "stats": count_tsv_stats(pckegg_ext_dir),
+        }
 
     # 3. Tasks 2 & 3: PrimeKG drug-disease splits
     print("=== [3/4] Preparing Tasks 2 & 3: PrimeKG splits ===")
@@ -470,10 +529,11 @@ def main():
         "splits": primekg_res,
     }
 
-    # 4. Task 4: Synthetic lethality
-    print("=== [4/4] Preparing Task 4: Synthetic lethality splits ===")
-    synleth_res = setup_synleth_splits()
-    inventory["synleth"] = synleth_res
+    if not args.primekg_only:
+        # 4. Task 4: Synthetic lethality
+        print("=== [4/4] Preparing Task 4: Synthetic lethality splits ===")
+        synleth_res = setup_synleth_splits()
+        inventory["synleth"] = synleth_res
 
     out_json = REPORT_DIR / "step0_inventory.json"
     out_json.write_text(json.dumps(inventory, indent=2), encoding="utf-8")

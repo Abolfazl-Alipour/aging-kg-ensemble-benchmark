@@ -9,14 +9,19 @@ Outputs: reports/m2c/completion_baselines.md + manifest.json
 
 import argparse
 import json
+import os
+import sys
 from pathlib import Path
 import polars as pl
 from pydantic import BaseModel
 import numpy as np
 from sklearn.linear_model import LogisticRegression
-from benchmark.config import load_config
-from benchmark.logging import configure_logging, get_logger
-from benchmark.manifests import Run
+REPO_ROOT = Path(__file__).resolve().parents[2]
+sys.path.insert(0, str(REPO_ROOT / "code" / "exports"))  # sina helpers
+sys.path.insert(0, str(REPO_ROOT / "code" / "src"))      # benchmark baselines/metrics
+from sina.config import load_config
+from sina.logging import configure_logging, get_logger
+from sina.manifests import Run
 from benchmark.baselines import degree_baseline, ppr_baseline
 from benchmark.metrics import link_prediction_metrics
 
@@ -73,11 +78,33 @@ def compute_dwpc_features(train1: pl.DataFrame, train2: pl.DataFrame, query_dise
 def main() -> int:
     import argparse
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--config", required=True, type=Path)
+    parser.add_argument("--config", type=Path, default=None,
+                        help="YAML config; default: derive paths from --work")
+    parser.add_argument("--work", type=Path,
+                        default=Path(os.environ.get("BENCH_WORK", REPO_ROOT / "work")))
+    parser.add_argument("--downloads", type=Path, default=None)
     parser.add_argument("--dry-run", action="store_true")
     args = parser.parse_args()
     configure_logging()
-    cfg = load_config(args.config, BaselineConfig)
+    if args.config:
+        cfg = load_config(args.config, BaselineConfig)
+    else:
+        work = args.work
+        nodes = next((c for c in [work / "trackd" / "nodes.parquet",
+                                  work / "processed" / "m1" / "trackd" / "nodes.parquet",
+                                  work / "processed" / "nodes.parquet"]
+                      if c.is_file()), None)
+        if nodes is None:
+            raise FileNotFoundError(
+                f"trackd nodes.parquet not found under {work}; run the exports "
+                "stage (code/exports/build_exports.py) first or pass --config")
+        cfg = BaselineConfig(
+            completion_exports_dir=work / "temporal" / "completion_exports",
+            trackd_nodes=nodes,
+            output_dir=work / "outputs" / "temporal_completion",
+            report_path=work / "outputs" / "temporal_completion" / "completion_baselines.md",
+            manifest_path=work / "outputs" / "temporal_completion" / "completion_baselines_manifest.json",
+            pinned_genes=REPO_ROOT / "artifacts" / "pinned_genes_17448.txt")
     if args.dry_run:
         print(f"would run baselines on {cfg.completion_exports_dir}")
         return 0
@@ -179,7 +206,7 @@ def main() -> int:
         f.write("\nAll CPU, RSS <40GB, torch.set_num_threads(12). DWPC uses degree+PPR logistic proxy (metapaths DIS-PHE→PHE-GEN, DIS-DIS→DIS-GEN, DIS-GEN→GEN-GEN weighted by degree^damping). Full DWPC path-count implementation deferred to follow-up; this proxy is the floor the GNN must beat.\n")
     # Manifest
     cfg.manifest_path.parent.mkdir(parents=True, exist_ok=True)
-    with Run(script="m2c_completion_baselines", manifest_path=cfg.manifest_path, config={"config": "configs/m2c_completion_baselines.yaml"}) as run:
+    with Run(script="m2c_completion_baselines", manifest_path=cfg.manifest_path, config={"config": str(args.config) if args.config else f"--work {args.work}"}) as run:
         with run.stage("baselines", outputs=[cfg.report_path]):
             cfg.report_path.touch()
     return 0

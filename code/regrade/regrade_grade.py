@@ -4,6 +4,7 @@ import argparse
 import csv
 import hashlib
 import json
+import os
 import resource
 import time
 from collections import Counter
@@ -13,11 +14,15 @@ import numpy as np
 import scipy.sparse as sp
 from scipy import stats as scipy_stats
 
-ROOT = Path(__file__).resolve().parent.parent
-EXPORTS = ROOT / "extract/persist/data_processed/m2/lodo_exports"
-CKPT = ROOT / "extract/persist"
-OUT = ROOT / "outputs"
-PINNED = ROOT / "inputs/pinned_genes_17448.txt"
+REPO = Path(__file__).resolve().parents[2]
+WORK = Path(os.environ.get("BENCH_WORK", REPO / "work")).expanduser()
+if not WORK.is_absolute():
+    WORK = (Path.cwd() / WORK).resolve()
+ROOT = REPO
+EXPORTS = WORK / "exports"
+CKPT = WORK / "checkpoints" / "persist"
+OUT = WORK / "outputs"
+PINNED = REPO / "artifacts" / "pinned_genes_17448.txt"
 
 PRIMARY = [
     "mondo:0010196", "mondo:0008310", "mondo:0011913", "mondo:0012853",
@@ -397,7 +402,7 @@ def main():
         for export_name, unit in sorted(seen.items()):
             if args.only and args.only not in export_name:
                 continue
-            if (OUT / "baselines" / f"{export_name}.json").exists():
+            if (OUT / "baselines" / f"{export_name}.json").exists() and (OUT / "baselines" / f"{export_name}.npz").exists():
                 print(json.dumps({"skip_existing": export_name}), flush=True)
                 metas.append(json.loads((OUT / "baselines" / f"{export_name}.json").read_text()))
                 continue

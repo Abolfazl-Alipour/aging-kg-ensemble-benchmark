@@ -1,0 +1,92 @@
+# Public-repo port: paths below are the original internal layout.
+# code/exports/build_exports.py rewrites them into downloads/ + work/ at run time.
+# M1 Track-D — OptimusKG download config (spec §5.2)
+# Official optimuskg client (pinned 1.0.0) over Dataverse doi:10.7910/DVN/IYNGEV;
+# stratified per-type Parquet only (top-level merged + LCC files not needed for M1).
+track: D
+registry_path: data/raw/REGISTRY.json
+cache_dir: data/raw/optimuskg
+manifest_path: data/raw/manifests/m1_download_trackd.json
+dataset_version: "2.0"
+license_verbatim: "The OptimusKG codebase is released under the MIT License. OptimusKG integrates multiple primary data resources, each of which is subject to its own license and terms of use. These terms may impose restrictions on redistribution, commercial use, or downstream applications of the resulting knowledge graph or its subsets. Some resources provide data under academic or noncommercial licenses, while others may impose attribution or usage requirements. As a result, use of OptimusKG may be partially restricted depending on the specific data components included in a given instantiation. Users are responsible for reviewing and complying with the license and terms of use of each primary dataset, as specified by the original data providers. OptimusKG does not alter or override these source-specific licensing conditions."
+files:
+  - edges/anatomy_anatomy.parquet
+  - edges/anatomy_gene.parquet
+  - edges/biological_process_biological_process.parquet
+  - edges/biological_process_gene.parquet
+  - edges/cellular_component_cellular_component.parquet
+  - edges/cellular_component_gene.parquet
+  - edges/disease_disease.parquet
+  - edges/disease_gene.parquet
+  - edges/disease_phenotype.parquet
+  - edges/drug_biological_process.parquet
+  - edges/drug_disease.parquet
+  - edges/drug_drug.parquet
+  - edges/drug_gene.parquet
+  - edges/drug_phenotype.parquet
+  - edges/exposure_biological_process.parquet
+  - edges/exposure_cellular_component.parquet
+  - edges/exposure_disease.parquet
+  - edges/exposure_exposure.parquet
+  - edges/exposure_gene.parquet
+  - edges/exposure_molecular_function.parquet
+  - edges/gene_gene.parquet
+  - edges/molecular_function_gene.parquet
+  - edges/molecular_function_molecular_function.parquet
+  - edges/pathway_gene.parquet
+  - edges/pathway_pathway.parquet
+  - edges/phenotype_gene.parquet
+  - edges/phenotype_phenotype.parquet
+  - nodes/anatomy.parquet
+  - nodes/biological_process.parquet
+  - nodes/cellular_component.parquet
+  - nodes/disease.parquet
+  - nodes/drug.parquet
+  - nodes/exposure.parquet
+  - nodes/gene.parquet
+  - nodes/molecular_function.parquet
+  - nodes/pathway.parquet
+  - nodes/phenotype.parquet
+
+# SHA-256 of each file as originally downloaded and verified. The downloader
+# checks these hard. Dataverse MD5 metadata is stale for some replaced files
+# in this dataset (served bytes match these SHA-256 values while the MD5 in
+# the metadata does not), so MD5 is advisory only for OptimusKG.
+file_sha256:
+  edges/anatomy_anatomy.parquet: 10f2f9fad74c2c2c44d97be14907ecc986b5a550a7cae45466564a8977e29f09
+  edges/anatomy_gene.parquet: 27c5cba6daf0a5b0b830061ca03c17bd5c26ddc57c680d43f09130e2138ee2e3
+  edges/biological_process_biological_process.parquet: 20c61dcb7eb129c34d1b37bcf470a0c4bfb275303e6dedb2ffddde0666e4a938
+  edges/biological_process_gene.parquet: 1f84ee31ce9fbdd02375650caa926d5ca424b6d5e5afb65cad688ed5f944e00f
+  edges/cellular_component_cellular_component.parquet: 532e1b79f5bd79233f7d9ec0ad49c62c57afb610e876e2d917a4e619294ac790
+  edges/cellular_component_gene.parquet: 25a0ac2edfd430e824db5d467d0f12676263f007437e4c0a3cffead329b2253d
+  edges/disease_disease.parquet: 31f6666f975bcd78f0b9824de7f8e5059b3d82bdfe65abe271ac6f446779de24
+  edges/disease_gene.parquet: 3fb5df3f41ee917438826c2e98a21cc20dce172746fed32000ef477d88a33ac3
+  edges/disease_phenotype.parquet: 82e5c360adec86b95942c37d661771a5009f31df63061eea10e26c115643f637
+  edges/drug_biological_process.parquet: aec42265e3285e5b8260fb34a909172635aec0f7b97d12fa2ebc648a827dc2dd
+  edges/drug_disease.parquet: 8fa670c3292eb45c202d1abf31667135708ef994c71f0a32e0d46320b24b802d
+  edges/drug_drug.parquet: 446939540a5ff5f3b98b54add1f0db967bd93fde38cf393303448d2f5cd498f1
+  edges/drug_gene.parquet: ab0b95d4805f3f085b703cce554b2064641b620bd8d13297fdaea2bf82b7cb4b
+  edges/drug_phenotype.parquet: 1adb583591fd2980f4a38505079935443ff662e9036cbad144fc3b2e2b55b9b5
+  edges/exposure_biological_process.parquet: db116aa4b5d972f6c35b5ad79fd6a6dab7664aa88397ec9b2417f4d0d2e034a0
+  edges/exposure_cellular_component.parquet: 7929906e69923fbc7b517ba343c3c63261b9745014e5217bdfe548ae9568c6fe
+  edges/exposure_disease.parquet: 0aaf050a979d5dc848868541c925091d3812052d2619230db1480d6d25481c13
+  edges/exposure_exposure.parquet: a269d3b4bb6bce2e82aad850057fbf60a4dc9dade19ab4c30877ceedafcb81a3
+  edges/exposure_gene.parquet: 21b357fdaecb983b3bd27718603ddb8af6f1cecfadf70cd63164ed62d187790d
+  edges/exposure_molecular_function.parquet: 8daefe646b699fb1f407de1688df2af51ef8dd16f602248ed9ece7d91089dd9d
+  edges/gene_gene.parquet: a1b12cfba84904ec8403f4069aa2f5c947ce204c23aa7c6e7c41b8a79c68207a
+  edges/molecular_function_gene.parquet: c7f352ce2d3c422c05f476e3ddcdb889579b77b7e03f47cf8c772b458f67081c
+  edges/molecular_function_molecular_function.parquet: e0be839601536c9ad43c3e43b4f8e6ce3cb1a65187cd234a622299745f26e68b
+  edges/pathway_gene.parquet: 80e8d10cd87fb10be6fc392221c4910e4b116a70a14f410dd75a4524da298493
+  edges/pathway_pathway.parquet: 2a27a1f948b1a45878c323cc99ed67e6c391721eaf5c7a4d94d1cd9b93aa5139
+  edges/phenotype_gene.parquet: e74e01754c8be85e3da541eea2c51ca43813cfdb8dabbbfa2e1377ebb10d40e0
+  edges/phenotype_phenotype.parquet: 6797e6b7333ae41bb8a99ca814ec595c87ec96190fd06b5adaf73cb7a912d1db
+  nodes/anatomy.parquet: 26e86357c10ba600f322c34a6cacb55d2f462c8955216cc31827e27382964113
+  nodes/biological_process.parquet: 02e41948a5ae33cc960a0030affdb60d360ceb38c9abfb05c614d9e62566bfd4
+  nodes/cellular_component.parquet: 7201a0d98ad26093f158edb8f191555a88efd45a17e6983bac320232110fd180
+  nodes/disease.parquet: 46b41e6553e7f0cdb2a787a6ecbf0062f6f1e51173b91331b2a77978d4a104a8
+  nodes/drug.parquet: 6b735706a094753f295f0925ac7403338a28ae6bf7b58d7a586f1644f88be51c
+  nodes/exposure.parquet: e8eea4823a2f020d853e3fa2de686c3d16bcff13c784dff6d6ce22cc4df6c091
+  nodes/gene.parquet: 4d394d15b6fdcaf25b110a7d4db78b7cb17c8de80efbde3255fbbe07087a0cd1
+  nodes/molecular_function.parquet: d78c660c3f7d12baf30381560284a945d0855ddc05719433ec2616cc5a2dd9f8
+  nodes/pathway.parquet: c27f5947c74965d0406bf818554d9d51ec859615594365f30e253e297f771682
+  nodes/phenotype.parquet: a0dc2ed859e0f6965257029ea600b5f5069f9e92444179e939c0a57360a8674a

@@ -4,10 +4,11 @@
 Child 3 of the corrected ceiling audit, 2026-12-16.
 Protocol: PROTOCOL_FROZEN.md in the parent directory. Followed exactly.
 
-Inputs are the exact Beast exports only:
-  <root>/extract/persist/data_processed/m2/lodo_exports/<unit>_keep_disphe/
+Inputs are the local exports only:
+  <root>/exports/<unit>_keep_disphe/
   <root>/outputs/baselines/<unit>_keep_disphe.npz
-plus the local consensus reference JSON passed with --reference.
+(root = work tree) plus the consensus reference JSON
+(default <root>/outputs/consensus_results.json when present).
 
 Profiles are built from train1.txt (background), train2.txt (training
 supervision), the saved degree and personalized PageRank vectors, and the
@@ -29,6 +30,7 @@ import argparse
 import csv
 import itertools
 import json
+import os
 import math
 import statistics
 import time
@@ -550,8 +552,20 @@ def process_unit(root, unit, reference):
     t_start = time.time()
     stage = {}
     export_name = unit.replace(":", "__") + "_keep_disphe"
-    export_dir = root / "extract/persist/data_processed/m2/lodo_exports" / export_name
-    baseline_path = root / "outputs/baselines" / (export_name + ".npz")
+    export_dir = root / "exports" / export_name
+    baseline_path = root / "outputs" / "baselines" / (export_name + ".npz")
+    if not baseline_path.is_file():
+        shipped = (Path(__file__).resolve().parents[2] / "artifacts"
+                   / "baselines" / (export_name + ".npz"))
+        if shipped.is_file():
+            baseline_path = shipped
+    if not export_dir.is_dir():
+        raise FileNotFoundError(
+            f"export dir missing: {export_dir}; run the exports stage "
+            "(code/exports/build_exports.py) first")
+    if not baseline_path.is_file():
+        raise FileNotFoundError(
+            f"baseline missing: {baseline_path}; run the baselines stage first")
     strip = json.loads((export_dir / "strip_list.json").read_text())
 
     entities, types = [], []
@@ -1029,8 +1043,14 @@ def macro(rows, getter):
 
 def main():
     parser = argparse.ArgumentParser()
-    parser.add_argument("--root", default="/path/to/regrade")
-    parser.add_argument("--output-dir", required=True)
+    parser.add_argument("--root", "--work", dest="root",
+                        default=os.environ.get(
+                            "BENCH_WORK",
+                            str(Path(__file__).resolve().parents[2] / "work")),
+                        help="work tree holding exports/ and outputs/baselines/")
+    parser.add_argument("--output-dir", "--out", dest="output_dir",
+                        default=None,
+                        help="default <root>/outputs/profile")
     parser.add_argument("--reference", default=None,
                         help="reference_consensus_primary.json path")
     parser.add_argument("--units", default=None,
@@ -1042,11 +1062,16 @@ def main():
     if args.self_test_only:
         return
     root = Path(args.root)
-    out = Path(args.output_dir)
+    out = Path(args.output_dir) if args.output_dir else root / "outputs" / "profile"
     out.mkdir(parents=True, exist_ok=True)
     (out / "per_unit").mkdir(exist_ok=True)
-    reference = json.loads(Path(args.reference).read_text()) \
-        if args.reference else {}
+    reference_path = Path(args.reference) if args.reference else \
+        root / "outputs" / "consensus_results.json"
+    reference = json.loads(reference_path.read_text()) \
+        if reference_path.is_file() else {}
+    if not reference:
+        print(f"note: no consensus reference at {reference_path}; "
+              "reproduction comparison skipped", flush=True)
     units = args.units.split(",") if args.units else PRIMARY_UNITS
 
     t_all = time.time()
@@ -1232,7 +1257,7 @@ def write_report(out, rows, summary):
     lines.append("# Indistinguishability profiles and equivalence-class ceilings")
     lines.append("")
     lines.append("Child 3, corrected ceiling audit, 2026-12-16. Protocol: "
-                 "PROTOCOL_FROZEN.md. Exact Beast inputs only. No paper edit, "
+                 "PROTOCOL_FROZEN.md. Exact local exports only. No paper edit, "
                  "submission, push, upload, posting, email, or external contact.")
     lines.append("")
     lines.append("## Bound scope, stated precisely")
@@ -1421,7 +1446,7 @@ def write_report(out, rows, summary):
                  "reported per unit in results_per_unit.json. The protocol "
                  "expects an empty overlap.")
     lines.append(f"4. Total wall time {summary['total_wall_sec']:.1f} seconds "
-                 "on Beast for the units in this run. Per-unit and per-stage "
+                 "locally for the units in this run. Per-unit and per-stage "
                  "timing is in timing.json.")
     lines.append("")
     lines.append("## Interpretation limits for the coordinator")

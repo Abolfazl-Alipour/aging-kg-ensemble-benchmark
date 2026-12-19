@@ -8,10 +8,11 @@ import json
 import math
 import os
 import subprocess
+import sys
 import time
 from pathlib import Path
 
-from audit_common import EXT_DIR, REPORT_DIR, ROOT, sha256_file, write_json
+from audit_common import EXT_DIR, REPO_ROOT, REPORT_DIR, ROOT, sha256_file, write_json
 
 BASE_COMMIT = "77a0a2a"
 SCRIPT_NAMES = [
@@ -29,7 +30,7 @@ ARTIFACTS = [
 
 def original_text(path: str) -> str:
     result = subprocess.run(
-        ["git", "show", f"{BASE_COMMIT}:{path}"], cwd=ROOT, check=True, capture_output=True
+        ["git", "show", f"{BASE_COMMIT}:{path}"], cwd=REPO_ROOT, check=True, capture_output=True
     )
     return result.stdout.decode("utf-8")
 
@@ -80,26 +81,18 @@ def main() -> None:
     }
     runtimes = {}
     for name in selected:
-        source = (ROOT / "scripts" / "biopathnet_audit" / name).read_text(encoding="utf-8")
-        source = source.replace(
-            'REPORT_DIR = ROOT / "reports" / "biopathnet_audit"',
-            f'REPORT_DIR = Path({str(isolated_reports)!r})',
-        )
-        source = source.replace(
-            'OUT_MD = ROOT / "reports" / "biopathnet_null_audit_2026.md"',
-            f'OUT_MD = Path({str(isolated_reports / "biopathnet_null_audit_2026.md")!r})',
-        )
+        source = (Path(__file__).resolve().parent / name).read_text(encoding="utf-8")
+        # Isolate outputs via the env contract the scripts now read.
+        env = dict(os.environ, BENCH_PUBLISHED_WORK=str(isolated_reports.parent))
         target = isolated_scripts / name
         target.write_text(source, encoding="utf-8")
-        python = "/path/to/home/miniconda3/bin/python"
-        if not Path(python).exists():
-            python = os.environ.get("PYTHON", "python")
+        python = os.environ.get("BENCH_PYTHON", sys.executable)
         start = time.time()
-        subprocess.run([python, str(target)], cwd=ROOT, check=True)
+        subprocess.run([python, str(target)], cwd=REPO_ROOT, check=True, env=env)
         runtimes[name] = time.time() - start
     comparisons = {}
     for name in ARTIFACTS:
-        original = json.loads(original_text(f"reports/biopathnet_audit/{name}"))
+        original = json.loads(original_text(f"results/biopathnet_reanalysis/{name}"))
         rerun_path = isolated_reports / name
         if not rerun_path.exists():
             comparisons[name] = {"status": "not_rerun"}
@@ -111,7 +104,7 @@ def main() -> None:
             "n_differences": len(differences),
             "differences": differences[:1000],
         }
-    report_original = original_text("reports/biopathnet_null_audit_2026.md")
+    report_original = original_text("results/biopathnet_reanalysis/walkthrough.md")
     report_rerun = isolated_reports / "biopathnet_null_audit_2026.md"
     report_comparison = {"status": "not_rerun"}
     if report_rerun.exists():

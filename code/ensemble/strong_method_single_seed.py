@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Strong deployable method check for the corrected ceiling audit (child 5).
 
-Runs on Beast against the exact frozen exports only. This is NOT a
+Runs against the exports in $BENCH_WORK/exports (default <repo>/work). This is NOT a
 mathematical ceiling. It asks: how well do strong leakage-safe deployable
 methods (gradient boosting on graph profiles, phenotype-mapped matrix
 factorization, phenotype-similarity donor voting, and a predeclared
@@ -71,6 +71,7 @@ import argparse
 import collections
 import json
 import math
+import os
 import sys
 import time
 from pathlib import Path
@@ -80,9 +81,13 @@ import scipy.sparse as sp
 from sklearn.decomposition import TruncatedSVD
 from sklearn.ensemble import HistGradientBoostingClassifier
 
-ROOT = Path("/path/to/regrade")
-EXPORTS = ROOT / "extract/persist/data_processed/m2/lodo_exports"
-BASELINES = ROOT / "outputs/baselines"
+REPO = Path(__file__).resolve().parents[2]
+WORK = Path(os.environ.get("BENCH_WORK", REPO / "work")).expanduser()
+if not WORK.is_absolute():
+    WORK = (Path.cwd() / WORK).resolve()
+ROOT = WORK
+EXPORTS = WORK / "exports"
+BASELINES = WORK / "outputs" / "baselines"
 UNITS = [
     "mondo:0010196", "mondo:0008310", "mondo:0011913", "mondo:0012853",
     "mondo:0014157", "mondo:0957576", "mondo:0008199", "mondo:0007669",
@@ -276,9 +281,27 @@ class UnitData:
         self.drop_nodes.discard(unit)  # target phenotype edges retained
 
         with np.load(BASELINES / f"{en}.npz", allow_pickle=False) as z:
-            self.genes = [str(g) for g in z["export_genes"]]
-            self.degree_saved = z["degree_export"].astype(float)
-            self.ppr_saved = z["ppr_export"].astype(float)
+            genes = [str(g) for g in z["export_genes"]]
+            degree = z["degree_export"].astype(float)
+            ppr = z["ppr_export"].astype(float)
+        # Canonical candidate order: the released baseline order. Rebuilt
+        # exports can order genes differently (row-order drift), and GBM
+        # training-row sampling indexes genes, so sampling must use the
+        # original order to reproduce the paper numbers. Degree/PageRank
+        # values are the regenerated ones, remapped by gene ID.
+        artifact = REPO / "artifacts" / "baselines" / f"{en}.npz"
+        if artifact.is_file():
+            with np.load(artifact, allow_pickle=False) as z:
+                canonical = [str(g) for g in z["export_genes"]]
+            if set(canonical) == set(genes):
+                pos = {g: i for i, g in enumerate(genes)}
+                order = [pos[g] for g in canonical]
+                genes = canonical
+                degree = degree[order]
+                ppr = ppr[order]
+        self.genes = genes
+        self.degree_saved = degree
+        self.ppr_saved = ppr
         self.gene_index = {g: i for i, g in enumerate(self.genes)}
         self.n_genes = len(self.genes)
 
@@ -947,6 +970,8 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--units", nargs="*", default=UNITS)
     ap.add_argument("--selftest", action="store_true")
+    ap.add_argument("--out", "--output", dest="out", default=None,
+                    help="output JSON (default $BENCH_WORK/outputs/ensemble_results.json; '-' for stdout)")
     args = ap.parse_args()
     if args.selftest:
         print(json.dumps(selftest()))
@@ -981,7 +1006,16 @@ def main():
         "macro": macro,
         "total_sec": time.time() - t0,
     }
-    print(json.dumps(out, indent=1, sort_keys=True))
+    if args.out == "-":
+        print(json.dumps(out, indent=1, sort_keys=True))
+    else:
+        out_path = Path(args.out) if args.out else WORK / "outputs" / "ensemble_results.json"
+        out_path.parent.mkdir(parents=True, exist_ok=True)
+        out_path.write_text(json.dumps(out, indent=1, sort_keys=True) + "\n")
+        print(json.dumps({"ensemble_output": str(out_path),
+                          "n_units": len(rows),
+                          "macro_ensemble_mrr": macro.get("ensemble", {}).get("mrr"),
+                          "total_sec": out["total_sec"]}), flush=True)
 
 
 if __name__ == "__main__":

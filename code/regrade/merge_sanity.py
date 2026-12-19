@@ -2,11 +2,16 @@
 """Merge Werner sanity shards and compare with committed bidirectional metrics."""
 import glob
 import json
+import os
 from pathlib import Path
 
 import numpy as np
 
-ROOT = Path(__file__).resolve().parent.parent
+REPO = Path(__file__).resolve().parents[2]
+WORK = Path(os.environ.get("BENCH_WORK", REPO / "work")).expanduser()
+if not WORK.is_absolute():
+    WORK = (Path.cwd() / WORK).resolve()
+OUT = WORK / "outputs"
 committed = {
     "valid": {"mr": 1601.5992063492063, "mrr": 0.002692530044384064,
               "hits@1": 0.0, "hits@3": 0.0, "hits@10": 0.0, "hits@20": 0.0,
@@ -18,7 +23,7 @@ committed = {
              "hits@50": 0.03219178082191781, "hits@100": 0.050684931506849315,
              "auroc": 0.6050513698630137, "ap": 0.6594825014676133},
 }
-shards = [json.loads(Path(p).read_text()) for p in sorted(glob.glob(str(ROOT / "outputs/sanity_shards/shard_*.json")))]
+shards = [json.loads(Path(p).read_text()) for p in sorted(glob.glob(str(OUT / "sanity_shards/shard_*.json")))]
 result = {"n_shards": len(shards), "splits": {}}
 for split in ("valid", "test"):
     ranks_tail, ranks_head = [], []
@@ -58,5 +63,5 @@ for split in ("valid", "test"):
     }
 result["blocking_pass"] = all(result["splits"][s]["blocking_pass"] for s in ("valid", "test"))
 result["load_sec_by_shard"] = [s["load_sec"] for s in shards]
-(ROOT / "outputs/sanity_gate.json").write_text(json.dumps(result, indent=2) + "\n")
+(OUT / "sanity_gate.json").write_text(json.dumps(result, indent=2) + "\n")
 print(json.dumps(result, indent=2))

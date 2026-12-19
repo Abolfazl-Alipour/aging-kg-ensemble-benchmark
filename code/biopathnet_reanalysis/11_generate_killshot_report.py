@@ -8,7 +8,7 @@ import json
 import numpy as np
 from audit_common import EXT_DIR, REPORT_DIR, ROOT, write_json
 
-OUT_PATH = ROOT / "reports" / "biopathnet_null_audit_2026.md"
+OUT_PATH = REPORT_DIR / "biopathnet_null_audit_2026.md"
 WALKTHROUGH_PATH = REPORT_DIR / "walkthrough.md"
 PUBLISHED = {
     "adrenal_gland": {"mrr": 0.83, "hits10": 1.0, "auprc": 0.79388143},
@@ -785,7 +785,7 @@ def generate() -> tuple[str, list[dict]]:
         "",
         "## 9. Scripts, exact commands, seeds, and runtimes",
         "",
-        "Run from `/path/to/home/projects/benchmark-project`.",
+        "Run from `<repo>`.",
         "Prefix commands with `conda run -n benchmark --no-capture-output`.",
         "",
         "```bash",

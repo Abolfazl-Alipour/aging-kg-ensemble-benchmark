@@ -61,9 +61,11 @@ Positive controls per unit:
     self eligible MRR >= 0.99. ORACLE excluding self is reported as a
     diagnostic only, not a pass gate.
 
-Run on Beast (data live there), e.g.:
-  python3 controls_audit.py --root /path/to/regrade \
-      --n-random 1000 --workers 12 --seed 20261216 --output results.json
+Inputs: <root>/exports/<unit>_keep_disphe/ and
+<root>/outputs/baselines/<unit>_keep_disphe.npz (root = work tree).
+Run, e.g.:
+  python3 code/controls/controls_audit.py --root work \
+      --n-random 1000 --workers 12 --seed 20261216 --out work/outputs/controls
 """
 
 import argparse
@@ -71,6 +73,7 @@ import collections
 import json
 import math
 import multiprocessing as mp
+import os
 import random
 import sys
 import time
@@ -316,8 +319,20 @@ def bfs_distances(export_dir, target, gene_pos):
 
 def load_unit(root, unit):
     export_name = unit.replace(":", "__") + "_keep_disphe"
-    export_dir = Path(root) / "extract/persist/data_processed/m2/lodo_exports" / export_name
-    baseline_path = Path(root) / "outputs/baselines" / f"{export_name}.npz"
+    export_dir = Path(root) / "exports" / export_name
+    baseline_path = Path(root) / "outputs" / "baselines" / f"{export_name}.npz"
+    if not baseline_path.is_file():
+        shipped = (Path(__file__).resolve().parents[2] / "artifacts"
+                   / "baselines" / f"{export_name}.npz")
+        if shipped.is_file():
+            baseline_path = shipped
+    if not export_dir.is_dir():
+        raise FileNotFoundError(
+            f"export dir missing: {export_dir}; run the exports stage "
+            "(code/exports/build_exports.py) first")
+    if not baseline_path.is_file():
+        raise FileNotFoundError(
+            f"baseline missing: {baseline_path}; run the baselines stage first")
     strip = json.loads((export_dir / "strip_list.json").read_text())
     with np.load(baseline_path, allow_pickle=False) as z:
         genes = [str(g) for g in z["export_genes"]]
@@ -666,12 +681,20 @@ def run_unit(task):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--root", default="/path/to/regrade")
+    ap.add_argument("--root", "--work", dest="root",
+                    default=os.environ.get(
+                        "BENCH_WORK",
+                        str(Path(__file__).resolve().parents[2] / "work")),
+                    help="work tree holding exports/ and outputs/baselines/")
     ap.add_argument("--n-random", type=int, default=1000)
     ap.add_argument("--workers", type=int, default=12)
     ap.add_argument("--seed", type=int, default=20261216)
     ap.add_argument("--units", default=",".join(PRIMARY_UNITS))
-    ap.add_argument("--output", default="-")
+    ap.add_argument("--output", default=None,
+                    help="output JSON file, or - for stdout")
+    ap.add_argument("--out", default=None,
+                    help="output directory (writes controls_summary.json) "
+                         "or .json file; default <root>/outputs/controls")
     args = ap.parse_args()
     units = args.units.split(",")
     tasks = [(args.root, unit, args.n_random, args.seed) for unit in units]
@@ -739,10 +762,20 @@ def main():
         "units": results,
     }
     text = json.dumps(payload, indent=1, sort_keys=True)
-    if args.output == "-":
+    output = args.output
+    if output is None and args.out is not None:
+        out_path = Path(args.out)
+        output = str(out_path if out_path.suffix == ".json"
+                     else out_path / "controls_summary.json")
+    if output is None:
+        output = str(Path(args.root) / "outputs" / "controls"
+                     / "controls_summary.json")
+    if output == "-":
         sys.stdout.write(text + "\n")
     else:
-        Path(args.output).write_text(text + "\n")
+        Path(output).parent.mkdir(parents=True, exist_ok=True)
+        Path(output).write_text(text + "\n")
+        print(f"wrote {output}", file=sys.stderr)
     print(f"wall_sec={wall:.2f} units={len(results)} n_random={args.n_random}",
           file=sys.stderr)
 
