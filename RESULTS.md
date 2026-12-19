@@ -51,7 +51,7 @@ Full report: `results/temporal_completion_clean/REPORT.md`. Protocol, code, per-
 
 ## Additional CPU analyses
 
-1. Published-split adapted methods: `code/published-split-ensemble/run.py`, output `results/published-split-ensemble/results.json`, expected cardiovascular similarity mean reciprocal rank 0.385 against published BioPathNet 0.230, no overall ensemble win.
+1. Published-split adapted methods: `PRIMEKG_DIR=/path/to/cached-splits python code/published-split-ensemble/run.py`, where the directory holds cached BioPathNet `{area}_{seed}` split folders, not the raw PrimeKG download. Output `results/published-split-ensemble/results.json`, expected cardiovascular similarity mean reciprocal rank 0.385 against published BioPathNet 0.230, no overall ensemble win.
 2. Disease-similarity variants: `code/similarity-consensus/run.py`, output `results/similarity-consensus/results.json`, expected top-10 vote primary 0.023151 and secondary 0.022291, cutoff requires new-disease confirmation.
-3. Completion similarity: `code/completion-similarity/run.py`, output `results/completion-similarity/results.json`, expected top-10 vote Parkinson 0.010692 and Alzheimer 0.006232.
+3. Completion similarity: run `./reproduce.sh --stage temporal` first, then `python code/completion-similarity/run.py`, output `results/completion-similarity/results.json`, expected top-10 vote Parkinson 0.010692 and Alzheimer 0.006232.
 4. Rev71 unpruned and frozen secondary ensemble: `code/ensemble/rev71_run_unit.py`, `results/rev71/`, expected unpruned primary 0.022261 and frozen secondary 0.022665.
