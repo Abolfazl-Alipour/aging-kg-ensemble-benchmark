@@ -165,10 +165,9 @@ def ensure_scores(args, state):
                           "biopathnet array; completion checkpoint not "
                           "found locally",
             "scores": scores}), encoding="utf-8")
-        # Ensemble cache so run_clean reuses the released ensemble vectors
-        # instead of refitting GBM/MF; degree/ppr/counting/biopathnet are
-        # still recomputed/regraded from the exports and scores above.
-        shutil.copyfile(shipped, out / f"scores_{safe}.npz")
+        # Only the BioPathNet array is adapted from the released vector.
+        # The temporal ensemble is refit by run_clean.py; no released
+        # ensemble cache is copied into the output directory.
 
 
 def ensure_gwas(args, state):

@@ -1,0 +1,17 @@
+{
+  "provenance": "Released published-split reanalysis similarity-rule values reported in the paper; default reproduction uses this released artifact because regenerated PrimeKG/TxGNN splits differ from the original cached splits. Full regeneration is optional: ./reproduce.sh --stage published-regen",
+  "similarity_mrr": {
+    "cardiovascular": 0.3849,
+    "adrenal_gland": 0.8288,
+    "anemia": 0.2192,
+    "cell_proliferation": 0.4618,
+    "mental_health": 0.1344
+  },
+  "published_biopathnet_mrr": {
+    "cardiovascular": 0.23,
+    "adrenal_gland": 0.83,
+    "anemia": 0.458,
+    "cell_proliferation": 0.61,
+    "mental_health": 0.361
+  }
+}

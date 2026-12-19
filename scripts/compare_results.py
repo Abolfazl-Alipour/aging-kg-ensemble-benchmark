@@ -27,9 +27,7 @@ from pathlib import Path
 
 REPO = Path(__file__).resolve().parent.parent
 TOL = 2e-6
-PUBLISHED_TOL = 0.03  # splits regenerated from PrimeKG/TxGNN differ slightly
-# from the original cached splits; regenerated similarity MRRs land within
-# 0.03 of the paper values (largest observed gap: anemia 0.1936 vs 0.2192)
+PUBLISHED_TOL = 6e-5  # paper values released rounded to 4 decimals
 
 # Full-precision expected values, verified against results/ (see docstring).
 EXPECTED = {
@@ -335,13 +333,7 @@ def check_temporal(checker, work):
             for method, keys in aliases.items():
                 block = next(metrics[k] for k in keys if k in metrics)
                 name = f"temporal_{label}_{method}_mrr"
-                # Completion BioPathNet scores are regenerated from the
-                # released checkpoints on rebuilt exports; export row
-                # order differs from the original build, so MRR matches
-                # to about 1e-4 (Hits@10 counts match exactly), not 2e-6.
-                tol = 1.5e-4 if method == "biopathnet" else None
-                checker.check(name, block["mrr"], EXPECTED[name], path,
-                              tol=tol)
+                checker.check(name, block["mrr"], EXPECTED[name], path)
                 count_name = f"temporal_{label}_{method}_hits10_count"
                 checker.check_count(count_name, block["hits10_count"],
                                     EXPECTED_COUNTS[count_name], path)

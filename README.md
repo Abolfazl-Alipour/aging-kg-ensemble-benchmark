@@ -10,21 +10,20 @@ cd aging-kg-ensemble-benchmark
 ./reproduce.sh
 ```
 
-That one command, on CPU, with no other setup:
+That one command, on CPU, with no other setup, reproduces the paper numbers. The GNN itself is not reproduced: BioPathNet enters through its 61 released score vectors, with no checkpoint download and no GNN inference in the default path.
 
-1. Creates two pinned environments, installing `uv` locally first if needed: `.venv-repro` (Python 3.10, PyTorch/TorchDrug for checkpoint inference) and `.venv-analysis` (Python 3.12, scikit-learn 1.9.1 for the ensemble and temporal gradient boosting, which reproduce the paper numbers exactly only with that version).
-2. Downloads the source data from their original locations, version-pinned and checksum-verified: OptimusKG v2.0 (37 parquet files, Harvard Dataverse doi:10.7910/DVN/IYNGEV, pinned to version 2.0 because the DOI now resolves to a newer graph), Mondo Disease Ontology release v2026-07-06, BioPathNet code at commit `b051a90`, TxGNN at commit `1000aac`, and PrimeKG tables.
+1. Creates one pinned environment, installing `uv` locally first if needed: `.venv-analysis` (Python 3.12, scikit-learn 1.9.1, which the ensemble and temporal gradient boosting need for exact paper numbers).
+2. Downloads the source data from their original locations, version-pinned and checksum-verified: OptimusKG v2.0 (37 parquet files, Harvard Dataverse doi:10.7910/DVN/IYNGEV, pinned to version 2.0 because the DOI now resolves to a newer graph) and Mondo Disease Ontology release v2026-07-06.
 3. Rebuilds the 35 benchmark exports (29 disease-held-out units plus 6 shuffle controls) from OptimusKG and Mondo, and verifies every background graph file against its recorded SHA-256 and the per-unit inventory in `manifests/export_inventory.txt`.
-4. Downloads the 62 BioPathNet checkpoints from GitHub Release v1.0, verifies every archive part and every checkpoint against `manifests/checkpoint_sha256.txt`.
+4. Copies the 61 released BioPathNet score vectors from `artifacts/` for grading. Checkpoint download and GNN inference are optional separate stages (`--stage checkpoints`, `--stage inference`), not part of the default path.
 5. Regenerates degree and personalized PageRank baseline vectors for all 35 exports.
-6. Regenerates all 61 BioPathNet score vectors from the checkpoints on CPU. Released vectors in `artifacts/` are not copied; they are recomputed and then compared.
-7. Grades every method under the common protocol, recomputes the degree-PageRank consensus, and reruns the five-seed target-label-free ensemble with its ablations.
-8. Reruns the seen-disease completion and retrospective temporal test, and the published BioPathNet split reanalysis.
-9. Compares every regenerated headline, table, and appendix number against the paper values and exits nonzero on any mismatch beyond rounding tolerance.
+6. Grades every method under the common protocol, recomputes the degree-PageRank consensus, and reruns the five-seed target-label-free ensemble with its ablations, in parallel branches.
+7. Reruns the seen-disease completion and retrospective temporal test (BioPathNet from its released completion vectors; ensemble refit), and aggregates the published-split reanalysis from released artifacts.
+8. Compares every paper number against the regenerated or released-artifact values and exits nonzero on any mismatch beyond rounding tolerance (2e-6; published-split values are released rounded to 4 decimals).
 
-Stages are resumable: rerunning `./reproduce.sh` skips completed work. Run one stage with `./reproduce.sh --stage NAME` where NAME is one of `env`, `download`, `exports`, `checkpoints`, `baselines`, `inference`, `grade`, `consensus`, `ensemble`, `temporal`, `published`, `controls`, `compare`. Set `WORKERS=N` to parallelize checkpoint inference and the ensemble (units are independent; per-seed/unit/disease random streams make the split design-identical).
+Stages are resumable: rerunning `./reproduce.sh` skips completed work. Run one stage with `./reproduce.sh --stage NAME` where NAME is one of `env`, `download`, `exports`, `released`, `baselines`, `grade`, `consensus`, `ensemble`, `temporal`, `published`, `controls`, `compare`, plus optional `checkpoints`, `inference`, `published-regen`. Set `WORKERS=N` to parallelize the ensemble (default 4; units are independent).
 
-Requirements: Linux or macOS, `git`, `curl`, about 45 GB free disk (downloads about 1.5 GB, exports about 2.9 GB, checkpoints about 5.2 GB plus archives, and about 26 GB of PrimeKG splits for the published-split stage), and 8 GB RAM recommended. Runtime is dominated by checkpoint inference (61 CPU passes), the five-seed ensemble, and published-split generation; expect a few hours on a 4-core machine, less with more cores.
+Requirements: Linux or macOS, `git`, `curl`, about 10 GB free disk, and 8 GB RAM recommended. Runtime is dominated by the five-seed ensemble; other branches run beside it.
 
 ## Quick verification (no downloads)
 
@@ -55,7 +54,7 @@ OptimusKG-derived export files are rebuilt locally by `reproduce.sh` from the ve
 
 ## Retraining
 
-`reproduce.sh` reproduces every number from the released checkpoints, so no GPU and no retraining are needed. Training code and configurations are in `code/training/` and `code/configs/` for anyone who wants to retrain BioPathNet from the rebuilt exports.
+Default `reproduce.sh` reproduces the paper numbers from released BioPathNet score vectors; no checkpoint download, GNN inference, GPU, or retraining is needed. Optional `--stage checkpoints` and `--stage inference` regenerate score vectors from the 62 released checkpoints. Training code and configurations are in `code/training/` and `code/configs/`.
 
 ## Licenses
 
